@@ -1,0 +1,128 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+/* @layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --primary: 221.2 83.2% 53.3%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222.2 84% 4.9%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 40% 96%;
+    --accent-foreground: 222.2 84% 4.9%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 221.2 83.2% 53.3%;
+    --radius: 0.75rem;
+    
+    
+    --brand-navy: 218 100% 12%;
+    --brand-blue: 221 83% 53%;
+    --brand-blue-light: 221 83% 70%;
+    --brand-purple: 262 83% 58%;
+    --brand-purple-light: 262 83% 75%;
+    --brand-teal: 174 72% 56%;
+    --brand-teal-light: 174 72% 73%;
+    --brand-orange: 25 95% 53%;
+    --brand-orange-light: 25 95% 70%;
+    --brand-pink: 336 84% 61%;
+    --brand-pink-light: 336 84% 78%;
+    --brand-green: 142 69% 58%;
+    --brand-green-light: 142 69% 75%;
+    --brand-slate: 215 28% 17%;
+    --brand-slate-light: 215 28% 34%;
+    --brand-warm: 39 100% 60%;
+    --brand-warm-dark: 39 100% 45%;
+    --brand-gray: 220 14% 96%;
+    --brand-gray-light: 220 14% 98%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 217.2 91.2% 59.8%;
+    --primary-foreground: 222.2 84% 4.9%;
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 224.3 76.3% 94.1%;
+  }
+}
+
+@layer components {
+  .gradient-minimal {
+    background: linear-gradient(135deg, hsl(var(--background)) 0%, hsl(var(--muted)) 100%);
+  }
+  
+  .gradient-subtle {
+    background: linear-gradient(135deg, hsl(var(--brand-navy)) 0%, hsl(var(--brand-purple)) 50%, hsl(var(--brand-blue)) 100%);
+  }
+  
+  .gradient-blue {
+    background: linear-gradient(135deg, hsl(var(--brand-blue)) 0%, hsl(var(--brand-blue-light)) 100%);
+  }
+  
+  .gradient-purple {
+    background: linear-gradient(135deg, hsl(var(--brand-purple)) 0%, hsl(var(--brand-purple-light)) 100%);
+  }
+  
+  .gradient-teal {
+    background: linear-gradient(135deg, hsl(var(--brand-teal)) 0%, hsl(var(--brand-teal-light)) 100%);
+  }
+  
+  .gradient-orange {
+    background: linear-gradient(135deg, hsl(var(--brand-orange)) 0%, hsl(var(--brand-orange-light)) 100%);
+  }
+  
+  .gradient-pink {
+    background: linear-gradient(135deg, hsl(var(--brand-pink)) 0%, hsl(var(--brand-pink-light)) 100%);
+  }
+  
+  .gradient-green {
+    background: linear-gradient(135deg, hsl(var(--brand-green)) 0%, hsl(var(--brand-green-light)) 100%);
+  }
+  
+  .gradient-slate {
+    background: linear-gradient(135deg, hsl(var(--brand-slate)) 0%, hsl(var(--brand-slate-light)) 100%);
+  }
+  
+  .gradient-warm {
+    background: linear-gradient(135deg, hsl(var(--brand-warm)) 0%, hsl(var(--brand-warm-dark)) 100%);
+  }
+  
+  .gradient-ocean {
+    background: linear-gradient(135deg, hsl(var(--brand-teal)) 0%, hsl(var(--brand-blue)) 100%);
+  }
+} */
+
+/* @layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+} */
