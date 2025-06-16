@@ -1,31 +1,28 @@
 import React, { useRef, useEffect, Suspense, useState } from "react";
-import { Canvas, useThree, useFrame } from "@react-three/fiber"; 
+import { Canvas, useThree, useFrame } from "@react-three/fiber";
 import { OrbitControls, useTexture, Text, Billboard } from "@react-three/drei";
 import { OrbitControls as OrbitControlsImpl } from "three-stdlib";
 import * as THREE from "three";
 import { gsap } from "gsap";
 
-interface CountryCoords {
-  lat: number;
-  lon: number;
-}
+interface CountryCoords { lat: number; lon: number; }
 
 const countryData: Record<string, CountryCoords> = {
   "United States": { lat: 39.8283, lon: -98.5795 },
   "United Kingdom": { lat: 55.3781, lon: -3.436 },
-  Canada: { lat: 56.1304, lon: -106.3468 },
-  Australia: { lat: -25.2744, lon: 133.7751 },
-  Germany: { lat: 51.1657, lon: 10.4515 },
-  France: { lat: 46.2276, lon: 2.2137 },
-  Ireland: { lat: 53.4129, lon: -8.2439 },
-  Japan: { lat: 36.2048, lon: 138.2529 },
-  Singapore: { lat: 1.3521, lon: 103.8198 },
-  Italy: { lat: 41.8719, lon: 12.5674 },
-  Netherlands: { lat: 52.1326, lon: 5.2913 },
+  "Canada": { lat: 56.1304, lon: -106.3468 },
+  "Australia": { lat: -25.2744, lon: 133.7751 },
+  "Germany": { lat: 51.1657, lon: 10.4515 },
+  "France": { lat: 46.2276, lon: 2.2137 },
+  "Ireland": { lat: 53.4129, lon: -8.2439 },
+  "Japan": { lat: 36.2048, lon: 138.2529 },
+  "Singapore": { lat: 1.3521, lon: 103.8198 },
+  "Italy": { lat: 41.8719, lon: 12.5674 },
+  "Netherlands": { lat: 52.1326, lon: 5.2913 },
   "New Zealand": { lat: -40.9006, lon: 174.886 },
   "South Korea": { lat: 35.9078, lon: 127.7669 },
-  Spain: { lat: 40.4637, lon: -3.7492 },
-  Sweden: { lat: 60.1282, lon: 18.6435 },
+  "Spain": { lat: 40.4637, lon: -3.7492 },
+  "Sweden": { lat: 60.1282, lon: 18.6435 },
 };
 
 const latLonToVector3 = (lat: number, lon: number, radius: number): THREE.Vector3 => {
@@ -37,61 +34,70 @@ const latLonToVector3 = (lat: number, lon: number, radius: number): THREE.Vector
   return new THREE.Vector3(x, y, z);
 };
 
+const vector3ToLatLon = (vector: THREE.Vector3, radius: number) => {
+  const { y } = vector;
+  const lat = 90 - (Math.acos(y / radius)) * 180 / Math.PI;
+  const lon = ((Math.atan2(vector.z, -vector.x)) * 180 / Math.PI) - 180;
+  return { lat, lon };
+};
+
 function CameraHeadlight() {
   const lightRef = useRef<THREE.DirectionalLight>(null!);
   const { camera } = useThree();
-
   useFrame(() => {
-  
     lightRef.current.position.copy(camera.position);
     lightRef.current.target.position.set(0, 0, 0);
     lightRef.current.target.updateMatrixWorld();
   });
-
   return <directionalLight ref={lightRef} intensity={1.5} color={0xffffff} />;
 }
 
 
 function GlobeMesh({
-  targetCountry,
-  onAnimationComplete,
-  controlsRef,
+  targetCountry, onAnimationComplete, controlsRef,
 }: {
-  targetCountry?: string;
-  onAnimationComplete?: () => void;
-  controlsRef: React.RefObject<OrbitControlsImpl | null>;
+  targetCountry?: string; onAnimationComplete?: () => void; controlsRef: React.RefObject<OrbitControlsImpl | null>;
 }) {
   const { camera } = useThree();
   const pinRef = useRef<THREE.Object3D>(null);
+  const animationRef = useRef<gsap.core.Tween>();
   const texture = useTexture("https://unpkg.com/three-globe/example/img/earth-day.jpg");
 
   useEffect(() => {
     const controls = controlsRef.current;
     if (controls) controls.autoRotate = !targetCountry;
 
+    if (animationRef.current) {
+      animationRef.current.kill();
+    }
+
     if (targetCountry && countryData[targetCountry]) {
-      const data = countryData[targetCountry];
-      const pinPosition = latLonToVector3(data.lat, data.lon, 1.05);
-      const cameraPosition = latLonToVector3(data.lat, data.lon, 2.5);
-
-      if (pinRef.current) {
-        pinRef.current.position.copy(pinPosition);
-        pinRef.current.visible = true;
-      }
-
-      if (controls) controls.enabled = false;
-
-      gsap.to(camera.position, {
-        x: cameraPosition.x,
-        y: cameraPosition.y,
-        z: cameraPosition.z,
-        duration: 2.5,
+      const targetCoords = countryData[targetCountry];
+      const startCoords = vector3ToLatLon(camera.position, camera.position.length());
       
-        ease: "sine.inOut", 
-        onUpdate: function () {
-          const progress = this.progress();
-          const pullBack = 0.4 * Math.sin(progress * Math.PI); 
-          camera.position.setLength(2.5 + pullBack);
+      let targetLon = targetCoords.lon;
+      const lon_distance = Math.abs(targetLon - startCoords.lon);
+      if (lon_distance > 180) {
+        if (targetLon > startCoords.lon) targetLon -= 360;
+        else targetLon += 360;
+      }
+      
+      const animationProxy = { lat: startCoords.lat, lon: startCoords.lon };
+      
+      animationRef.current = gsap.to(animationProxy, {
+        lat: targetCoords.lat,
+        lon: targetLon,
+        duration: 2.5,
+        ease: "power3.inOut",
+        onUpdate: () => {
+
+          const newPosition = latLonToVector3(animationProxy.lat, animationProxy.lon, 2.5);
+          
+          const progress = animationRef.current!.progress();
+          const pullBack = 0.5 * Math.sin(progress * Math.PI);
+          newPosition.setLength(2.5 + pullBack);
+
+          camera.position.copy(newPosition);
           camera.lookAt(0, 0, 0);
         },
         onComplete: () => {
@@ -99,13 +105,20 @@ function GlobeMesh({
           onAnimationComplete && onAnimationComplete();
         },
       });
+
+      const pinPosition = latLonToVector3(targetCoords.lat, targetCoords.lon, 1.05);
+      if (pinRef.current) {
+        pinRef.current.position.copy(pinPosition);
+        pinRef.current.visible = true;
+      }
+      if (controls) controls.enabled = false;
     } else {
       if (pinRef.current) pinRef.current.visible = false;
     }
   }, [targetCountry]);
 
   return (
-    <>
+    <group scale={1.2}> 
       <mesh>
         <sphereGeometry args={[1, 64, 64]} />
         <meshStandardMaterial map={texture} color="white" roughness={0.7} />
@@ -113,7 +126,7 @@ function GlobeMesh({
       <Billboard ref={pinRef as any} visible={false}>
         <Text fontSize={0.05} color="red">📍</Text>
       </Billboard>
-    </>
+    </group>
   );
 }
 
@@ -123,17 +136,22 @@ export default function Globe() {
   const [selectedCountry, setSelectedCountry] = useState<string | undefined>();
   const controlsRef = useRef<OrbitControlsImpl | null>(null);
 
+  const handleCountryClick = (country: string) => {
+    setSelectedCountry(prevSelected => prevSelected === country ? undefined : country);
+  };
+
   return (
-    <div style={{ display: "flex", height: "100vh" }}>
-      <div style={{ flex: 1 }}>
+    <div className="w-full h-screen bg-white flex flex-col justify-center items-center text-center p-4">
+      <h2 className="text-4xl md:text-5xl font-bold text-gray-800">Which is your dream country?</h2>
+      <p className="text-lg mt-2 text-gray-600">Explore study destinations and find your perfect match</p>
+      <div className="w-full h-[400px] md:h-[500px] my-4 relative cursor-grab active:cursor-grabbing">
         <Canvas camera={{ position: [0, 0, 3.5], fov: 60 }}>
           <ambientLight color="#ffffff" intensity={0.6} />
           <CameraHeadlight />
-
           <Suspense fallback={<Loader />}>
             <GlobeMesh
               targetCountry={selectedCountry}
-              onAnimationComplete={() => console.log("Done animating")}
+              onAnimationComplete={() => console.log("Animation Done")}
               controlsRef={controlsRef}
             />
           </Suspense>
@@ -150,16 +168,21 @@ export default function Globe() {
           />
         </Canvas>
       </div>
-      <div style={{ width: "250px", padding: "1rem", background: "#f0f0f0", borderLeft: "1px solid #ccc", overflowY: "auto" }}>
-        <h3>Select a Country</h3>
+      <div className="flex flex-wrap justify-center gap-3 md:gap-4 max-w-4xl">
         {Object.keys(countryData).map((country) => (
-          <button key={country} onClick={() => setSelectedCountry(country)} style={{ display: "block", margin: "0.25rem 0", padding: "0.5rem", width: "100%", background: "#007bff", color: "#fff", border: "none", borderRadius: "4px", cursor: "pointer" }}>
+          <button
+            key={country}
+            onClick={() => handleCountryClick(country)}
+            className={`px-5 py-2 rounded-full border transition-all duration-300 ease-in-out shadow-sm transform hover:scale-105 text-sm 
+              ${selectedCountry === country 
+                ? 'bg-blue-600 text-white border-blue-700 scale-105' 
+                : 'bg-white text-gray-700 border-gray-300 hover:bg-blue-600 hover:text-white hover:border-blue-700'
+              }`
+            }
+          >
             {country}
           </button>
         ))}
-        <button onClick={() => setSelectedCountry(undefined)} style={{ marginTop: "1rem", padding: "0.5rem", width: "100%", background: "#6c757d", color: "#fff", border: "none", borderRadius: "4px", cursor: "pointer" }}>
-          Reset Globe
-        </button>
       </div>
     </div>
   );
