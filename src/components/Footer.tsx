@@ -1,103 +1,88 @@
-// import SocialMediaLinks from "./SocialMediaLinks";
-import { Link } from "react-router-dom";
+import "./Footer.css"; // Using your original CSS
 
 const Footer = () => {
   return (
-    <footer className="bg-primary text-primary-foreground py-16">
-      <div className="container mx-auto px-4 lg:px-8">
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
-          {/* Company Info */}
-          <div>
-            <div className="flex items-center space-x-3 mb-6">
-              <div className="w-10 h-10 gradient-subtle rounded-lg flex items-center justify-center">
-                <span className="font-heading text-xs text-white font-bold">
-                  HW
-                </span>
-              </div>
-              <span className="font-heading text-xl font-bold">
-                HumbleWalking
-              </span>
-            </div>
-            <p className="font-body text-primary-foreground/80 mb-4">
-              Making quality international education accessible to students
-              worldwide.
-            </p>
-            {/* <SocialMediaLinks /> */}
+    <footer className="footer">
+      <div className="footer-container">
+        <div className="footer-column brand">
+          <div className="footer-logo">
+            <div className="circle-icon"></div>
+            <span className="brand-name">Humblewalking</span>
           </div>
-
-          {/* Quick Links */}
-          <div>
-            <h3 className="font-subheading text-lg font-semibold mb-4">
-              Quick Links
-            </h3>
-            <ul className="space-y-2">
-              <li>
-                <Link
-                  to="/about"
-                  className="font-body text-primary-foreground/80 hover:text-primary-foreground transition-colors"
-                >
-                  About Us
-                </Link>
-              </li>
-              <li>
-                <Link
-                  to="/services"
-                  className="font-body text-primary-foreground/80 hover:text-primary-foreground transition-colors"
-                >
-                  Services
-                </Link>
-              </li>
-              <li>
-                <Link
-                  to="/contact"
-                  className="font-body text-primary-foreground/80 hover:text-primary-foreground transition-colors"
-                >
-                  Contact
-                </Link>
-              </li>
-              <li>
-                <Link
-                  to="/tools"
-                  className="font-body text-primary-foreground/80 hover:text-primary-foreground transition-colors"
-                >
-                  Tools
-                </Link>
-              </li>
-            </ul>
-          </div>
-
-          {/* Services */}
-          <div>
-            <h3 className="font-subheading text-lg font-semibold mb-4">
-              Services
-            </h3>
-            <ul className="space-y-2 font-body text-primary-foreground/80">
-              <li>University Selection</li>
-              <li>Application Support</li>
-              <li>Visa Assistance</li>
-              <li>Test Preparation</li>
-            </ul>
-          </div>
-
-          {/* Contact Info */}
-          <div>
-            <h3 className="font-subheading text-lg font-semibold mb-4">
-              Contact Info
-            </h3>
-            <div className="space-y-2 font-body text-primary-foreground/80">
-              <p>123 Education Street</p>
-              <p>Study City, SC 12345</p>
-              <p>+1 (555) 123-4567</p>
-              <p>info@humblewalking.com</p>
-            </div>
+          <p>
+            Your trusted partner for overseas education. We guide students to
+            achieve their dreams of studying in top universities worldwide.
+          </p>
+          <div className="social-icons">
+            <a href="#">
+              <img
+                src="https://img.icons8.com/ios-filled/50/ffffff/facebook--v1.png"
+                alt="Facebook"
+              />
+            </a>
+            <a href="#">
+              <img
+                src="https://img.icons8.com/ios-filled/50/ffffff/twitter.png"
+                alt="Twitter"
+              />
+            </a>
+            <a href="#">
+              <img
+                src="https://img.icons8.com/ios-filled/50/ffffff/instagram-new.png"
+                alt="Instagram"
+              />
+            </a>
+            <a href="#">
+              <img
+                src="https://img.icons8.com/ios-filled/50/ffffff/linkedin.png"
+                alt="LinkedIn"
+              />
+            </a>
+            <a href="#">
+              <img
+                src="https://img.icons8.com/ios-filled/50/ffffff/youtube-play.png"
+                alt="YouTube"
+              />
+            </a>
           </div>
         </div>
 
-        {/* Bottom Bar */}
-        <div className="border-t border-primary-foreground/20 pt-8 text-center">
-          <p className="font-body text-primary-foreground/80">
-            © 2024 HumbleWalking. All rights reserved.
-          </p>
+        <div className="footer-column">
+          <h3>Services</h3>
+          <ul>
+            <li>University Selection</li>
+            <li>Application Support</li>
+            <li>Visa Guidance</li>
+            <li>Scholarship Assistance</li>
+          </ul>
+        </div>
+
+        <div className="footer-column">
+          <h3>Study Destinations</h3>
+          <ul>
+            <li>USA</li>
+            <li>UK</li>
+            <li>Canada</li>
+            <li>Australia</li>
+          </ul>
+        </div>
+
+        <div className="footer-column">
+          <h3>Contact</h3>
+          <ul>
+            <li>+1 (555) 123-4567</li>
+            <li>info@humblewalking.com</li>
+            <li>Live Chat Support</li>
+            <li>Book Consultation</li>
+          </ul>
+        </div>
+      </div>
+
+      <div className="footer-bottom">
+        <p>© 2024 Humblewalking. All rights reserved.</p>
+        <div className="footer-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
         </div>
       </div>
     </footer>
