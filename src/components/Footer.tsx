@@ -9,11 +9,11 @@ const Footer = () => {
           {/* Company Info */}
           <div>
             <div className="flex items-center space-x-3 mb-6">
-              <div className="w-10 h-10 gradient-subtle rounded-lg flex items-center justify-center">
-                <span className="font-heading text-xs text-white font-bold">
-                  HW
-                </span>
-              </div>
+              <img 
+                src="/logo-mascot.png" 
+                alt="HumbleWalking Logo" 
+                className="w-10 h-10 rounded-lg object-cover"
+              />
               <span className="font-heading text-xl font-bold">
                 HumbleWalking
               </span>

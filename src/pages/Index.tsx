@@ -3,6 +3,7 @@ import HeroSection from "../components/HeroSection";
 import FeaturesSection from "../components/FeaturesSection";
 import TestimonialsSection from "../components/TestimonialsSection";
 import ContactCTA from "../components/ContactCTA";
+import FAQ from "../components/FAQ";
 import Footer from "../components/Footer";
 import Globe from "../components/Globe1";
 // import "./src/index.css";
@@ -16,6 +17,9 @@ export default function Index() {
       <FeaturesSection />
       <TestimonialsSection />
       <ContactCTA />
+      <FAQ />
+      {/* Thin separator line */}
+      <div className="border-t border-gray-200 dark:border-gray-800"></div>
       <Footer />
     </>
   );
