@@ -11,6 +11,8 @@ import Careers from "./pages/Careers";
 import SuccessStories from "./pages/SuccessStories";
 import NotFound from "./pages/NotFound";
 import FrancePage from "./pages/FrancePage";
+import SwedenPage from "./pages/SwedenPage";
+import UKPage from "./pages/UKPage";
 
 const queryClient = new QueryClient();
 
@@ -28,6 +30,8 @@ const App = () => (
           <Route path="/careers" element={<Careers />} />
           <Route path="/success-stories" element={<SuccessStories />} />
           <Route path="/france" element={<FrancePage />} />
+          <Route path="/sweden" element={<SwedenPage />} />
+          <Route path="/uk" element={<UKPage />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
