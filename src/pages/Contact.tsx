@@ -2,11 +2,14 @@ import Header from "../components/Header";
 import Footer from "../components/Footer";
 // import CallbackForm from "../components/CallbackForm";
 // import Globe from "../components/Globe";
+import WhatsAppSticky from "../components/whatsapp_icon";
 
 const ContactPage = () => {
   return (
     <div className="min-h-screen">
       <Header />
+      <WhatsAppSticky />
+      {/* Thin separator line */}
       <div className="pt-20 pb-16">
         <div className="container mx-auto px-4 lg:px-8">
           <div className="text-center mb-12">

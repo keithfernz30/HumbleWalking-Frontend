@@ -1,6 +1,7 @@
 import React from "react";
 import Header from "../../src/components/Header";
 import Footer from "../components/Footer";
+import WhatsAppSticky from "../components/whatsapp_icon";
 
 const ContactPage: React.FC = () => {
   const styles = {
@@ -146,6 +147,7 @@ const ContactPage: React.FC = () => {
   return (
     <div style={styles.page}>
       <Header />
+      <WhatsAppSticky />
       <main style={styles.main}>
         <h1 style={styles.heading}>
           Get In <span style={styles.highlight}>Touch</span>
