@@ -54,7 +54,7 @@ const HeroSection: React.FC = () => {
     },
     {
       image:
-        "https://images.unsplash.com/photo-1544967882-4d2e72666ea8?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+        "https://www.kth.se/polopoly_fs/1.1248404.1731585408!/image/courtyard.webp",
       title: "KTH Royal Institute of Technology",
       subtitle: "Leading technical university since 1827",
       location: "Stockholm",
@@ -63,7 +63,7 @@ const HeroSection: React.FC = () => {
     },
     {
       image:
-        "https://images.unsplash.com/photo-1593707707571-e902cef1ea10?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+        "https://images.shiksha.com/mediadata/images/1534415817php9AZM1c.jpeg",
       title: "Uppsala University",
       subtitle: "Nordic's oldest university • Founded 1477",
       location: "Uppsala",
@@ -72,7 +72,7 @@ const HeroSection: React.FC = () => {
     },
     {
       image:
-        "https://images.unsplash.com/photo-1563789031959-4c8dd5ba8d5b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+        "https://studyinsweden.se/transformations/2021/09/SU-1024x683.jpg-1920x.jpg",
       title: "Stockholm University",
       subtitle: "Leading research & innovation hub",
       location: "Stockholm",
@@ -81,7 +81,7 @@ const HeroSection: React.FC = () => {
     },
     {
       image:
-        "https://images.unsplash.com/photo-1520637836862-4d197d17c0a0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+        "https://international.iitd.ac.in/internal/wp-content/uploads/2021/06/CH@.jpeg",
       title: "Chalmers University",
       subtitle: "Engineering & technology leader",
       location: "Gothenburg",

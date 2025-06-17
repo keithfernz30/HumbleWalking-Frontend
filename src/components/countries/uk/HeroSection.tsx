@@ -45,7 +45,7 @@ const HeroSection: React.FC = () => {
   const slides: Slide[] = [
     {
       image:
-        "https://images.unsplash.com/photo-1520637836862-4d197d17c0a0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+        "https://targett.uz/uploads/posts/post-1645869894.jpg",
       title: "University of Oxford",
       subtitle: "Founded in 1096 • 28 UK Prime Ministers",
       location: "Oxford",
@@ -54,7 +54,7 @@ const HeroSection: React.FC = () => {
     },
     {
       image:
-        "https://images.unsplash.com/photo-1520637736862-4d197d17c0a0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Cmglee_Cambridge_Trinity_College_Great_Court.jpg/500px-Cmglee_Cambridge_Trinity_College_Great_Court.jpg",
       title: "University of Cambridge",
       subtitle: "Founded in 1209 • 121 Nobel Prize winners",
       location: "Cambridge",
@@ -72,7 +72,7 @@ const HeroSection: React.FC = () => {
     },
     {
       image:
-        "https://images.unsplash.com/photo-1565882838629-df7b7c36a33b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+        "https://reachivy.com/uploads/top_university_mba/UCL.png",
       title: "University College London",
       subtitle: "London's global university since 1826",
       location: "London",
@@ -81,7 +81,7 @@ const HeroSection: React.FC = () => {
     },
     {
       image:
-        "https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+        "https://www.universityliving.com/blog/wp-content/uploads/2023/07/Banner-Image-University-of-Edinburgh.webp",
       title: "University of Edinburgh",
       subtitle: "Scotland's ancient university • Research excellence",
       location: "Edinburgh",
