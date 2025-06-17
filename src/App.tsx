@@ -10,6 +10,7 @@ import Tools from "./pages/Tools";
 import Careers from "./pages/Careers";
 import SuccessStories from "./pages/SuccessStories";
 import NotFound from "./pages/NotFound";
+import FrancePage from "./pages/FrancePage";
 
 const queryClient = new QueryClient();
 
@@ -26,7 +27,7 @@ const App = () => (
           <Route path="/tools" element={<Tools />} />
           <Route path="/careers" element={<Careers />} />
           <Route path="/success-stories" element={<SuccessStories />} />
-          {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
+          <Route path="/france" element={<FrancePage />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
