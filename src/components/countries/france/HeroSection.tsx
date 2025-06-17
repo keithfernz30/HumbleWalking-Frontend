@@ -195,9 +195,9 @@ const HeroSection: React.FC = () => {
       </div>
 
       {/* France Flag Accent */}
-      <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-blue-600 via-white to-red-600 shadow-sm"></div>
+      <div className="absolute top-0 left-0 w-full h-0.5 bg-gradient-to-r from-blue-600 via-white to-red-600 shadow-sm"></div>
 
-      <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-20">
+      <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-20">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center min-h-screen">
           {/* Left Content */}
           <div className="space-y-8 order-2 lg:order-1">
