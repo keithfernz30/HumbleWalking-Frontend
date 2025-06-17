@@ -1,5 +1,6 @@
 import { Button } from "./ui/button";
 import { ArrowRight, Play } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const Hero = () => {
   return (
@@ -42,9 +43,12 @@ const Hero = () => {
                 variant="outline"
                 size="lg"
                 className="font-body text-lg px-8 py-4"
+                asChild
               >
+                <Link to="/success-stories">
                 <Play className="mr-2 w-5 h-5" />
                 Watch Success Stories
+                </Link>
               </Button>
             </div>
 

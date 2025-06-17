@@ -2,6 +2,7 @@ import "./Footer.css"; // Using your original CSS
 
 const Footer = () => {
   return (
+
     <footer className="footer">
       <div className="footer-container">
         <div className="footer-column brand">
