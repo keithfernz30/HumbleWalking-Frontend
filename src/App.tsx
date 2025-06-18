@@ -11,6 +11,7 @@ import Careers from "./pages/Careers";
 import SuccessStories from "./pages/SuccessStories";
 import NotFound from "./pages/NotFound";
 import FrancePage from "./pages/FrancePage";
+import JapanPage from "./pages/JapanPage";
 
 import SpainPage from "./pages/SpainPage";
 import SwedenPage from "./pages/SwedenPage";
@@ -34,6 +35,7 @@ const App = () => (
           <Route path="/careers" element={<Careers />} />
           <Route path="/success-stories" element={<SuccessStories />} />
           <Route path="/france" element={<FrancePage />} />
+<<<<<<< HEAD
 
           <Route path="/spain" element={<SpainPage />} />
           
@@ -42,6 +44,9 @@ const App = () => (
           <Route path="/uk" element={<UKPage />} />
           <Route path="/ireland" element={<IrelandPage />} />
 
+=======
+          <Route path="/universities/japan" element={<JapanPage />} />
+>>>>>>> 7e25672 (Add complete Japan study guide with Hero and Card Sections)
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
