@@ -11,6 +11,7 @@ import Careers from "./pages/Careers";
 import SuccessStories from "./pages/SuccessStories";
 import NotFound from "./pages/NotFound";
 import FrancePage from "./pages/FrancePage";
+import SpainPage from "./pages/SpainPage";
 
 const queryClient = new QueryClient();
 
@@ -28,6 +29,8 @@ const App = () => (
           <Route path="/careers" element={<Careers />} />
           <Route path="/success-stories" element={<SuccessStories />} />
           <Route path="/france" element={<FrancePage />} />
+          <Route path="/spain" element={<SpainPage />} />
+          {/* Catch-all route for 404 Not Found */}
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>

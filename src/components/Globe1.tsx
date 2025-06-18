@@ -98,7 +98,7 @@ const universityData: Record<string, University[]> = {
     { name: "KAIST", link: "#" },
     { name: "Korea University", link: "#" },
   ],
-  Spain: [
+  "Spain": [
     { name: "University of Barcelona", link: "#" },
     { name: "Complutense University of Madrid", link: "#" },
     { name: "Autonomous University of Barcelona", link: "#" },
@@ -257,15 +257,18 @@ export default function Globe() {
 
   // Add this function to handle Learn More click
   const handleLearnMoreClick = () => {
-    if (selectedCountry === "France") {
-      navigate("/france");
-    } else {
-      // For other countries, use the existing URL pattern
-      navigate(
-        `/universities/${selectedCountry?.toLowerCase().replace(/ /g, "-")}`
-      );
-    }
-  };
+  if (selectedCountry === "France") {
+    navigate("/france");
+  } else if (selectedCountry === "Spain") {
+    navigate("/spain");
+  } else {
+    // For other countries, use the existing URL pattern
+    navigate(
+      `/universities/${selectedCountry?.toLowerCase().replace(/ /g, "-")}`
+    );
+  }
+};
+
 
   return (
     <div className="w-full h-screen bg-white flex flex-col justify-center items-center text-center p-4 relative overflow-hidden">
