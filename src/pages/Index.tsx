@@ -7,11 +7,14 @@ import FAQ from "../components/FAQ";
 import Footer from "../components/Footer";
 import Globe from "../components/Globe1";
 // import "./src/index.css";
+import WhatsAppSticky from "../components/whatsapp_icon";
 
 export default function Index() {
   return (
     <>
       <Header />
+      <WhatsAppSticky />
+
       <HeroSection />
       <Globe />
       <FeaturesSection />

@@ -151,7 +151,7 @@ function GlobeMesh({
 }) {
   const { camera } = useThree();
   const pinRef = useRef<THREE.Object3D>(null);
-  const animationRef = useRef<gsap.core.Tween>();
+  const animationRef = useRef<gsap.core.Tween | null>(null);
   const texture = useTexture(
     "https://unpkg.com/three-globe/example/img/earth-day.jpg"
   );
@@ -256,19 +256,71 @@ export default function Globe() {
   };
 
   // Add this function to handle Learn More click
-  const handleLearnMoreClick = () => {
-  if (selectedCountry === "France") {
-    navigate("/france");
-  } else if (selectedCountry === "Spain") {
-    navigate("/spain");
-  } else {
-    // For other countries, use the existing URL pattern
-    navigate(
-      `/universities/${selectedCountry?.toLowerCase().replace(/ /g, "-")}`
-    );
-  }
-};
+  // const handleLearnMoreClick = () => {
+  //   if (selectedCountry === "France") {
+  //     navigate("/france");
+  //   } else if (selectedCountry === "Sweden") {
+  //     navigate("/sweden");
+  //   } else if (selectedCountry === "United Kingdom") {
+  //     navigate("/uk");
+  //   } else if (selectedCountry === "United States") {
+  //     navigate("/us");
+  //   }
+  //   else if (selectedCountry === "Germany") {
+  //     navigate("/germany");
+  //   }
+  //   else if (selectedCountry === "Japan") {
+  //     navigate("/japan");
+  //   }
+  //   else if (selectedCountry === "Singapore") {
+  //     navigate("/singapore");
+  //   }
+  //   else if (selectedCountry === "Italy") {
+  //     navigate("/italy");
+  //   }
+  //   else if (selectedCountry === "Netherlands") {
+  //     navigate("/netherlands");
+  //   }
+  //   else if (selectedCountry === "New Zealand") {
+  //     navigate("/newzealand");
+  //   }
+  //   else if (selectedCountry === "South Korea") {
+  //     navigate("/southkorea");
+  //   }
+  //   else if (selectedCountry === "Spain") {
+  //     navigate("/spain");
+  //   }
+  //   else if (selectedCountry === "Ireland") {
+  //     navigate("/ireland");
+  //   }
+  // };
+  const countryRoutes: Record<string, string> = {
+    France: "/france",
+    Sweden: "/sweden",
+    "United Kingdom": "/uk",
+    "United States": "/us",
+    Germany: "/germany",
+    Japan: "/japan",
+    Singapore: "/singapore",
+    Italy: "/italy",
+    Netherlands: "/netherlands",
+    "New Zealand": "/newzealand",
+    "South Korea": "/southkorea",
+    Spain: "/spain",
+    Ireland: "/ireland",
+  };
 
+  const handleLearnMoreClick = () => {
+
+
+
+    if (selectedCountry) {
+      const route = countryRoutes[selectedCountry];
+      if (route) {
+        navigate(route);
+      }
+    }
+  };
 
   return (
     <div className="w-full h-screen bg-white flex flex-col justify-center items-center text-center p-4 relative overflow-hidden">
@@ -356,7 +408,7 @@ export default function Globe() {
         <div className="mt-6 text-right">
           <button
             onClick={handleLearnMoreClick}
-            className="inline-block bg-green-500 text-white font-semibold px-5 py-2 rounded-lg hover:bg-green-600 transition-colors"
+            className="inline-block bg-gradient-to-r from-black to-blue-800 text-white font-semibold px-5 py-2 rounded-lg transition-colors"
           >
             Learn More →
           </button>
