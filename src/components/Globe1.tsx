@@ -323,8 +323,8 @@ export default function Globe() {
   };
 
   return (
-    <div className="w-full h-screen bg-white flex flex-col justify-center items-center text-center p-4 relative overflow-hidden">
-      <h2 className="text-4xl md:text-5xl font-bold text-gray-800">
+    <div className="w-full h-screen bg-white flex flex-col justify-center items-center text-center p-4 relative overflow-hidden bg-white dark:bg-gray-900">
+      <h2 className="text-4xl md:text-5xl font-bold text-gray-800 pt-0 pb-16 text-gray-900 dark:text-gray-100">
         Which is your dream country?
       </h2>
       <p className="text-lg mt-2 text-gray-600">

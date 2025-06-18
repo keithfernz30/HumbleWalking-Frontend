@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Button } from "./ui/button";
 import { Menu, X, ChevronDown } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
+import DarkModeToggle from "./DarkModeToggle";
 
 const navigation = [
   { name: "About", href: "/about" },
@@ -16,7 +17,9 @@ const Header = () => {
   const location = useLocation();
 
   const isActive = (href: string) =>
-    href === "/" ? location.pathname === "/" : location.pathname.startsWith(href);
+    href === "/"
+      ? location.pathname === "/"
+      : location.pathname.startsWith(href);
 
   const renderNavLinks = (onClick?: () => void, className = "") =>
     navigation.map((item) => (
@@ -38,9 +41,9 @@ const Header = () => {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-3">
-            <img 
-              src="/logo-mascot.png" 
-              alt="HumbleWalking Logo" 
+            <img
+              src="/logo-mascot.png"
+              alt="HumbleWalking Logo"
               className="w-10 h-10 rounded-lg object-cover"
             />
             <span className="font-heading text-xl md:text-2xl font-bold text-foreground">
@@ -67,20 +70,21 @@ const Header = () => {
                 />
               </button>
               <div
-  className={`absolute z-50 top-full left-0 w-56 mt-2 rounded-md shadow-lg bg-white  border border-border transition-all duration-200 ${
-    isDropdownOpen ? "opacity-100 visible translate-y-0" : "opacity-0 invisible -translate-y-2"
-  }`}
->
-  <a
-    href="https://www.linkedin.com/groups/14719414/"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="block px-4 py-2 text-sm text-muted-foreground hover:bg-muted hover:text-foreground transition"
-  >
-    LinkedIn Community
-  </a>
-</div>
-
+                className={`absolute z-50 top-full left-0 w-56 mt-2 rounded-md shadow-lg bg-white dark:bg-gray-800 border border-border transition-all duration-200 ${
+                  isDropdownOpen
+                    ? "opacity-100 visible translate-y-0"
+                    : "opacity-0 invisible -translate-y-2"
+                }`}
+              >
+                <a
+                  href="https://www.linkedin.com/groups/14719414/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block px-4 py-2 text-sm text-muted-foreground hover:bg-muted hover:text-foreground transition"
+                >
+                  LinkedIn Community
+                </a>
+              </div>
             </div>
 
             <Link
@@ -91,28 +95,38 @@ const Header = () => {
             </Link>
           </nav>
 
-          {/* CTA Button */}
-          <div className="hidden lg:flex">
+          {/* Desktop Right Side - Dark Mode + CTA */}
+          <div className="hidden lg:flex items-center space-x-4">
+            <DarkModeToggle />
             <Button className="gradient-blue text-primary-foreground text-sm px-4 py-2 rounded-md">
-             Sign Up
+              Sign Up
             </Button>
           </div>
 
-          {/* Mobile Menu Toggle */}
-          <button
-            className="lg:hidden"
-            aria-label={isMenuOpen ? "Close menu" : "Open menu"}
-            onClick={() => setIsMenuOpen((prev) => !prev)}
-          >
-            {isMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
-          </button>
+          {/* Mobile Right Side - Dark Mode + Menu Toggle */}
+          <div className="lg:hidden flex items-center space-x-3">
+            <DarkModeToggle />
+            <button
+              aria-label={isMenuOpen ? "Close menu" : "Open menu"}
+              onClick={() => setIsMenuOpen((prev) => !prev)}
+            >
+              {isMenuOpen ? (
+                <X className="h-6 w-6" />
+              ) : (
+                <Menu className="h-6 w-6" />
+              )}
+            </button>
+          </div>
         </div>
 
         {/* Mobile Navigation */}
         {isMenuOpen && (
           <div className="lg:hidden bg-background border-t border-border">
             <div className="px-4 pt-4 pb-6 space-y-2">
-              {renderNavLinks(() => setIsMenuOpen(false), "block px-3 py-2 text-base")}
+              {renderNavLinks(
+                () => setIsMenuOpen(false),
+                "block px-3 py-2 text-base"
+              )}
 
               {/* Join Community Link for Mobile */}
               <a
