@@ -98,7 +98,7 @@ const universityData: Record<string, University[]> = {
     { name: "KAIST", link: "#" },
     { name: "Korea University", link: "#" },
   ],
-  Spain: [
+  "Spain": [
     { name: "University of Barcelona", link: "#" },
     { name: "Complutense University of Madrid", link: "#" },
     { name: "Autonomous University of Barcelona", link: "#" },
@@ -311,6 +311,9 @@ export default function Globe() {
   };
 
   const handleLearnMoreClick = () => {
+
+
+
     if (selectedCountry) {
       const route = countryRoutes[selectedCountry];
       if (route) {
