@@ -1,4 +1,4 @@
-// import { Toaster as Sonner } from "./components/ui/sonner";
+import { Toaster as Sonner } from "./components/ui/sonner";
 import { TooltipProvider } from "./components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
@@ -17,6 +17,7 @@ import SpainPage from "./pages/SpainPage";
 import SwedenPage from "./pages/SwedenPage";
 import UKPage from "./pages/UKPage";
 import IrelandPage from "./pages/IrelandPage";
+import SouthKoreaPage from "./pages/SouthKoreaPage";
 
 
 const queryClient = new QueryClient();
@@ -35,7 +36,6 @@ const App = () => (
           <Route path="/careers" element={<Careers />} />
           <Route path="/success-stories" element={<SuccessStories />} />
           <Route path="/france" element={<FrancePage />} />
-<<<<<<< HEAD
 
           <Route path="/spain" element={<SpainPage />} />
           
@@ -44,9 +44,9 @@ const App = () => (
           <Route path="/uk" element={<UKPage />} />
           <Route path="/ireland" element={<IrelandPage />} />
 
-=======
+          <Route path="/south-korea" element={<SouthKoreaPage />} />
+          
           <Route path="/universities/japan" element={<JapanPage />} />
->>>>>>> 7e25672 (Add complete Japan study guide with Hero and Card Sections)
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
