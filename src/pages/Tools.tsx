@@ -1,282 +1,138 @@
 import React, { useState } from "react";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
-import ContactPage from "../pages/ContactPage";
+import Contact_Page from "../components/tools/Contact_Page";
+import Gpa_calci from "../components/tools/Gpa_calci";
+import { motion } from "framer-motion";
 
 const StudyQuiz = () => (
-  <div
-    style={{
-      marginTop: "2rem",
-      background: "#fff",
-      padding: "2rem",
-      borderRadius: 12,
-    }}
-  >
+  <div style={{ marginTop: "2rem", background: "#fff", padding: "2rem", borderRadius: 12 }}>
     <h2>Study Quiz</h2>
     <p>
-      Coming soon: A quiz to guide your ideal study destination based on
-      preferences and background.
+      Coming soon: A quiz to guide your ideal study destination based on preferences and background.
     </p>
   </div>
 );
 
 const CountryComparison = () => (
-  <div
-    style={{
-      marginTop: "2rem",
-      background: "#fff",
-      padding: "2rem",
-      borderRadius: 12,
-    }}
-  >
+  <div style={{ marginTop: "2rem", background: "#fff", padding: "2rem", borderRadius: 12 }}>
     <h2>Country Comparison</h2>
     <p>
-      Explore a detailed comparison of top study destinations: USA, UK, Canada,
-      Australia and more.
+      Explore a detailed comparison of top study destinations: USA, UK, Canada, Australia and more.
     </p>
   </div>
 );
 
 const Tools = () => {
   const [activeTool, setActiveTool] = useState<string | null>(null);
-  const [cgpaYears, setCgpaYears] = useState<string[]>([""]);
-  const [result, setResult] = useState<{
-    avg: string;
-    usa: string;
-    uk: string;
-    canada: string;
-    message: string;
-  } | null>(null);
-
-  const handleCgpaChange = (index: number, value: string) => {
-    const updated = [...cgpaYears];
-    updated[index] = value;
-    setCgpaYears(updated);
-  };
-
-  const addYear = () => setCgpaYears([...cgpaYears, ""]);
-
-  const removeYear = (index: number) => {
-    const updated = [...cgpaYears];
-    updated.splice(index, 1);
-    setCgpaYears(updated);
-  };
-
-  const convertYearWiseGPA = () => {
-    const numbers = cgpaYears
-      .map(Number)
-      .filter((n) => !isNaN(n) && n >= 0 && n <= 10);
-    if (numbers.length !== cgpaYears.length) {
-      setResult({
-        avg: "-",
-        usa: "-",
-        uk: "-",
-        canada: "-",
-        message: "Please enter valid CGPAs between 0 and 10 for all years.",
-      });
-      return;
-    }
-
-    const avgCgpa = numbers.reduce((acc, val) => acc + val, 0) / numbers.length;
-    const usa = (avgCgpa / 10) * 4;
-    const uk =
-      avgCgpa >= 7.5
-        ? "First Class"
-        : avgCgpa >= 6.5
-        ? "Upper Second Class"
-        : avgCgpa >= 5.5
-        ? "Lower Second Class"
-        : "Third Class";
-    const canada = (avgCgpa / 10) * 4.3;
-
-    setResult({
-      avg: avgCgpa.toFixed(2),
-      usa: usa.toFixed(2),
-      uk,
-      canada: canada.toFixed(2),
-      message: "GPA successfully converted from average CGPA!",
-    });
-  };
 
   return (
-    <div className="min-h-screen bg-white dark:bg-gray-900">
-      <div
-        style={{ fontFamily: "Segoe UI, sans-serif", background: "#f8f9fb" }}
-      ></div>
+  <div style={{ fontFamily: "Segoe UI, sans-serif", background: "#f8f9fb", width: "100%" }}>
+    <Header />
 
-      <Header />
+    <div
+      style={{
+        display: "flex",
+        alignItems: "center",
+        justifyContent: "center",
+        padding: "5rem 1.5rem",
+        maxWidth: "1200px",
+        margin: "0 auto",
+        flexWrap: "wrap",
+        gap: "2rem",
+      }}
+    >
+      {/* Left Side - Image */}
+      <motion.div
+        initial={{ opacity: 0, x: -50 }}
+        animate={{ opacity: 1, x: 0 }}
+        transition={{ duration: 0.8 }}
+        style={{ flex: "1 1 350px", textAlign: "center" }}
+      >
+        <img
+          src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png"
+          alt="Study Tools"
+          style={{ width: "100%", maxWidth: "350px", height: "auto" }}
+        />
+      </motion.div>
 
-      <div style={{ padding: "5rem", textAlign: "center" }}>
-        <h1
-          style={{
-            fontSize: "2.5rem",
-            color: "#2c3e50",
-            marginBottom: "1rem",
-          }}
+      {/* Right Side - Content */}
+      <div style={{ flex: "1 1 500px", textAlign: "left" }}>
+        <motion.h1
+          initial={{ opacity: 0, y: -40 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+          style={{ fontSize: "2.5rem", marginBottom: "1rem" }}
         >
-          Student Tools and Services
-        </h1>
-        <p
+          <span style={{ color: "#2c3e50" }}>Explore </span>
+          <span style={{ color: "#1d4ed8", fontWeight: "bold" }}>Student Tools </span>
+          <span style={{ color: "#2c3e50" }}>and </span>
+          <span style={{ color: "#10b981", fontWeight: "bold" }}>Services</span>
+        </motion.h1>
+
+        <motion.p
+          initial={{ opacity: 0, y: -20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.3, duration: 0.8 }}
           style={{
             fontSize: "1.2rem",
             color: "#555",
-            maxWidth: "600px",
-            margin: "0 auto 2rem",
+            marginBottom: "2rem",
+            lineHeight: "1.8",
           }}
         >
-          Everything you need to plan your study abroad journey
-        </p>
+          Everything you need to plan your{" "}
+          <span style={{ color: "#e11d48", fontWeight: "bold" }}>Study Abroad</span> journey — from{" "}
+          <span style={{ color: "#4f46e5", fontWeight: "bold" }}>GPA calculators</span> to{" "}
+          <span style={{ color: "#16a34a", fontWeight: "bold" }}>Country comparisons</span>.
+        </motion.p>
 
-        {/* Buttons */}
         <div
           style={{
             display: "flex",
-            justifyContent: "center",
+            justifyContent: "flex-start",
             gap: "1rem",
             flexWrap: "wrap",
-            marginBottom: "2rem",
           }}
         >
-          <button onClick={() => setActiveTool("gpa")} style={buttonStyle}>
+          <button onClick={() => setActiveTool("gpa")} style={gradientButtonStyle}>
             GPA Calculator
           </button>
-          <button
-            onClick={() => setActiveTool("quiz")}
-            style={{ ...buttonStyle, backgroundColor: "#4caf50" }}
-          >
+          <button onClick={() => setActiveTool("quiz")} style={gradientButtonStyle}>
             Study Quiz
           </button>
-          <button
-            onClick={() => setActiveTool("callback")}
-            style={{ ...buttonStyle, backgroundColor: "#f39c12" }}
-          >
+          <button onClick={() => setActiveTool("Callback")} style={gradientButtonStyle}>
             Request Callback
           </button>
-          <button
-            onClick={() => setActiveTool("country")}
-            style={{ ...buttonStyle, backgroundColor: "#e74c3c" }}
-          >
+          <button onClick={() => setActiveTool("country")} style={gradientButtonStyle}>
             Country Comparison
           </button>
         </div>
-
-        {activeTool === "gpa" && (
-          <div style={toolBoxStyle}>
-            <h2 style={{ marginBottom: "0.5rem", color: "#2c3e50" }}>
-              GPA Converter Tool (Year-wise)
-            </h2>
-
-            {cgpaYears.map((val, index) => (
-              <div
-                key={index}
-                style={{
-                  display: "flex",
-                  gap: "1rem",
-                  alignItems: "center",
-                  marginBottom: "0.5rem",
-                }}
-              >
-                <input
-                  type="number"
-                  placeholder={`Year ${index + 1} CGPA`}
-                  value={val}
-                  onChange={(e) => handleCgpaChange(index, e.target.value)}
-                  style={inputStyle}
-                />
-                {cgpaYears.length > 1 && (
-                  <button
-                    onClick={() => removeYear(index)}
-                    style={{
-                      ...buttonStyle,
-                      backgroundColor: "#e74c3c",
-                      padding: "0.5rem 0.5rem",
-                    }}
-                  >
-                    Remove
-                  </button>
-                )}
-              </div>
-            ))}
-
-            <button
-              onClick={addYear}
-              style={{
-                ...buttonStyle,
-                backgroundColor: "#27ae60",
-                marginBottom: "0.5rem",
-              }}
-            >
-              Add Year
-            </button>
-
-            <button
-              onClick={convertYearWiseGPA}
-              style={{
-                ...buttonStyle,
-                width: "100%",
-                backgroundColor: "#5566aa",
-              }}
-            >
-              Convert GPA
-            </button>
-
-            {result && (
-              <div style={{ marginTop: "1.5rem", color: "#333" }}>
-                <p>
-                  <strong>Average CGPA:</strong> {result.avg}
-                </p>
-                <p>
-                  <strong>USA GPA:</strong> {result.usa}
-                </p>
-                <p>
-                  <strong>UK GPA:</strong> {result.uk}
-                </p>
-                <p>
-                  <strong>Canada GPA:</strong> {result.canada}
-                </p>
-                <p style={{ color: "#4b6cb7", marginTop: "0.5rem" }}>
-                  {result.message}
-                </p>
-              </div>
-            )}
-          </div>
-        )}
-
-        {activeTool === "quiz" && <StudyQuiz />}
-        {activeTool === "callback" && <ContactPage />}
-        {activeTool === "country" && <CountryComparison />}
       </div>
-
-      <Footer />
     </div>
-  );
+
+    {/* Tool Component Renderer */}
+    <div style={{ padding: "0 1rem", maxWidth: "1200px", margin: "0 auto" }}>
+      {activeTool === "quiz" && <StudyQuiz />}
+      {activeTool === "Callback" && <Contact_Page />}
+      {activeTool === "country" && <CountryComparison />}
+      {activeTool === "gpa" && <Gpa_calci />}
+    </div>
+
+    <Footer />
+  </div>
+);
+
 };
 
-const buttonStyle: React.CSSProperties = {
-  padding: "0.75rem 1.5rem",
-  backgroundColor: "#5566aa",
+const gradientButtonStyle: React.CSSProperties = {
+  padding: "0.5rem 1.5rem",
+  background: "linear-gradient(to right, rgb(36, 36, 37),rgb(63, 102, 208))",
   color: "white",
   border: "none",
   borderRadius: 6,
   fontSize: "1rem",
   cursor: "pointer",
-};
-
-const inputStyle: React.CSSProperties = {
-  width: "100%",
-  padding: "0.75rem",
-  fontSize: "1rem",
-  border: "1px solid #ccc",
-  borderRadius: 6,
-};
-
-const toolBoxStyle: React.CSSProperties = {
-  maxWidth: 600,
-  margin: "0 auto",
-  padding: "2rem",
-  background: "#fff",
-  borderRadius: "12px",
-  boxShadow: "0 4px 12px rgba(0,0,0,0.1)",
 };
 
 export default Tools;
