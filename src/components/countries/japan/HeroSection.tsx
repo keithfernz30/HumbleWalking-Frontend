@@ -44,7 +44,8 @@ const HeroSection: React.FC = () => {
 
   const slides: Slide[] = [
     {
-      image: "https://tse1.mm.bing.net/th/id/OIP.O_AYzAK9x2lpfCcnZjJrzAHaEf?r=0&rs=1&pid=ImgDetMain",
+      image:
+        "https://tse1.mm.bing.net/th/id/OIP.O_AYzAK9x2lpfCcnZjJrzAHaEf?r=0&rs=1&pid=ImgDetMain",
       title: "University of Tokyo",
       subtitle: "Japan’s Top National University",
       location: "Tokyo",
@@ -52,7 +53,8 @@ const HeroSection: React.FC = () => {
       ranking: "#1 in Japan",
     },
     {
-      image: "https://tse4.mm.bing.net/th/id/OIP.Tiogex0sBTplLa9gavYVfAHaE8?r=0&rs=1&pid=ImgDetMain",
+      image:
+        "https://tse4.mm.bing.net/th/id/OIP.Tiogex0sBTplLa9gavYVfAHaE8?r=0&rs=1&pid=ImgDetMain",
       title: "Kyoto University",
       subtitle: "Top Research & Nobel Laureates",
       location: "Kyoto",
@@ -60,7 +62,8 @@ const HeroSection: React.FC = () => {
       ranking: "#2 in Japan",
     },
     {
-      image: "https://tse3.mm.bing.net/th/id/OIP.NkNqSiClVck6I8eWdZt0DwHaEw?r=0&rs=1&pid=ImgDetMain",
+      image:
+        "https://tse3.mm.bing.net/th/id/OIP.NkNqSiClVck6I8eWdZt0DwHaEw?r=0&rs=1&pid=ImgDetMain",
       title: "Tokyo Institute of Technology",
       subtitle: "Engineering & Science Powerhouse",
       location: "Tokyo",
@@ -164,7 +167,6 @@ const HeroSection: React.FC = () => {
     }
   };
 
-
   return (
     <div className="relative min-h-screen bg-white overflow-hidden">
       {/* Decorative Background Elements */}
@@ -177,7 +179,7 @@ const HeroSection: React.FC = () => {
       {/* France Flag Accent */}
       <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-blue-600 via-white to-red-600 shadow-sm"></div>
 
-      <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-20">
+      <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-20">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center min-h-screen">
           {/* Left Content */}
           <div className="space-y-8 order-2 lg:order-1">
@@ -216,7 +218,10 @@ const HeroSection: React.FC = () => {
                 <span className="font-bold text-blue-600">
                   280,000+ international students
                 </span>{" "}
-                in Japan’s world-renowned universities. Experience world-class education, cutting-edge technology programs, and a rich cultural journey where ancient tradition meets modern innovation — all in the heart of Asia.
+                in Japan’s world-renowned universities. Experience world-class
+                education, cutting-edge technology programs, and a rich cultural
+                journey where ancient tradition meets modern innovation — all in
+                the heart of Asia.
               </p>
 
               {/* Action Buttons */}
