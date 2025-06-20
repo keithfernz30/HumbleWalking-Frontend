@@ -305,7 +305,7 @@ export default function Globe() {
     Italy: "/italy",
     Netherlands: "/netherlands",
     "New Zealand": "/newzealand",
-    "South Korea": "/southkorea",
+    "South Korea": "/south-korea",
     Spain: "/spain",
     Ireland: "/ireland",
   };
