@@ -15,7 +15,7 @@ interface Section {
   content: React.ReactNode;
 }
 
-const JapanStudyGuide = () => {
+const FranceStudyGuide = () => {
   const [activeSection, setActiveSection] = useState<string>("language");
 
   const sections: Section[] = [
@@ -27,32 +27,41 @@ const JapanStudyGuide = () => {
         <div className="space-y-6">
           <div className="bg-gray-50 p-4 rounded-lg">
             <h4 className="font-semibold text-gray-800 mb-3">
-              Japanese-Taught Programs
+              IELTS Requirements
             </h4>
-            <p className="text-sm text-gray-700">
-              Programs taught in Japanese require applicants to clear the <span className="font-medium">JLPT</span> (Japanese Language Proficiency Test), typically N1 or N2 level.
-            </p>
+            <div className="space-y-2">
+              <p>
+                <span className="font-medium">General:</span> Minimum overall IELTS band score of 6.0–6.5 is common, 
+                      with some top universities requiring 7.0 or higher.
+              </p>
+              <p>
+                <span className="font-medium">Section-wise:</span> Minimums
+                around 6.0 in each section (Listening, Reading, Writing,
+                Speaking)
+              </p>
+              <p>
+                <span className="font-medium">Top Universities:</span> Top South Korean universities generally require an 
+                  IELTS score between 5.5 and 7.0, with Seoul National University having the highest requirement.
+              </p>
+            </div>
           </div>
 
           <div className="bg-gray-50 p-4 rounded-lg">
             <h4 className="font-semibold text-gray-800 mb-3">
-              English-Taught Programs
+              TOEFL Requirements
             </h4>
-            <ul className="space-y-2 text-sm text-gray-700">
-              <li><span className="font-medium">TOEFL iBT:</span> Minimum score of 80+</li>
-              <li><span className="font-medium">IELTS:</span> Minimum band score of 6.0+</li>
-            </ul>
+            <div className="space-y-2">
+              <p>
+                <span className="font-medium">General:</span> Minimum TOEFL iBT score of 80 is common, but scores in the 90–100 range are more typical 
+                  for top-ranked universities.
+              </p>
+              <p>
+                <span className="font-medium">Section Requirements:</span> Some universities require minimum scores of 20–22 in each section
+                 (Reading, Listening, Speaking, Writing), especially for graduate programs.
+              </p>
+            </div>
           </div>
 
-          <div className="bg-blue-50 p-4 rounded-lg border-l-4 border-blue-400">
-            <h4 className="font-semibold text-blue-800 mb-2">
-              Language Support
-            </h4>
-            <ul className="list-disc list-inside space-y-1 text-blue-700">
-              <li>Japanese language courses available for international students</li>
-              <li>English-taught degree programs at many universities</li>
-            </ul>
-          </div>
         </div>
       ),
     },
@@ -64,396 +73,429 @@ const JapanStudyGuide = () => {
         <div className="space-y-6">
           <div className="grid md:grid-cols-2 gap-4">
             <div className="bg-gray-50 p-4 rounded-lg">
-              <h4 className="font-semibold text-gray-800 mb-3">Certificate of Eligibility (COE)</h4>
-              <ul className="text-sm text-gray-700 space-y-2">
-                <li><span className="font-medium">Step 1:</span> University applies on your behalf</li>
-                <li><span className="font-medium">Processing Time:</span> 1–3 months</li>
+              <h4 className="font-semibold text-gray-800 mb-3">
+                Short-stay Visa (C-3)
+              </h4>
+              <ul className="space-y-2 text-sm">
+                <li>
+                  <span className="font-medium">Duration:</span> Under 90 days
+                </li>
+                <li>
+                  <span className="font-medium">For:</span> Language courses, exchange programs, conferences, or short-term study.
+                
+                </li>
+                <li>
+                  <span className="font-medium">Work Rights:</span> None
+                </li>
+                <li>
+                  <span className="font-medium">Renewable:</span> No
+                </li>
               </ul>
             </div>
+
             <div className="bg-gray-50 p-4 rounded-lg">
-              <h4 className="font-semibold text-gray-800 mb-3">Student Visa Application</h4>
-              <ul className="text-sm text-gray-700 space-y-2">
-                <li><span className="font-medium">Step 2:</span> Apply at Japanese Embassy with COE</li>
-                <li><span className="font-medium">Processing Time:</span> 5–10 working days</li>
+              <h4 className="font-semibold text-gray-800 mb-3">
+                Long-stay Visa (D-2)
+              </h4>
+              <ul className="space-y-2 text-sm">
+                <li>
+                  <span className="font-medium">Duration:</span> 6+ months
+                </li>
+                <li>
+                  <span className="font-medium">For:</span> Full degree programs
+                </li>
+                <li>
+                  <span className="font-medium">Work Rights:</span> Up to 20 hours/week (part-time) during semesters; 
+                  full-time during vacations with approval.
+                </li>
+                <li>
+                  <span className="font-medium">Renewable:</span> Yes, can
+                  extend to match program duration
+                </li>
               </ul>
             </div>
           </div>
+
           <div className="bg-yellow-50 p-4 rounded-lg border-l-4 border-yellow-400">
-            <h4 className="font-semibold text-yellow-800 mb-2">Visa Types</h4>
-            <p className="text-yellow-700">
-              <span className="font-medium">College Student Visa:</span> 4-1-6 Category <br />
-              <span className="font-medium">Pre-College Student Visa:</span> For Japanese language schools
-            </p>
+            <h4 className="font-semibold text-yellow-800 mb-2">
+              Processing Information
+            </h4>
+            <div className="space-y-2 text-yellow-700">
+              <p>
+                <span className="font-medium">Processing Time:</span> 3-6
+                weeks on average
+              </p>
+              <p>
+                <span className="font-medium">Cost:</span> Varies by visa type
+                and nationality
+              </p>
+              <p>
+                <span className="font-medium">Note:</span> Apply 2–3 months in advance. ARC registration required within 90 days. Health insurance is mandatory.
+              </p>
+            </div>
           </div>
         </div>
       ),
     },
-
     {
-  id: "accommodation",
-  title: "Accommodation",
-  icon: <Home className="w-5 h-5" />,
-  content: (
-    <div className="space-y-6">
-      {/* On-Campus and Off-Campus Sections */}
-      <div className="grid md:grid-cols-2 gap-4">
-        {/* Dormitories */}
-        <div className="bg-gray-50 p-4 rounded-lg">
-          <h4 className="font-semibold text-gray-800 mb-3">
-            University Dormitories
-          </h4>
-          <ul className="space-y-2 text-sm">
-            <li>
-              <span className="font-medium">Cost:</span> $300–600 USD/month
-            </li>
-            <li>
-              <span className="font-medium">Facilities:</span> Basic furniture,
-              utilities may be included
-            </li>
-            <li>
-              <span className="font-medium">Proximity:</span> Located near or
-              inside campus
-            </li>
-            <li>
-              <span className="font-medium">Eligibility:</span> Often offered to
-              first-year international students
-            </li>
-          </ul>
+      id: "accommodation",
+      title: "Accommodation",
+      icon: <Home className="w-5 h-5" />,
+      content: (
+        <div className="space-y-6">
+          <div className="grid md:grid-cols-2 gap-4">
+            <div className="bg-gray-50 p-4 rounded-lg">
+              <h4 className="font-semibold text-gray-800 mb-3">
+                On-Campus (DORMITORIES)
+              </h4>
+              <ul className="space-y-2 text-sm">
+                <li>
+                  <span className="font-medium">Cost:</span> ₩300,000–800,000/month
+                </li>
+                <li>
+                  <span className="font-medium">Facilities:</span> Furnished room, internet, utilities included, shared bathrooms, common areas, sometimes meal plan
+                </li>
+                <li>
+                  <span className="font-medium">Availability:</span> Limited,
+                  priority for full-degree students
+                </li>
+                <li>
+                  <span className="font-medium">Lease:</span> Aligned with
+                  academic calendar
+                </li>
+              </ul>
+            </div>
+
+            <div className="bg-gray-50 p-4 rounded-lg">
+              <h4 className="font-semibold text-gray-800 mb-3">Off-Campus</h4>
+              <ul className="space-y-2 text-sm">
+                <li>
+                  <span className="font-medium">Shared Flats/Goshiwon:</span> Cheaper
+                  option, shared utilities
+                </li>
+                <li>
+                  <span className="font-medium">Individual Rentals:</span> More
+                  expensive, full responsibility
+                </li>
+                <li>
+                  <span className="font-medium">Facilities:</span> Tenant
+                  responsible for utilities, internet, furniture
+                </li>
+                <li>
+                  <span className="font-medium">Lease:</span> Standard
+                  agreements, typically 6–12 months, deposits required
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div className="bg-green-50 p-4 rounded-lg border-l-4 border-green-400">
+            <h4 className="font-semibold text-green-800 mb-2">
+              Key Considerations
+            </h4>
+            <ul className="list-disc list-inside space-y-1 text-green-700">
+              <li>
+                Budget carefully - on-campus may include amenities, off-campus
+                requires separate budgeting
+              </li>
+              <li>Consider proximity to campus and commuting costs</li>
+              <li>
+                On-campus ideal for socializing, off-campus offers more privacy and flexibility
+              </li>
+              <li>Read all lease terms and deposit requirements carefully before signing
+              </li>
+            </ul>
+          </div>
         </div>
-
-        {/* Off-Campus Options */}
-        <div className="bg-gray-50 p-4 rounded-lg">
-          <h4 className="font-semibold text-gray-800 mb-3">Off-Campus</h4>
-          <ul className="space-y-2 text-sm">
-            <li>
-              <span className="font-medium">Shared Apartments:</span> $400–800
-              USD/month, shared kitchen and bath
-            </li>
-            <li>
-              <span className="font-medium">Private Apartments:</span> $800–1500
-              USD/month, may require key money
-            </li>
-            <li>
-              <span className="font-medium">Guesthouses:</span> $500–900
-              USD/month, communal spaces and events
-            </li>
-            <li>
-              <span className="font-medium">Responsibility:</span> Tenant
-              responsible for bills, internet, contracts
-            </li>
-          </ul>
-        </div>
-      </div>
-
-      {/* Key Considerations Section */}
-      <div className="bg-green-50 p-4 rounded-lg border-l-4 border-green-400">
-        <h4 className="font-semibold text-green-800 mb-2">
-          Key Considerations
-        </h4>
-        <ul className="list-disc list-inside space-y-1 text-green-700">
-          <li>Compare pricing and location across types</li>
-          <li>
-            Dormitories are cheaper but limited in availability; apply early
-          </li>
-          <li>
-            Private apartments may require key money and guarantors
-          </li>
-          <li>
-            Guesthouses are ideal for short-term, flexible stays with community
-          </li>
-        </ul>
-      </div>
-    </div>
-  ),
-},
-
+      ),
+    },
     {
-  id: "internship",
-  title: "Internship Process",
-  icon: <BookOpen className="w-5 h-5" />,
-  content: (
-    <div className="space-y-6">
-      {/* Highlight Box */}
-      <div className="bg-green-50 p-4 rounded-lg border-l-4 border-green-400">
-        <h4 className="font-semibold text-green-800 mb-3">
-          Japan Internship Process
-        </h4>
-        <p className="text-green-700 mb-2">
-          In Japan, internships are available in various formats — short-term,
-          long-term, paid, or unpaid. While not always mandatory, they offer
-          valuable exposure to Japan's unique corporate culture and can
-          strengthen job placement chances post-study.
-        </p>
-        <p className="text-green-700">
-          Internships are often coordinated through university career offices,
-          faculty recommendations, or dedicated programs by companies like Sony,
-          Panasonic, and SoftBank.
-        </p>
-      </div>
-
-      {/* Step-wise Process */}
-      <div className="space-y-4">
-        {/* Step 1 */}
-        <div className="flex items-start space-x-3">
-          <div className="bg-blue-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">
-            1
-          </div>
-          <div>
-            <h5 className="font-semibold text-gray-800">
-              Start Early & Research
-            </h5>
-            <p className="text-gray-600 text-sm">
-              Many internships have early deadlines. Explore your university
-              portal, corporate internship pages, or platforms like Hello
-              Intern Japan.
-            </p>
-          </div>
-        </div>
-
-        {/* Step 2 */}
-        <div className="flex items-start space-x-3">
-          <div className="bg-blue-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">
-            2
-          </div>
-          <div>
-            <h5 className="font-semibold text-gray-800">
-              Prepare Application Materials
-            </h5>
-            <p className="text-gray-600 text-sm">
-              Japanese-style resume (Rirekisho), cover letter, and possibly
-              university recommendation letter are commonly required.
-            </p>
-          </div>
-        </div>
-
-        {/* Step 3 */}
-        <div className="flex items-start space-x-3">
-          <div className="bg-blue-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">
-            3
-          </div>
-          <div>
-            <h5 className="font-semibold text-gray-800">
-              Visa & Documentation
-            </h5>
-            <p className="text-gray-600 text-sm">
-              You may need to notify your university or apply for permission if
-              the internship exceeds allowed hours on a student visa.
-            </p>
-          </div>
-        </div>
-
-        {/* Step 4 */}
-        <div className="flex items-start space-x-3">
-          <div className="bg-blue-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">
-            4
-          </div>
-          <div>
-            <h5 className="font-semibold text-gray-800">
-              Understand the Workplace Culture
-            </h5>
-            <p className="text-gray-600 text-sm">
-              Punctuality, hierarchy, and etiquette are key in Japanese
-              workplaces. Attend orientation sessions if offered.
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  ),
-},
-
-    {
-      id: "healthcare",
-      title: "Healthcare System",
+      id: "immigration",
+      title: "Immigration & Work",
       icon: <Users className="w-5 h-5" />,
       content: (
         <div className="space-y-6">
           <div className="bg-gray-50 p-4 rounded-lg">
-            <h4 className="font-semibold text-gray-800 mb-3">National Health Insurance</h4>
-            <ul className="space-y-2 text-sm text-gray-700">
-              <li><span className="font-medium">Mandatory:</span> ~$200 USD/year</li>
-              <li><span className="font-medium">Coverage:</span> 70% of medical expenses</li>
+            <h4 className="font-semibold text-gray-800 mb-3">
+              Post-Study Work Visa Options
+            </h4>
+            <div className="space-y-3">
+              <div className="border-l-4 border-blue-400 pl-3">
+                <h5 className="font-medium text-blue-800">
+                  Job-Seeking Visa (D-10)
+                </h5>
+                <p className="text-sm text-blue-700">
+                  6-month visa (extendable up to 2 years) allowing graduates to seek employment or internships
+                </p>
+              </div>
+              <div className="border-l-4 border-purple-400 pl-3">
+                <h5 className="font-medium text-purple-800">E-Series Work Visas (E-1 to E-7)</h5>
+                <p className="text-sm text-purple-700">
+                  Full-time professional work visa granted after securing a job offer with employer sponsorship
+                </p>
+              </div>
+              
+            </div>
+          </div>
+
+          <div className="bg-blue-50 p-4 rounded-lg">
+            <h4 className="font-semibold text-blue-800 mb-3">
+              Permanent Residency (PR) Requirements
+            </h4>
+            <ul className="space-y-2 text-blue-700">
+              <li>
+                <span className="font-medium">Residency:</span> Continuous
+                5-year residence in Korea
+              </li>
+              <li>
+                <span className="font-medium">Employment:</span> Stable job and
+                income
+              </li>
+              <li>
+                <span className="font-medium">Work Permit:</span> Valid visa status during the entire 5-year period
+              </li>
+              <li>
+                <span className="font-medium">Integration:</span> Korean language proficiency, good civic record, and financial stability
+              </li>
             </ul>
           </div>
 
-          <div className="bg-blue-50 p-4 rounded-lg border-l-4 border-blue-400">
-            <h4 className="font-semibold text-blue-800 mb-2">University Health Services</h4>
-            <p className="text-blue-700 text-sm">
-              On-campus health centers available; English-speaking doctors in major cities.
+          <div className="bg-red-50 p-4 rounded-lg border-l-4 border-red-400">
+            <h4 className="font-semibold text-red-800 mb-2">
+              Work Hour Restrictions
+            </h4>
+            <p className="text-red-700">
+              Maximum 20 hours per week during semesters; full-time allowed during vacation (with prior approval)
             </p>
           </div>
         </div>
       ),
     },
-{
-  id: "holidays",
-  title: "National Holidays",
-  icon: <Calendar className="w-5 h-5" />,
-  content: (
-    <div className="space-y-4">
-      <div className="bg-blue-50 p-4 rounded-lg">
-        <h4 className="font-semibold text-blue-800 mb-3">
-          Public Holidays in Japan
-        </h4>
-        <p className="text-blue-700 text-sm mb-4">
-          Knowing Japan’s public holidays helps with planning your travel,
-          academic schedule, and cultural experiences.
-        </p>
-      </div>
+    {
+      id: "internship",
+      title: "Internship Process",
+      icon: <BookOpen className="w-5 h-5" />,
+      content: (
+        <div className="space-y-6">
+          <div className="bg-green-50 p-4 rounded-lg border-l-4 border-green-400">
+            <h4 className="font-semibold text-green-800 mb-3">
+              Internship Agreement Process
+            </h4>
+            <p className="text-green-700 mb-3">
+             Once you've secured an internship offer, you’ll need to complete an internship agreement. 
+             This agreement must be approved by you, your university, and the host company before you can begin the internship.
+            </p>
+          </div>
 
-      <div className="overflow-x-auto">
-        <table className="w-full border-collapse border border-gray-300">
-          <thead>
-            <tr className="bg-gray-100">
-              <th className="border border-gray-300 px-4 py-2 text-left">
-                Date
-              </th>
-              <th className="border border-gray-300 px-4 py-2 text-left">
-                English Name
-              </th>
-              <th className="border border-gray-300 px-4 py-2 text-left">
-                Local Name
-              </th>
-              <th className="border border-gray-300 px-4 py-2 text-left">
-                Remarks
-              </th>
-            </tr>
-          </thead>
-          <tbody>
-            {[
-              {
-                date: "1 January",
-                english: "New Year’s Day",
-                local: "元日 (Ganjitsu)",
-                remarks: "Start of the new year",
-              },
-              {
-                date: "2nd Monday of January",
-                english: "Coming of Age Day",
-                local: "成人の日 (Seijin no Hi)",
-                remarks: "Celebrates turning 20",
-              },
-              {
-                date: "11 February",
-                english: "National Foundation Day",
-                local: "建国記念の日 (Kenkoku Kinen no Hi)",
-                remarks: "Founding of the nation",
-              },
-              {
-                date: "29 April",
-                english: "Showa Day",
-                local: "昭和の日 (Shōwa no Hi)",
-                remarks: "Part of Golden Week",
-              },
-              {
-                date: "3 May",
-                english: "Constitution Memorial Day",
-                local: "憲法記念日 (Kenpō Kinenbi)",
-                remarks: "Part of Golden Week",
-              },
-              {
-                date: "4 May",
-                english: "Greenery Day",
-                local: "みどりの日 (Midori no Hi)",
-                remarks: "Part of Golden Week",
-              },
-              {
-                date: "5 May",
-                english: "Children’s Day",
-                local: "こどもの日 (Kodomo no Hi)",
-                remarks: "Part of Golden Week",
-              },
-              {
-                date: "3rd Monday of July",
-                english: "Marine Day",
-                local: "海の日 (Umi no Hi)",
-                remarks: "Celebrate the ocean",
-              },
-              {
-                date: "11 August",
-                english: "Mountain Day",
-                local: "山の日 (Yama no Hi)",
-                remarks: "Appreciate Japan’s mountains",
-              },
-              {
-                date: "3rd Monday of September",
-                english: "Respect for the Aged Day",
-                local: "敬老の日 (Keirō no Hi)",
-                remarks: "Honors the elderly",
-              },
-              {
-                date: "23 September",
-                english: "Autumn Equinox",
-                local: "秋分の日 (Shūbun no Hi)",
-                remarks: "Seasonal change celebration",
-              },
-              {
-                date: "3rd Monday of October",
-                english: "Sports Day",
-                local: "スポーツの日 (Supōtsu no Hi)",
-                remarks: "Promotes health & sports",
-              },
-              {
-                date: "3 November",
-                english: "Culture Day",
-                local: "文化の日 (Bunka no Hi)",
-                remarks: "Promotes culture & arts",
-              },
-              {
-                date: "23 November",
-                english: "Labor Thanksgiving Day",
-                local: "勤労感謝の日 (Kinrō Kansha no Hi)",
-                remarks: "Thanks for labor & production",
-              },
-              {
-                date: "23 February",
-                english: "Emperor’s Birthday",
-                local: "天皇誕生日 (Tennō Tanjōbi)",
-                remarks: "Birthday of current emperor",
-              },
-            ].map((holiday, index) => (
-              <tr
-                key={index}
-                className={index % 2 === 0 ? "bg-gray-50" : "bg-white"}
-              >
-                <td className="border border-gray-300 px-4 py-2 text-sm">
-                  {holiday.date}
-                </td>
-                <td className="border border-gray-300 px-4 py-2 text-sm font-medium">
-                  {holiday.english}
-                </td>
-                <td className="border border-gray-300 px-4 py-2 text-sm font-italic">
-                  {holiday.local}
-                </td>
-                <td className="border border-gray-300 px-4 py-2 text-sm text-gray-600">
-                  {holiday.remarks}
-                </td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
-    </div>
-  ),
-}
+          <div className="space-y-4">
+            <div className="flex items-start space-x-3">
+              <div className="bg-blue-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">
+                1
+              </div>
+              <div>
+                <h5 className="font-semibold text-gray-800">
+                  Confirm the Details
+                </h5>
+                <p className="text-gray-600 text-sm">
+                  Make sure the start date, duration, role, and payment terms (paid or unpaid) are clearly defined.
+                </p>
+              </div>
+            </div>
 
+            <div className="flex items-start space-x-3">
+              <div className="bg-blue-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">
+                2
+              </div>
+              <div>
+                <h5 className="font-semibold text-gray-800">
+                  Talk to Your University
+                </h5>
+                <p className="text-gray-600 text-sm">
+                  Your university will help provide the internship agreement and assist with applying for any necessary approvals 
+                </p>
+              </div>
+            </div>
+
+            <div className="flex items-start space-x-3">
+              <div className="bg-blue-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">
+                3
+              </div>
+              <div>
+                <h5 className="font-semibold text-gray-800">
+                  Follow Korean Regualtions
+                </h5>
+                <p className="text-gray-600 text-sm">
+                  For paid internships, immigration approval is required. 
+                  Unpaid or for-credit internships through your university generally do not need separate approval.
+                </p>
+              </div>
+            </div>
+
+            <div className="flex items-start space-x-3">
+              <div className="bg-blue-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">
+                4
+              </div>
+              <div>
+                <h5 className="font-semibold text-gray-800">
+                  Get the Signatures
+                </h5>
+                <p className="text-gray-600 text-sm">
+                  You, your university, and the company must all sign the internship agreement before you begin.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      ),
+    },
+    {
+      id: "holidays",
+      title: "National Holidays",
+      icon: <Calendar className="w-5 h-5" />,
+      content: (
+        <div className="space-y-4">
+          <div className="bg-blue-50 p-4 rounded-lg">
+            <h4 className="font-semibold text-blue-800 mb-3">
+              Public Holidays in South Korea
+            </h4>
+            <p className="text-blue-700 text-sm mb-4">
+              Knowing these will help you plan your academic schedule and travels during your studies.
+            </p>
+          </div>
+
+          <div className="overflow-x-auto">
+            <table className="w-full border-collapse border border-gray-300">
+              <thead>
+                <tr className="bg-gray-100">
+                  <th className="border border-gray-300 px-4 py-2 text-left">
+                    Date
+                  </th>
+                  <th className="border border-gray-300 px-4 py-2 text-left">
+                    English Name
+                  </th>
+                  <th className="border border-gray-300 px-4 py-2 text-left">
+                    Local Name
+                  </th>
+                  <th className="border border-gray-300 px-4 py-2 text-left">
+                    Remarks
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                {[
+                  {
+                    date: "1 January",
+                    english: "New Year's Day",
+                    local: "신정 (Sinjeong)",
+                    remarks: "Gregorian new year",
+                  },
+                  {
+                    date: "27–30 January",
+                    english: "Korean New Year (Seollal)",
+                    local: "설날 (Seollal)",
+                    remarks: "Lunar New Year holiday period",
+                  },
+                  {
+                    date: "1 March",
+                    english: "Independence Movement Day",
+                    local: "3·1절 (Samil-jeol)",
+                    remarks: "Commemorates 1919 independence movement",
+                  },
+                  {
+                    date: "5 May",
+                    english: "Children’s Day",
+                    local: "어린이날 (Eorininal)",
+                    remarks: "Celebrates children; often paired with Buddha’s Day",
+                  },
+                  {
+                    date: "May Vary",
+                    english: "Buddha’s Birthday",
+                    local: "부처님 오신 날",
+                    remarks: "Traditional festival, temple lanterns",
+                  },
+                  {
+                    date: "6 June",
+                    english: "Memorial Day",
+                    local: "현충일 (Hyeonchung-il)",
+                    remarks: "Honors war and military sacrifices",
+                  },
+                  {
+                    date: "15 August",
+                    english: "Liberation Day",
+                    local: "광복절 (Gwangbokjeol)",
+                    remarks: "Liberation from Japanese rule in 1945",
+                  },
+                  {
+                    date: "3 October",
+                    english: "National Foundation Day",
+                    local: "개천절 (Gaecheonjeol)",
+                    remarks: "Celebrates founding of the first Korean state",
+                  },
+                  {
+                    date: "5-7 October",
+                    english: "Chuseok & Surrounding Holidays",
+                    local: "추석 (Chuseok)",
+                    remarks: "Major harvest festival",
+                  },
+                  {
+                    date: "9 October",
+                    english: "Hangeul Proclamation Day",
+                    local: "한글날 (Hangeulnal)",
+                    remarks: "Celebrates the invention of the Korean alphabet",
+                  },
+                  {
+                    date: "25 December",
+                    english: "Christmas Day",
+                    local: "성탄절 (Seongtanjeol)",
+                    remarks: "Western holiday; widely observed",
+                  },
+                  
+                ].map((holiday, index) => (
+                  <tr
+                    key={index}
+                    className={index % 2 === 0 ? "bg-gray-50" : "bg-white"}
+                  >
+                    <td className="border border-gray-300 px-4 py-2 text-sm">
+                      {holiday.date}
+                    </td>
+                    <td className="border border-gray-300 px-4 py-2 text-sm font-medium">
+                      {holiday.english}
+                    </td>
+                    <td className="border border-gray-300 px-4 py-2 text-sm font-italic">
+                      {holiday.local}
+                    </td>
+                    <td className="border border-gray-300 px-4 py-2 text-sm text-gray-600">
+                      {holiday.remarks}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      ),
+    },
   ];
 
   return (
     <div className="max-w-6xl mx-auto p-6 bg-white">
       <div className="text-center mb-8">
         <h1 className="text-3xl font-bold text-gray-800 mb-2">
-          Complete Guide to Studying & Living in Japan
+          Complete Guide to Studying & Working in South Korea
         </h1>
         <p className="text-gray-600">
-          Everything you need to know about language, visas, housing, health & more
+          Everything you need to know about language requirements, visas,
+          accommodation, and more
         </p>
       </div>
 
       <div className="grid lg:grid-cols-4 gap-6">
+        {/* Navigation Sidebar */}
         <div className="lg:col-span-1">
           <div className="bg-gray-50 rounded-lg p-4 sticky top-6">
-            <h3 className="font-semibold text-gray-800 mb-4">Quick Navigation</h3>
+            <h3 className="font-semibold text-gray-800 mb-4">
+              Quick Navigation
+            </h3>
             <nav className="space-y-2">
               {sections.map((section) => (
                 <button
@@ -473,6 +515,7 @@ const JapanStudyGuide = () => {
           </div>
         </div>
 
+        {/* Main Content */}
         <div className="lg:col-span-3">
           <div className="bg-white border border-gray-200 rounded-lg shadow-sm">
             {sections.map((section) => (
@@ -499,7 +542,9 @@ const JapanStudyGuide = () => {
         <div className="bg-gray-50 rounded-lg p-6">
           <h3 className="font-semibold text-gray-800 mb-2">Important Note</h3>
           <p className="text-gray-600 text-sm">
-            Always verify requirements with official university websites and the Japanese Embassy. This guide provides general information from current sources.
+            Always verify requirements with official university websites and
+            South Korea government sources, as policies and requirements can change.
+            This guide provides general information based on current data.
           </p>
         </div>
       </div>
@@ -507,4 +552,4 @@ const JapanStudyGuide = () => {
   );
 };
 
-export default JapanStudyGuide;
+export default FranceStudyGuide;

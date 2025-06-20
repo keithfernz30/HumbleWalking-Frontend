@@ -44,28 +44,49 @@ const HeroSection: React.FC = () => {
 
   const slides: Slide[] = [
     {
-      image: "https://tse1.mm.bing.net/th/id/OIP.O_AYzAK9x2lpfCcnZjJrzAHaEf?r=0&rs=1&pid=ImgDetMain",
-      title: "University of Tokyo",
-      subtitle: "Japan’s Top National University",
-      location: "Tokyo",
+      image:
+        "https://en.snu.ac.kr/webdata/eng/gallery/thumb/3aazf10z25bza2fzc93z253za81zf38z4dcza21z8b.jpg",
+      title: "Seoul National University",
+      subtitle: "South Korea’s top national university, known for academic excellence.",
+      location: "Seoul,Seoul Special City",
       students: "28,000 students",
-      ranking: "#1 in Japan",
+      ranking: "#1 Seoul National University (SNU) in South Korea",
     },
     {
-      image: "https://tse4.mm.bing.net/th/id/OIP.Tiogex0sBTplLa9gavYVfAHaE8?r=0&rs=1&pid=ImgDetMain",
-      title: "Kyoto University",
-      subtitle: "Top Research & Nobel Laureates",
-      location: "Kyoto",
-      students: "23,000 students",
-      ranking: "#2 in Japan",
+      image:
+        "https://images.shiksha.com/mediadata/images/1637567341phplfsQ65.jpeg",
+      title: "KAIST",
+      subtitle: "Leading science and tech university focused on innovation.",
+      location: "Daejeon,Daejeon Metropolitan City",
+      students: "10,000+ students",
+      ranking: "#2 Engineering & Technology",
     },
     {
-      image: "https://tse3.mm.bing.net/th/id/OIP.NkNqSiClVck6I8eWdZt0DwHaEw?r=0&rs=1&pid=ImgDetMain",
-      title: "Tokyo Institute of Technology",
-      subtitle: "Engineering & Science Powerhouse",
-      location: "Tokyo",
-      students: "10,000 students",
-      ranking: "#1 in Engineering",
+      image:
+        "https://www.postech.ac.kr/_res/postech/eng/img/main/img_guide_4.png",
+      title: "POSTECH",
+      subtitle: "Elite research university for science and engineering.",
+      location: "Pohang,Gyeongsangbuk-do (North Gyeongsang Province)",
+      students: "3,000+ students",
+      ranking: "#3 STEM-focused institution",
+    },
+    {
+      image:
+        "https://biz.korea.ac.kr/images/sub/undergraduate_img06.png",
+      title: "Korea University",
+      subtitle: "Prestigious private university, strong in law and business.",
+      location: "Seoul,Seoul Special City",
+      students: "28,000+ students",
+      ranking: "#4 Business & Law",
+    },
+    {
+      image:
+        "https://www.hanyang.ac.kr/image/journal/article?img_id=13383129&t=1749688674017",
+      title: "Hanyang University",
+      subtitle: "Renowned for engineering and industry ties.",
+      location: "Seoul,Seoul Special City",
+      students: "4,500 students",
+      ranking: "#5 Hanyang University of Korea",
     },
   ];
 
@@ -73,60 +94,60 @@ const HeroSection: React.FC = () => {
     {
       icon: <Users className="w-6 h-6" />,
       label: "Population",
-      value: "125.7M",
-      detail: "11th largest globally",
-      color: "from-red-600 to-red-800",
-      bgColor: "bg-red-50",
-      textColor: "text-red-700",
+      value: "51.67M",
+      detail: "29th largest globally",
+      color: "from-red-600 to-blue-800",
+      bgColor: "bg-blue-50",
+      textColor: "text-blue-700",
     },
     {
       icon: <GraduationCap className="w-6 h-6" />,
       label: "Universities",
-      value: "800+",
-      detail: "World-class institutions",
-      color: "from-pink-600 to-pink-800",
-      bgColor: "bg-pink-50",
-      textColor: "text-pink-700",
+      value: "300+",
+      detail: "Popular globally",
+      color: "from-indigo-600 to-purple-600",
+      bgColor: "bg-indigo-50",
+      textColor: "text-indigo-700",
     },
     {
       icon: <Heart className="w-6 h-6" />,
       label: "Healthcare",
-      value: "70% Covered",
-      detail: "Via National Insurance",
-      color: "from-green-600 to-green-800",
-      bgColor: "bg-green-50",
-      textColor: "text-green-700",
+      value: "100,000+",
+      detail: "World-class facilities",
+      color: "from-red-500 to-pink-600",
+      bgColor: "bg-red-50",
+      textColor: "text-red-700",
     },
     {
       icon: <Building2 className="w-6 h-6" />,
       label: "Study Cost",
-      value: "$5,400",
-      detail: "Avg tuition (National Univ.)",
-      color: "from-yellow-600 to-orange-600",
-      bgColor: "bg-yellow-50",
-      textColor: "text-yellow-700",
+      value: "₩18M–₩25M",
+      detail: "Annual tuition (Bachelor's)",
+      color: "from-emerald-600 to-teal-600",
+      bgColor: "bg-emerald-50",
+      textColor: "text-emerald-700",
     },
   ];
 
   const features: Feature[] = [
     {
       icon: <Award className="w-5 h-5" />,
-      text: "Top Robotics & AI Programs",
-      color: "text-red-600",
+      text: " Affordable tuition & scholarships for international students",
+      color: "text-blue-600",
     },
     {
       icon: <Globe className="w-5 h-5" />,
-      text: "Internships via METI & GoAbroad",
+      text: "Global tech hub with vibrant city life and rich culture",
       color: "text-indigo-600",
     },
     {
       icon: <Star className="w-5 h-5" />,
-      text: "Rich Spiritual & Cultural Life",
+      text: "2,000+ English-taught programs across disciplines",
       color: "text-purple-600",
     },
     {
       icon: <Sparkles className="w-5 h-5" />,
-      text: "Safe, Clean & Innovative Cities",
+      text: "Fuel Your Ambitions in a Country Where Learning Meets Lifestyle.",
       color: "text-pink-600",
     },
   ];
@@ -164,7 +185,7 @@ const HeroSection: React.FC = () => {
     }
   };
 
-
+  
   return (
     <div className="relative min-h-screen bg-white overflow-hidden">
       {/* Decorative Background Elements */}
@@ -175,9 +196,9 @@ const HeroSection: React.FC = () => {
       </div>
 
       {/* France Flag Accent */}
-      <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-blue-600 via-white to-red-600 shadow-sm"></div>
+      <div className="absolute top-0 left-0 w-full h-0.5 bg-gradient-to-r from-blue-600 via-white to-red-600 shadow-sm"></div>
 
-      <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-20">
+      <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-20">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center min-h-screen">
           {/* Left Content */}
           <div className="space-y-8 order-2 lg:order-1">
@@ -190,20 +211,20 @@ const HeroSection: React.FC = () => {
                     Study Abroad
                   </span>
                 </div>
-                <div className="text-3xl animate-bounce">🇯🇵</div>
+                <div className="text-3xl animate-bounce">ROK</div>
               </div>
 
               <div className="space-y-4">
                 <h1 className="text-5xl sm:text-6xl lg:text-7xl font-black leading-tight">
-                  <span className="bg-gradient-to-r from-blue-600 via-indigo-700 to-purple-700 bg-clip-text text-transparent">
-                    Japan
+                  <span className="bg-gradient-to-r from-red-700 via-blue-900 to-red-700 bg-clip-text text-transparent">
+                    South Korea
                   </span>
                 </h1>
                 <p className="text-2xl lg:text-3xl font-bold text-gray-800 leading-tight">
-                  Where Innovation Meets
-                  <span className="text-transparent bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text">
+                  Where Tradition empowers
+                  <span className="text-transparent bg-gradient-to-r from-red-600 to-blue-600 bg-clip-text">
                     {" "}
-                    Tradition
+                    Innovation
                   </span>
                 </p>
               </div>
@@ -214,9 +235,16 @@ const HeroSection: React.FC = () => {
               <p className="text-lg text-gray-700 leading-relaxed font-medium">
                 Join{" "}
                 <span className="font-bold text-blue-600">
-                  280,000+ international students
+                  25,000+ international students
                 </span>{" "}
-                in Japan’s world-renowned universities. Experience world-class education, cutting-edge technology programs, and a rich cultural journey where ancient tradition meets modern innovation — all in the heart of Asia.
+                in South Korea’s top-ranked universities.
+                Experience world-class education blending advanced research, 
+                high-tech campuses, and a deep-rooted cultural heritage. 
+                Discover a unique academic environment that thrives on innovation, global collaboration, 
+                and unmatched quality of life in the heart of East Asia.
+                  280,000+ international students
+                
+                
               </p>
 
               {/* Action Buttons */}
@@ -258,7 +286,12 @@ const HeroSection: React.FC = () => {
               <div className="bg-gradient-to-r from-blue-600 to-indigo-700 text-white rounded-2xl p-6 shadow-lg">
                 <div className="flex items-center space-x-3 mb-2">
                   <Star className="w-6 h-6" />
+                  <span className="text-3xl font-black">10th</span>
+                </div>
+                <p className="text-sm font-semibold opacity-90">
+                  Technology and Innovation education.
                   <span className="text-3xl font-black">4th</span>
+                </p> 
                 </div>
                 <p className="text-sm font-semibold opacity-90">
                   Most Popular Study Destination
@@ -267,7 +300,7 @@ const HeroSection: React.FC = () => {
               <div className="bg-gradient-to-r from-emerald-600 to-teal-700 text-white rounded-2xl p-6 shadow-lg">
                 <div className="flex items-center space-x-3 mb-2">
                   <Award className="w-6 h-6" />
-                  <span className="text-3xl font-black">€1,500</span>
+                  <span className="text-3xl font-black">₩18M–₩25M</span>
                 </div>
                 <p className="text-sm font-semibold opacity-90">
                   Annual Bachelor's Tuition
@@ -389,33 +422,7 @@ const HeroSection: React.FC = () => {
                 </div>
               ))}
             </div>
-
-            {/* Additional CTA Card */}
-            <div className="bg-gradient-to-r from-blue-600 to-purple-700 text-white rounded-2xl p-6 shadow-xl">
-              <div className="flex items-start space-x-4">
-                <div className="p-3 bg-white/20 rounded-xl">
-                  <Globe className="w-6 h-6" />
-                </div>
-                <div className="flex-1">
-                  <h3 className="text-xl font-bold mb-2">
-                    Ready to Transform Your Future?
-                  </h3>
-                  <p className="text-sm opacity-90 mb-4">
-                    Join thousands of successful graduates from Japan's elite
-                    institutions. Your journey to academic excellence starts
-                    here.
-                  </p>
-                  <button className="bg-white text-blue-700 px-6 py-2 rounded-xl font-bold text-sm hover:bg-gray-100 transition-colors duration-300">
-                    Get Started Today
-                  </button>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      {/* Floating Particles */}
+            {/* Floating Particles */}
       <div className="absolute inset-0 pointer-events-none">
         <div className="absolute top-1/4 left-1/4 w-2 h-2 bg-blue-400/40 rounded-full animate-ping"></div>
         <div className="absolute top-3/4 right-1/4 w-1 h-1 bg-indigo-400/40 rounded-full animate-ping delay-1000"></div>
@@ -448,8 +455,34 @@ const HeroSection: React.FC = () => {
           ></path>
         </svg>
       </div>
-    </div>
-  );
-};
 
+            {/* Additional CTA Card */}
+            <div className="bg-gradient-to-r from-blue-600 to-purple-700 text-white rounded-2xl p-6 shadow-xl">
+              <div className="flex items-start space-x-4">
+                <div className="p-3 bg-white/20 rounded-xl">
+                  <Globe className="w-6 h-6" />
+                </div>
+                <div className="flex-1">
+                  <h3 className="text-xl font-bold mb-2">
+                    Ready to Transform Your Future?
+                  </h3>
+                  <p className="text-sm opacity-90 mb-4">
+                    Join thousands of successful graduates from South Korea elite
+                    institutions. Your journey to academic excellence starts
+                    here.
+                  </p>
+                  <button className="bg-white text-blue-700 px-6 py-2 rounded-xl font-bold text-sm hover:bg-gray-100 transition-colors duration-300">
+                    Get Started Today
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+  )
+    
+
+}
 export default HeroSection;
