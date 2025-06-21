@@ -3,6 +3,7 @@ import Header from "../components/Header";
 import Footer from "../components/Footer";
 import Contact_Page from "../components/tools/Contact_Page";
 import Gpa_calci from "../components/tools/Gpa_calci";
+import CountryComp from "../components/tools/CountryComp";
 import { motion } from "framer-motion";
 
 const StudyQuiz = () => (
@@ -10,15 +11,6 @@ const StudyQuiz = () => (
     <h2>Study Quiz</h2>
     <p>
       Coming soon: A quiz to guide your ideal study destination based on preferences and background.
-    </p>
-  </div>
-);
-
-const CountryComparison = () => (
-  <div style={{ marginTop: "2rem", background: "#fff", padding: "2rem", borderRadius: 12 }}>
-    <h2>Country Comparison</h2>
-    <p>
-      Explore a detailed comparison of top study destinations: USA, UK, Canada, Australia and more.
     </p>
   </div>
 );
@@ -115,7 +107,7 @@ const Tools = () => {
     <div style={{ padding: "0 1rem", maxWidth: "1200px", margin: "0 auto" }}>
       {activeTool === "quiz" && <StudyQuiz />}
       {activeTool === "Callback" && <Contact_Page />}
-      {activeTool === "country" && <CountryComparison />}
+      {activeTool === "country" && <CountryComp />}
       {activeTool === "gpa" && <Gpa_calci />}
     </div>
 
@@ -127,7 +119,7 @@ const Tools = () => {
 
 const gradientButtonStyle: React.CSSProperties = {
   padding: "0.5rem 1.5rem",
-  background: "linear-gradient(to right, rgb(36, 36, 37),rgb(63, 102, 208))",
+  background: "linear-gradient(120deg,rgb(51, 98, 118),rgb(51, 145, 177), #2c5364)",
   color: "white",
   border: "none",
   borderRadius: 6,
