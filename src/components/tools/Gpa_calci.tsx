@@ -25,6 +25,11 @@ const Gpa: React.FC = () => {
     setCgpaYears(updated);
   };
 
+  const resetForm = () => {
+    setCgpaYears([""]);
+    setResult(null);
+  };
+
   const convertYearWiseGPA = () => {
     const numbers = cgpaYears.map(Number).filter((n) => !isNaN(n) && n >= 0 && n <= 10);
     if (numbers.length !== cgpaYears.length) {
@@ -44,10 +49,10 @@ const Gpa: React.FC = () => {
       avgCgpa >= 7.5
         ? "First Class"
         : avgCgpa >= 6.5
-        ? "Upper Second Class"
-        : avgCgpa >= 5.5
-        ? "Lower Second Class"
-        : "Third Class";
+          ? "Upper Second Class"
+          : avgCgpa >= 5.5
+            ? "Lower Second Class"
+            : "Third Class";
     const canada = (avgCgpa / 10) * 4.3;
 
     setResult({
@@ -67,6 +72,7 @@ const Gpa: React.FC = () => {
       className="max-w-2xl mx-auto bg-white text-black p-8 rounded-xl shadow-lg"
     >
       <h1 className="text-3xl font-bold mb-6 text-center text-blue-700">GPA Converter Tool</h1>
+     
 
       {cgpaYears.map((val, index) => (
         <motion.div
@@ -108,6 +114,13 @@ const Gpa: React.FC = () => {
         >
           Convert GPA
         </button>
+
+        <button
+          onClick={resetForm}
+          className="bg-gray-700 hover:bg-gray-800 text-white px-5 py-2 rounded font-semibold transition-transform hover:scale-105"
+        >
+          Reset
+        </button>
       </div>
 
       {result && (
@@ -124,6 +137,7 @@ const Gpa: React.FC = () => {
         </motion.div>
       )}
     </motion.div>
+    
   );
 };
 
