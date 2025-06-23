@@ -16,7 +16,7 @@ import {
   Pause,
 } from "lucide-react";
 
-const ServicesPage = () => {
+const Services1 = () => {
   const [hoveredService, setHoveredService] = useState<string | null>(null);
   const [activeStep, setActiveStep] = useState(0);
   const [isAutoPlaying, setIsAutoPlaying] = useState(true);
@@ -34,7 +34,7 @@ const ServicesPage = () => {
       ],
       icon: <GraduationCap className="h-8 w-8" />,
       popular: false,
-      color: "from-black to-blue-800",
+      color: "from-black to-blue-800 dark:from-blue-600 dark:to-blue-400",
       delay: "0ms",
     },
     {
@@ -45,7 +45,7 @@ const ServicesPage = () => {
       features: ["Essay writing", "Document preparation", "Application review"],
       icon: <FileText className="h-8 w-8" />,
       popular: true,
-      color: "from-black to-blue-800",
+      color: "from-black to-blue-800 dark:from-blue-600 dark:to-blue-400",
       delay: "100ms",
     },
     {
@@ -60,7 +60,7 @@ const ServicesPage = () => {
       ],
       icon: <DollarSign className="h-8 w-8" />,
       popular: false,
-      color: "from-black to-blue-800",
+      color: "from-black to-blue-800 dark:from-blue-600 dark:to-blue-400",
       delay: "200ms",
     },
     {
@@ -75,7 +75,7 @@ const ServicesPage = () => {
       ],
       icon: <Plane className="h-8 w-8" />,
       popular: false,
-      color: "from-black to-blue-800",
+      color: "from-black to-blue-800 dark:from-blue-600 dark:to-blue-400",
       delay: "300ms",
     },
     {
@@ -86,7 +86,7 @@ const ServicesPage = () => {
       features: ["Study materials", "Practice tests", "Expert tutoring"],
       icon: <BookOpen className="h-8 w-8" />,
       popular: false,
-      color: "from-black to-blue-800",
+      color: "from-black to-blue-800 dark:from-blue-600 dark:to-blue-400",
       delay: "400ms",
     },
     {
@@ -101,7 +101,7 @@ const ServicesPage = () => {
       ],
       icon: <HeartHandshake className="h-8 w-8" />,
       popular: false,
-      color: "from-black to-blue-800",
+      color: "from-black to-blue-800 dark:from-blue-600 dark:to-blue-400",
       delay: "500ms",
     },
   ];
@@ -247,21 +247,21 @@ const ServicesPage = () => {
 
       <section
         id="services"
-        className="py-20 bg-gradient-to-br from-gray-50 via-blue-50 to-purple-50"
+        className="py-20 bg-gradient-to-br from-gray-50 via-blue-50 to-purple-50 dark:from-gray-900 dark:via-gray-800 dark:to-gray-900 transition-colors duration-300"
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-r from-blue-900 to-blue-500 rounded-full mb-6 animate-float">
+            <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-r from-blue-900 to-blue-500 dark:from-blue-600 dark:to-blue-400 rounded-full mb-6 animate-float">
               <GraduationCap className="h-8 w-8 text-white" />
             </div>
-            <h2 className="text-5xl font-bold bg-gradient-to-r from-black to-blue-600 bg-clip-text text-transparent mb-4">
+            <h2 className="text-5xl font-bold bg-gradient-to-r from-black to-blue-600 dark:from-white dark:to-blue-400 bg-clip-text text-transparent mb-4">
               What We Offer
             </h2>
-            <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+            <p className="text-xl text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
               Comprehensive support for every step of your study abroad journey,
               from university selection to settling in your new country.
             </p>
-            <div className="mt-4 h-1 w-24 bg-gradient-to-r from-blue-900 to-blue-500 mx-auto rounded-full"></div>
+            <div className="mt-4 h-1 w-24 bg-gradient-to-r from-blue-900 to-blue-500 dark:from-blue-600 dark:to-blue-400 mx-auto rounded-full"></div>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -270,8 +270,10 @@ const ServicesPage = () => {
                 key={service.id}
                 onMouseEnter={() => setHoveredService(service.id)}
                 onMouseLeave={() => setHoveredService(null)}
-                className={`relative bg-white rounded-3xl shadow-lg transform transition-all duration-700 ease-out hover:shadow-2xl hover:scale-105 p-8 group cursor-pointer overflow-hidden ${
-                  service.popular ? "ring-2 ring-purple-500" : ""
+                className={`relative bg-white dark:bg-gray-800 rounded-3xl shadow-lg dark:shadow-2xl transform transition-all duration-700 ease-out hover:shadow-2xl hover:scale-105 p-8 group cursor-pointer overflow-hidden ${
+                  service.popular
+                    ? "ring-2 ring-purple-500 dark:ring-purple-400"
+                    : ""
                 }`}
                 style={{
                   animationDelay: service.delay,
@@ -284,7 +286,7 @@ const ServicesPage = () => {
                 {/* Animated background gradient */}
                 {hoveredService === service.id && (
                   <div
-                    className={`absolute inset-0 bg-gradient-to-br ${service.color} opacity-10 transition-opacity duration-500`}
+                    className={`absolute inset-0 bg-gradient-to-br ${service.color} opacity-10 dark:opacity-20 transition-opacity duration-500`}
                   />
                 )}
 
@@ -295,7 +297,7 @@ const ServicesPage = () => {
 
                 {service.popular && (
                   <div className="absolute -top-3 left-1/2 transform -translate-x-1/2">
-                    <div className="pt-3.5 bg-gradient-to-r from-black to-blue-500 bg-opacity-100 text-white px-4 py-1 rounded-full font-semibold text-sm shadow-lg">
+                    <div className="pt-3.5 bg-gradient-to-r from-black to-blue-500 dark:from-blue-600 dark:to-blue-400 bg-opacity-100 text-white px-4 py-1 rounded-full font-semibold text-sm shadow-lg">
                       ⭐ Most Popular
                     </div>
                   </div>
@@ -312,12 +314,12 @@ const ServicesPage = () => {
                     )}
                     <div className="relative text-white">{service.icon}</div>
                   </div>
-                  <h3 className="text-2xl font-bold text-gray-900 group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-black group-hover:to-blue-600 group-hover:bg-clip-text transition-all duration-500">
+                  <h3 className="text-2xl font-bold text-gray-900 dark:text-white group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-black group-hover:to-blue-600 dark:group-hover:from-white dark:group-hover:to-blue-400 group-hover:bg-clip-text transition-all duration-500">
                     {service.title}
                   </h3>
                 </div>
 
-                <p className="text-gray-600 mb-6 leading-relaxed">
+                <p className="text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
                   {service.description}
                 </p>
 
@@ -328,12 +330,12 @@ const ServicesPage = () => {
                       className="flex items-center group-hover:translate-x-2 transition-transform duration-300"
                     >
                       <div className="relative">
-                        <Check className="h-5 w-5 text-green-500 mr-3 transition-all duration-300 group-hover:text-blue-600 group-hover:scale-110" />
+                        <Check className="h-5 w-5 text-green-500 dark:text-green-400 mr-3 transition-all duration-300 group-hover:text-blue-600 dark:group-hover:text-blue-400 group-hover:scale-110" />
                         {hoveredService === service.id && (
-                          <div className="absolute inset-0 bg-gray-500 rounded-full animate-pulse-ring opacity-30" />
+                          <div className="absolute inset-0 bg-gray-500 dark:bg-gray-400 rounded-full animate-pulse-ring opacity-30" />
                         )}
                       </div>
-                      <span className="text-gray-700 group-hover:text-gray-900 transition-colors duration-300">
+                      <span className="text-gray-700 dark:text-gray-300 group-hover:text-gray-900 dark:group-hover:text-white transition-colors duration-300">
                         {feature}
                       </span>
                     </li>
@@ -358,14 +360,14 @@ const ServicesPage = () => {
       </section>
 
       {/* Interactive Process Section */}
-      <section className="bg-gradient-to-r from-blue-400 via-blue-600 to-blue-800 py-20 relative overflow-hidden">
-        <div className="absolute inset-0 bg-black opacity-10"></div>
+      <section className="bg-gradient-to-r from-blue-400 via-blue-600 to-blue-800 dark:from-gray-800 dark:via-gray-700 dark:to-gray-600 py-20 relative overflow-hidden transition-colors duration-300">
+        <div className="absolute inset-0 bg-black opacity-10 dark:opacity-30"></div>
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-5xl font-bold text-white mb-4">
               Our Interactive Process
             </h2>
-            <p className="text-xl text-blue-100 max-w-2xl mx-auto mb-8">
+            <p className="text-xl text-blue-100 dark:text-gray-200 max-w-2xl mx-auto mb-8">
               A streamlined approach that ensures quality results and
               transparent communication.
             </p>
@@ -409,7 +411,7 @@ const ServicesPage = () => {
                   <div
                     className={`w-20 h-20 rounded-full flex items-center justify-center text-2xl font-bold mx-auto transition-all duration-500 ${
                       activeStep === process.position
-                        ? "bg-white text-blue-600 shadow-2xl"
+                        ? "bg-white text-blue-600 dark:text-gray-800 shadow-2xl"
                         : "bg-white bg-opacity-20 text-white hover:bg-opacity-30"
                     }`}
                   >
@@ -430,7 +432,7 @@ const ServicesPage = () => {
                   className={`text-xl font-semibold mb-2 transition-all duration-500 ${
                     activeStep === process.position
                       ? "text-white text-2xl"
-                      : "text-blue-100"
+                      : "text-blue-100 dark:text-gray-200"
                   }`}
                 >
                   {process.title}
@@ -439,8 +441,8 @@ const ServicesPage = () => {
                 <p
                   className={`transition-all duration-500 ${
                     activeStep === process.position
-                      ? "text-blue-100 text-lg"
-                      : "text-blue-200 text-base"
+                      ? "text-blue-100 dark:text-gray-200 text-lg"
+                      : "text-blue-200 dark:text-gray-300 text-base"
                   }`}
                 >
                   {process.description}
@@ -459,7 +461,7 @@ const ServicesPage = () => {
                 }}
               ></div>
             </div>
-            <div className="text-center mt-2 text-blue-100">
+            <div className="text-center mt-2 text-blue-100 dark:text-gray-200">
               Step {activeStep + 1} of {processSteps.length}
             </div>
           </div>
@@ -467,13 +469,13 @@ const ServicesPage = () => {
       </section>
 
       {/* Enhanced Testimonials */}
-      <section className="bg-gray-50 py-20 overflow-hidden">
+      <section className="bg-gray-50 dark:bg-gray-900 py-20 overflow-hidden transition-colors duration-300">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-5xl font-bold bg-gradient-to-r from-gray-900 to-gray-700 bg-clip-text text-transparent mb-4">
+            <h2 className="text-5xl font-bold bg-gradient-to-r from-gray-900 to-gray-700 dark:from-white dark:to-gray-300 bg-clip-text text-transparent mb-4">
               Success Stories
             </h2>
-            <p className="text-xl text-gray-600">
+            <p className="text-xl text-gray-600 dark:text-gray-300">
               Don't just take our word for it - hear from our satisfied clients.
             </p>
           </div>
@@ -482,12 +484,12 @@ const ServicesPage = () => {
             {testimonials.map((testimonial) => (
               <div
                 key={testimonial.id}
-                className="group relative bg-white rounded-3xl shadow-lg p-8 cursor-pointer transition-all duration-700 hover:shadow-2xl hover:scale-105 hover:-translate-y-4 active:scale-95 overflow-hidden"
+                className="group relative bg-white dark:bg-gray-800 rounded-3xl shadow-lg dark:shadow-2xl p-8 cursor-pointer transition-all duration-700 hover:shadow-2xl hover:scale-105 hover:-translate-y-4 active:scale-95 overflow-hidden"
                 style={{ animationDelay: testimonial.delay }}
               >
                 {/* Gradient border effect */}
                 <div className="absolute inset-0 gradient-border rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                <div className="absolute inset-[2px] bg-white rounded-3xl"></div>
+                <div className="absolute inset-[2px] bg-white dark:bg-gray-800 rounded-3xl"></div>
 
                 <div className="relative z-10">
                   <div className="flex items-center justify-between mb-6">
@@ -511,16 +513,16 @@ const ServicesPage = () => {
                     </div>
                   </div>
 
-                  <p className="text-gray-700 mb-6 italic text-lg leading-relaxed group-hover:text-gray-900 transition-colors duration-300">
+                  <p className="text-gray-700 dark:text-gray-300 mb-6 italic text-lg leading-relaxed group-hover:text-gray-900 dark:group-hover:text-white transition-colors duration-300">
                     "{testimonial.text}"
                   </p>
 
                   <div className="flex items-center">
                     <div>
-                      <h4 className="font-bold text-gray-900 group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-blue-600 group-hover:to-purple-600 group-hover:bg-clip-text transition-all duration-300">
+                      <h4 className="font-bold text-gray-900 dark:text-white group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-blue-600 group-hover:to-purple-600 group-hover:bg-clip-text transition-all duration-300">
                         {testimonial.name}
                       </h4>
-                      <p className="text-blue-600 font-semibold">
+                      <p className="text-blue-600 dark:text-blue-400 font-semibold">
                         {testimonial.company}
                       </p>
                     </div>
@@ -533,7 +535,7 @@ const ServicesPage = () => {
       </section>
 
       {/* Enhanced CTA Section */}
-      <section className="relative bg-gradient-to-r from-black via blue-800 to-blue-400 text-white py-20 overflow-hidden">
+      <section className="relative bg-gradient-to-r from-black via-blue-800 to-blue-400 dark:from-gray-900 dark:via-gray-800 dark:to-gray-700 text-white py-20 overflow-hidden transition-colors duration-300">
         {/* Animated background elements */}
         <div className="absolute inset-0">
           <div className="absolute top-10 left-10 w-20 h-20 bg-white bg-opacity-10 rounded-full animate-float"></div>
@@ -567,16 +569,16 @@ const ServicesPage = () => {
             className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-up"
             style={{ animationDelay: "400ms" }}
           >
-            <button className="group relative overflow-hidden bg-white text-blue-600 px-8 py-4 rounded-2xl font-bold transition-all duration-500 hover:shadow-2xl hover:scale-105 active:scale-95">
+            <button className="group relative overflow-hidden bg-white text-blue-600 dark:text-gray-800 px-8 py-4 rounded-2xl font-bold transition-all duration-500 hover:shadow-2xl hover:scale-105 active:scale-95">
               <span className="relative z-10 flex items-center justify-center">
                 Schedule a Consultation
                 <ArrowRight className="ml-2 h-5 w-5 transition-transform duration-300 group-hover:translate-x-2" />
               </span>
-              <div className="absolute inset-0 bg-gradient-to-r from-black to-blue-800 opacity-0 group-hover:opacity-10 transition-opacity duration-300"></div>
+              <div className="absolute inset-0 bg-gradient-to-r from-black to-blue-800 dark:from-gray-700 dark:to-gray-600 opacity-0 group-hover:opacity-10 transition-opacity duration-300"></div>
             </button>
           </div>
 
-          <div className="mt-8 text-blue-100">
+          <div className="mt-8 text-blue-100 dark:text-gray-200">
             <p className="animate-fade-up" style={{ animationDelay: "600ms" }}>
               🎓 Join 10,000+ students who achieved their dreams
             </p>
@@ -587,4 +589,4 @@ const ServicesPage = () => {
   );
 };
 
-export default ServicesPage;
+export default Services1;

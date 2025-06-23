@@ -6,9 +6,10 @@ import WhatsAppSticky from "../components/whatsapp_icon";
 
 const ContactPage = () => {
   return (
-    <div className="min-h-screen">
+    <div className="min-h-screen bg-white dark:bg-gray-900">
       <Header />
       <WhatsAppSticky />
+      <div className="pt-0 pb-16 text-gray-900 dark:text-gray-100"></div>
       {/* Thin separator line */}
       <div className="pt-20 pb-16">
         <div className="container mx-auto px-4 lg:px-8">
