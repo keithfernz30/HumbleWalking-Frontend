@@ -21,11 +21,13 @@
     "noUnusedParameters": true,
     "erasableSyntaxOnly": true,
     "noFallthroughCasesInSwitch": true,
-    "noUncheckedSideEffectImports": true
-  },
-  "baseUrl": "src",
-  "paths": {
-    "@/*": ["*"]
+    "noUncheckedSideEffectImports": true,
+
+    /* ✅ Put alias config here */
+    "baseUrl": "src",
+    "paths": {
+      "@/*": ["*"]
+    }
   },
   "include": ["src", "src/declarations.d.ts"]
 }
