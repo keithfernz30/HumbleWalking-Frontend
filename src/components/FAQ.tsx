@@ -22,11 +22,11 @@ function FAQItem({ question, answer, index }: FAQItemProps) {
                 ease: "easeOut",
             }}
             className={cn(
-                "group rounded-lg border-[0.5px] border-gray-200 ",
+                "group rounded-lg border-[0.5px] border-gray-200 dark:border-gray-700",
                 "transition-all duration-200 ease-in-out",
                 isOpen
-                    ? "bg-white shadow-sm"
-                    : "hover:bg-gray-50"
+                    ? "bg-white dark:bg-gray-800 shadow-sm"
+                    : "hover:bg-gray-50 dark:hover:bg-gray-800"
             )}
         >
             <button
@@ -37,8 +37,8 @@ function FAQItem({ question, answer, index }: FAQItemProps) {
                 <h3
                     className={cn(
                         "text-base font-medium transition-colors duration-200 text-left",
-                        "text-gray-700 ",
-                        isOpen && "text-gray-900 "
+                        "text-gray-700 dark:text-gray-300",
+                        isOpen && "text-gray-900 dark:text-white"
                     )}
                 >
                     {question}
@@ -56,8 +56,8 @@ function FAQItem({ question, answer, index }: FAQItemProps) {
                         "p-0.5 rounded-full shrink-0",
                         "transition-colors duration-200",
                         isOpen
-                            ? "text-gray-900 "
-                            : "text-gray-400 "
+                            ? "text-gray-900 dark:text-white"
+                            : "text-gray-400 dark:text-gray-500"
                     )}
                 >
                     <ChevronDown className="h-4 w-4" />
@@ -104,7 +104,7 @@ function FAQItem({ question, answer, index }: FAQItemProps) {
                                     duration: 0.3,
                                     ease: "easeOut",
                                 }}
-                                className="text-sm text-gray-600  leading-relaxed"
+                                className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed"
                             >
                                 {answer}
                             </motion.p>
@@ -147,7 +147,7 @@ function FAQ() {
             answer: "We help students apply to top universities in countries like the USA, UK, Canada, Australia, Germany, New Zealand, Ireland, and more. We are continually expanding our network of global universities.",
         },
         {
-            question: "Is HumbleWalking’s counseling available online?",
+            question: "Is HumbleWalking's counseling available online?",
             answer: "Yes! We offer both in-person and fully online counseling sessions. You can connect with our experts through video calls, phone, or chat from anywhere, making it convenient for students across different locations.",
         },
         {
@@ -157,17 +157,17 @@ function FAQ() {
     ];
 
     return (
-        <div className="container px-4 mx-auto mb-16 max-w-4xl">
+        <div className="container px-4 mx-auto mb-16 max-w-4xl bg-white dark:bg-gray-900 py-16">
             <motion.div
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5 }}
                 className="max-w-2xl mx-auto text-center mb-16"
             >
-                <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
+                <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 dark:text-white mb-6">
                     Frequently Asked Questions
                 </h2>
-                <p className="text-lg text-gray-600 ">
+                <p className="text-lg text-gray-600 dark:text-gray-400">
                     Everything you need to know about learning with HumbleWalking
                 </p>
             </motion.div>
