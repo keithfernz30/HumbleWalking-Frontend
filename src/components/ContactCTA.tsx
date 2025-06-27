@@ -16,6 +16,7 @@ const ContactCTA = () => {
             counselors are here to guide you through every step of the process.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
+
             <Link to="/contact" className="group">
             <Button
               size="lg"
@@ -25,6 +26,7 @@ const ContactCTA = () => {
               Book Free Consultation
               <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </Button>
+
             </Link>
             <Button
               size="lg"

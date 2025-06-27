@@ -12,6 +12,7 @@ import {
   BookOpen,
 } from "lucide-react";
 
+
 interface Section {
   id: string;
   title: string;
@@ -619,4 +620,6 @@ const SwedenStudyGuide = () => {
   );
 };
 
+
 export default SwedenStudyGuide; 
+

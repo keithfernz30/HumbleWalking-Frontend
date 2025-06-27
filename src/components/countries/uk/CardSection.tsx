@@ -381,9 +381,12 @@ const UKStudyGuide = () => {
                 3
               </div>
               <div>
+
                 <h5 className="font-semibold text-gray-800">
                   Popular Sectors
                 </h5>
+
+                <h5 className="font-semibold text-gray-800">Popular Sectors</h5>
                 <p className="text-gray-600 text-sm">
                   Finance (London), tech, consulting, media, engineering, and
                   research opportunities
@@ -626,4 +629,5 @@ const UKStudyGuide = () => {
   );
 };
 
-export default UKStudyGuide; 
+export default UKStudyGuide;
+
