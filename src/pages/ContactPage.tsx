@@ -165,25 +165,25 @@ const ContactPage: React.FC = () => {
             <div className="flex gap-4 mb-4">
               <input
                 type="text"
-                placeholder="First Name"
+                placeholder="First Name" required 
                 className="w-full p-3 border border-gray-300 dark:border-gray-600 rounded-md text-base bg-white dark:bg-gray-700 text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 dark:focus:ring-blue-400 transition-colors duration-300"
               />
               <input 
                 type="text" 
-                placeholder="Last Name" 
+                placeholder="Last Name" required 
                 className="w-full p-3 border border-gray-300 dark:border-gray-600 rounded-md text-base bg-white dark:bg-gray-700 text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 dark:focus:ring-blue-400 transition-colors duration-300"
               />
             </div>
             
             <input
               type="email"
-              placeholder="your.email@example.com"
+              placeholder="your.email@example.com" required
               className="w-full mb-4 p-3 border border-gray-300 dark:border-gray-600 rounded-md text-base bg-white dark:bg-gray-700 text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 dark:focus:ring-blue-400 transition-colors duration-300"
             />
             
             <input
               type="text"
-              placeholder="(555) 123-4567"
+              placeholder="(555) 123-4567" required
               className="w-full mb-4 p-3 border border-gray-300 dark:border-gray-600 rounded-md text-base bg-white dark:bg-gray-700 text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 dark:focus:ring-blue-400 transition-colors duration-300"
             />
             

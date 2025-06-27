@@ -21,16 +21,6 @@
     "noUnusedParameters": true,
     "erasableSyntaxOnly": true,
     "noFallthroughCasesInSwitch": true,
-<<<<<<< HEAD
-    "noUncheckedSideEffectImports": true
-  },
-  
-  "include": [
-    "src",
-    "src/declarations.d.ts"
-  ]
-}
-=======
     "noUncheckedSideEffectImports": true,
 
     /* ✅ Put alias config here */
@@ -39,6 +29,8 @@
       "@/*": ["*"]
     }
   },
-  "include": ["src", "src/declarations.d.ts"]
+  "include": [
+    "src",
+    "src/declarations.d.ts"
+  ]
 }
->>>>>>> 0bfb76191389abc14fd1e22219611f4c859c48b8
