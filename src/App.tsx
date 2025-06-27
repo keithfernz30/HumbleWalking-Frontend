@@ -45,6 +45,8 @@ const App = () => (
 
           <Route path="/japan" element={<JapanPage />} />
           <Route path="/south-korea" element={<SouthKoreaPage />} />
+          <Route path="/netherlands" element={<NetherlandsPage />} />
+          
 
           <Route path="*" element={<NotFound />} />
         </Routes>
