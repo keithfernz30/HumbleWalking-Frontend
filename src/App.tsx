@@ -17,6 +17,8 @@ import SwedenPage from "./pages/SwedenPage";
 import UKPage from "./pages/UKPage";
 import IrelandPage from "./pages/IrelandPage";
 import SouthKoreaPage from "./pages/SouthKoreaPage";
+import NetherlandsPage from "./pages/NetherlandsPage";
+
 
 const queryClient = new QueryClient();
 
