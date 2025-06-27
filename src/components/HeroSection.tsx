@@ -6,7 +6,7 @@ const Hero = () => {
   return (
     <section className="min-h-screen flex items-center justify-center pt-20 pb-10 lg:pt-24 lg:pb-16 gradient-minimal">
       <div className="container mx-auto px-4 lg:px-8">
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
+        <div className="grid lg:grid-cols-2 gap-6 lg:gap-12 items-center">
           {/* Content */}
           <div className="max-w-2xl space-y-8">
             {/* Main Headline */}
@@ -57,7 +57,7 @@ const Hero = () => {
               <p className="font-body text-sm text-muted-foreground">
                 Trusted by students for admissions to top universities
               </p>
-              <div className="flex items-center space-x-6">
+              <div className="flex flex-wrap items-center gap-2 sm:space-x-6">
                 <div className="px-4 py-2 bg-background/60 backdrop-blur-sm rounded-lg border border-border text-sm text-foreground font-medium">
                   Harvard
                 </div>
@@ -76,7 +76,7 @@ const Hero = () => {
 
           {/* Graduation Image */}
           <div className="relative animate-fade-in [animation-delay:0.8s]">
-            <div className="aspect-square rounded-2xl overflow-hidden shadow-2xl border border-border">
+            <div className="aspect-square rounded-2xl overflow-hidden shadow-2xl border border-border max-w-full">
               <img
                 src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2340&q=80"
                 alt="Students graduating - celebrating their educational achievement"
@@ -86,9 +86,9 @@ const Hero = () => {
             </div>
 
             {/* Floating elements */}
-            <div className="absolute -top-4 -left-4 w-12 h-12 rounded-full gradient-blue opacity-60"></div>
-            <div className="absolute -bottom-4 -right-4 w-8 h-8 rounded-full gradient-slate opacity-60"></div>
-            <div className="absolute top-1/2 -right-6 w-6 h-6 rounded-full gradient-purple opacity-60"></div>
+            <div className="absolute -top-4 -left-4 w-12 h-12 rounded-full gradient-blue opacity-60 hidden sm:block"></div>
+            <div className="absolute -bottom-4 -right-4 w-8 h-8 rounded-full gradient-slate opacity-60 hidden sm:block"></div>
+            <div className="absolute top-1/2 -right-6 w-6 h-6 rounded-full gradient-purple opacity-60 hidden sm:block"></div>
           </div>
         </div>
       </div>

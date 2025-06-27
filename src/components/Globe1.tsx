@@ -323,7 +323,7 @@ export default function Globe() {
   };
 
   return (
-    <div className="w-full h-screen bg-white flex flex-col justify-center items-center text-center p-4 relative overflow-hidden bg-white dark:bg-gray-900">
+    <div className="w-full bg-white flex flex-col justify-center items-center text-center p-4 pb-10 md:pb-6 relative overflow-hidden bg-white dark:bg-gray-900">
       <h2 className="text-4xl md:text-5xl font-bold text-gray-800 pt-0 pb-16 text-gray-900 dark:text-gray-100">
         Which is your dream country?
       </h2>
@@ -390,7 +390,7 @@ export default function Globe() {
             onClick={() => setIsCardVisible(false)}
             className="text-gray-500 hover:text-gray-800"
           >
-            ×
+            
           </button>
         </div>
         <ul className="text-left space-y-3">
