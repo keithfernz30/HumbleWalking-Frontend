@@ -2,6 +2,8 @@ import { Toaster as Sonner } from "./components/ui/sonner";
 import { TooltipProvider } from "./components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
+
+// Page Imports
 import Index from "./pages/Index";
 import About from "./pages/About";
 import Services from "./pages/Services";
@@ -10,6 +12,8 @@ import Tools from "./pages/Tools";
 import Careers from "./pages/Careers";
 import SuccessStories from "./pages/SuccessStories";
 import NotFound from "./pages/NotFound";
+
+// Country Pages
 import FrancePage from "./pages/FrancePage";
 import JapanPage from "./pages/JapanPage";
 import SpainPage from "./pages/SpainPage";
@@ -20,6 +24,10 @@ import SouthKoreaPage from "./pages/SouthKoreaPage";
 import NetherlandsPage from "./pages/NetherlandsPage";
 import NewZealandPage from "./pages/NewZealandPage";
 
+// ✅ Newly Added Country Pages
+import ItalyPage from "./pages/ItalyPage";
+import GermanyPage from "./pages/GermanyPage";
+import CanadaPage from "./pages/CanadaPage";
 
 const queryClient = new QueryClient();
 
@@ -29,6 +37,7 @@ const App = () => (
       <Sonner />
       <BrowserRouter>
         <Routes>
+          {/* Core Pages */}
           <Route path="/" element={<Index />} />
           <Route path="/about" element={<About />} />
           <Route path="/services" element={<Services />} />
@@ -36,19 +45,22 @@ const App = () => (
           <Route path="/tools" element={<Tools />} />
           <Route path="/careers" element={<Careers />} />
           <Route path="/success-stories" element={<SuccessStories />} />
+
+          {/* Country Study Guide Pages */}
+          <Route path="/canada" element={<CanadaPage />} />
           <Route path="/france" element={<FrancePage />} />
-
-          <Route path="/spain" element={<SpainPage />} />
-
-          <Route path="/sweden" element={<SwedenPage />} />
-          <Route path="/uk" element={<UKPage />} />
+          <Route path="/germany" element={<GermanyPage />} />
           <Route path="/ireland" element={<IrelandPage />} />
-
+          <Route path="/italy" element={<ItalyPage />} />
           <Route path="/japan" element={<JapanPage />} />
-          <Route path="/south-korea" element={<SouthKoreaPage />} />
           <Route path="/netherlands" element={<NetherlandsPage />} />
           <Route path="/newzealand" element={<NewZealandPage />} />
+          <Route path="/south-korea" element={<SouthKoreaPage />} />
+          <Route path="/spain" element={<SpainPage />} />
+          <Route path="/sweden" element={<SwedenPage />} />
+          <Route path="/uk" element={<UKPage />} />
 
+          {/* Fallback 404 */}
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
