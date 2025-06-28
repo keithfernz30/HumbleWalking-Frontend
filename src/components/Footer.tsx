@@ -76,7 +76,7 @@ const Footer = () => {
     { name: "Italy", href: "/italy" },
     { name: "Switzerland", href: "/switzerland" },
     { name: "Austria", href: "/austria" },
-    { name: "Denmark", href: "/denmark" },
+    { name: "NewZeland", href: "/Newzeland" },
   ];
 
   // Split destinations into chunks of 8
