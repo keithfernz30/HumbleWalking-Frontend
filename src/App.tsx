@@ -3,7 +3,7 @@ import { TooltipProvider } from "./components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-// Page Imports
+// Core Pages
 import Index from "./pages/Index";
 import About from "./pages/About";
 import Services from "./pages/Services";
@@ -12,7 +12,6 @@ import Tools from "./pages/Tools";
 import Careers from "./pages/Careers";
 import SuccessStories from "./pages/SuccessStories";
 import NotFound from "./pages/NotFound";
-
 // Country Pages
 import FrancePage from "./pages/FrancePage";
 import JapanPage from "./pages/JapanPage";
@@ -23,11 +22,10 @@ import IrelandPage from "./pages/IrelandPage";
 import SouthKoreaPage from "./pages/SouthKoreaPage";
 import NetherlandsPage from "./pages/NetherlandsPage";
 import NewZealandPage from "./pages/NewZealandPage";
-
-// ✅ Newly Added Country Pages
 import ItalyPage from "./pages/ItalyPage";
 import GermanyPage from "./pages/GermanyPage";
 import CanadaPage from "./pages/CanadaPage";
+
 
 const queryClient = new QueryClient();
 
