@@ -2,9 +2,10 @@ import React, { useRef, useEffect, Suspense, useState } from "react";
 import { Canvas, useThree, useFrame } from "@react-three/fiber";
 import { OrbitControls, useTexture, Text, Billboard } from "@react-three/drei";
 import { OrbitControls as OrbitControlsImpl } from "three-stdlib";
-import { useNavigate } from "react-router-dom"; // Add this import
+import { useNavigate } from "react-router-dom";
 import * as THREE from "three";
 import { gsap } from "gsap";
+import { GraduationCap, Users, Award, BookOpen, Globe as GlobeIcon, Plane } from "lucide-react";
 
 interface CountryCoords {
   lat: number;
@@ -196,7 +197,7 @@ function GlobeMesh({
         },
         onComplete: () => {
           if (controls) controls.enabled = true;
-          onAnimationComplete && onAnimationComplete();
+          if (onAnimationComplete) onAnimationComplete();
         },
       });
 
@@ -221,6 +222,7 @@ function GlobeMesh({
         <sphereGeometry args={[1, 64, 64]} />
         <meshStandardMaterial map={texture} color="white" roughness={0.7} />
       </mesh>
+      {/* eslint-disable-next-line @typescript-eslint/no-explicit-any */}
       <Billboard ref={pinRef as any} visible={false}>
         <Text fontSize={0.05} color="red">
           📍
@@ -239,7 +241,7 @@ export default function Globe() {
   const [isCardVisible, setIsCardVisible] = useState<boolean>(false);
   const [cardUniversities, setCardUniversities] = useState<University[]>([]);
   const controlsRef = useRef<OrbitControlsImpl | null>(null);
-  const navigate = useNavigate(); // Add this hook
+  const navigate = useNavigate();
 
   const handleCountryClick = (country: string) => {
     setIsCardVisible(false);
@@ -255,45 +257,6 @@ export default function Globe() {
     }
   };
 
-  // Add this function to handle Learn More click
-  // const handleLearnMoreClick = () => {
-  //   if (selectedCountry === "France") {
-  //     navigate("/france");
-  //   } else if (selectedCountry === "Sweden") {
-  //     navigate("/sweden");
-  //   } else if (selectedCountry === "United Kingdom") {
-  //     navigate("/uk");
-  //   } else if (selectedCountry === "United States") {
-  //     navigate("/us");
-  //   }
-  //   else if (selectedCountry === "Germany") {
-  //     navigate("/germany");
-  //   }
-  //   else if (selectedCountry === "Japan") {
-  //     navigate("/japan");
-  //   }
-  //   else if (selectedCountry === "Singapore") {
-  //     navigate("/singapore");
-  //   }
-  //   else if (selectedCountry === "Italy") {
-  //     navigate("/italy");
-  //   }
-  //   else if (selectedCountry === "Netherlands") {
-  //     navigate("/netherlands");
-  //   }
-  //   else if (selectedCountry === "New Zealand") {
-  //     navigate("/newzealand");
-  //   }
-  //   else if (selectedCountry === "South Korea") {
-  //     navigate("/southkorea");
-  //   }
-  //   else if (selectedCountry === "Spain") {
-  //     navigate("/spain");
-  //   }
-  //   else if (selectedCountry === "Ireland") {
-  //     navigate("/ireland");
-  //   }
-  // };
   const countryRoutes: Record<string, string> = {
     France: "/france",
     Sweden: "/sweden",
@@ -311,9 +274,6 @@ export default function Globe() {
   };
 
   const handleLearnMoreClick = () => {
-
-
-
     if (selectedCountry) {
       const route = countryRoutes[selectedCountry];
       if (route) {
@@ -322,60 +282,177 @@ export default function Globe() {
     }
   };
 
+  const features = [
+    {
+      icon: <GraduationCap className="w-8 h-8" />,
+      title: "Top Universities",
+      description: "Access to world's leading educational institutions",
+      color: "from-blue-500 to-indigo-600"
+    },
+    {
+      icon: <Users className="w-8 h-8" />,
+      title: "Expert Guidance",
+      description: "Personalized support throughout your journey",
+      color: "from-purple-500 to-pink-600"
+    },
+    {
+      icon: <Award className="w-8 h-8" />,
+      title: "Scholarship Support",
+      description: "Assistance with funding and scholarship applications",
+      color: "from-green-500 to-emerald-600"
+    },
+    {
+      icon: <BookOpen className="w-8 h-8" />,
+      title: "Visa Assistance",
+      description: "Complete visa processing and documentation help",
+      color: "from-yellow-500 to-orange-600"
+    }
+  ];
+
+  const stats = [
+    { number: "15,000+", label: "Students Placed" },
+    { number: "50+", label: "Countries" },
+    { number: "500+", label: "Universities" },
+    { number: "98%", label: "Success Rate" }
+  ];
+
   return (
-    <div className="w-full bg-white flex flex-col justify-center items-center text-center p-4 pb-10 md:pb-6 relative overflow-hidden bg-white dark:bg-gray-900">
-      <h2 className="text-4xl md:text-5xl font-bold text-gray-800 pt-0 pb-16 text-gray-900 dark:text-gray-100">
-        Which is your dream country?
-      </h2>
-      <p className="text-lg mt-2 text-gray-600">
-        Explore study destinations and find your perfect match
-      </p>
+    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50 dark:from-gray-900 dark:via-blue-900/20 dark:to-purple-900/20">
+      {/* Hero Section */}
+      <div className="relative pt-20 pb-8">
+        {/* Background Elements */}
+        <div className="absolute inset-0 overflow-hidden">
+          <div className="absolute top-1/4 left-10 w-64 h-64 bg-blue-200/30 dark:bg-blue-600/10 rounded-full blur-3xl"></div>
+          <div className="absolute bottom-1/4 right-10 w-80 h-80 bg-purple-200/30 dark:bg-purple-600/10 rounded-full blur-3xl"></div>
+        </div>
 
-      <div className="w-full h-[400px] md:h-[500px] my-4 relative cursor-grab active:cursor-grabbing">
-        <Canvas camera={{ position: [0, 0, 3.5], fov: 60 }}>
-          <ambientLight color="#ffffff" intensity={0.6} />
-          <CameraHeadlight />
-          <Suspense fallback={<Loader />}>
-            <GlobeMesh
-              targetCountry={selectedCountry}
-              onAnimationComplete={handleAnimationComplete}
-              controlsRef={controlsRef}
-            />
-          </Suspense>
-          <OrbitControls
-            ref={controlsRef}
-            enableDamping
-            dampingFactor={0.05}
-            enablePan={false}
-            enableZoom={false}
-            minDistance={2.5}
-            maxDistance={5}
-            autoRotate
-            autoRotateSpeed={0.4}
-          />
-        </Canvas>
+        <div className="container mx-auto px-4 relative z-10">
+          {/* Header */}
+          <div className="text-center mb-12">
+            <div className="inline-flex items-center px-4 py-2 rounded-full bg-gradient-to-r from-blue-500/10 to-purple-500/10 border border-blue-200/30 dark:border-blue-700/30 backdrop-blur-sm mb-6">
+              <GlobeIcon className="w-4 h-4 text-blue-600 dark:text-blue-400 mr-2" />
+              <span className="text-sm font-medium text-blue-700 dark:text-blue-300">
+                Explore Global Opportunities
+              </span>
+            </div>
+            <h1 className="text-4xl md:text-6xl font-bold text-gray-900 dark:text-white mb-6">
+              Which is your{" "}
+              <span className="bg-gradient-to-r from-blue-600 via-purple-600 to-indigo-600 bg-clip-text text-transparent">
+                dream country?
+              </span>
+            </h1>
+            <p className="text-xl text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
+              Explore study destinations around the world and find your perfect match for international education
+            </p>
+          </div>
+
+          {/* Stats Row */}
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-12">
+            {stats.map((stat) => (
+              <div 
+                key={stat.label}
+                className="text-center p-6 bg-white/60 dark:bg-gray-800/60 backdrop-blur-sm rounded-2xl border border-gray-200/50 dark:border-gray-700/50 hover:shadow-lg transition-all duration-300"
+              >
+                <div className="text-3xl md:text-4xl font-bold text-blue-600 dark:text-blue-400 mb-2">
+                  {stat.number}
+                </div>
+                <div className="text-sm text-gray-600 dark:text-gray-400 font-medium">
+                  {stat.label}
+                </div>
+              </div>
+            ))}
+          </div>
+
+          {/* Globe Section */}
+          <div className="bg-white/40 dark:bg-gray-800/40 backdrop-blur-sm rounded-3xl border border-gray-200/50 dark:border-gray-700/50 p-8 mb-12">
+            <div className="w-full h-[400px] md:h-[500px] relative cursor-grab active:cursor-grabbing rounded-2xl overflow-hidden">
+              <Canvas camera={{ position: [0, 0, 3.5], fov: 60 }}>
+                <ambientLight color="#ffffff" intensity={0.6} />
+                <CameraHeadlight />
+                <Suspense fallback={<Loader />}>
+                  <GlobeMesh
+                    targetCountry={selectedCountry}
+                    onAnimationComplete={handleAnimationComplete}
+                    controlsRef={controlsRef}
+                  />
+                </Suspense>
+                <OrbitControls
+                  ref={controlsRef}
+                  enableDamping
+                  dampingFactor={0.05}
+                  enablePan={false}
+                  enableZoom={false}
+                  minDistance={2.5}
+                  maxDistance={5}
+                  autoRotate
+                  autoRotateSpeed={0.4}
+                />
+              </Canvas>
+            </div>
+
+            {/* Country Buttons */}
+            <div className="flex flex-wrap justify-center gap-3 md:gap-4 mt-8">
+              {Object.keys(countryData).map((country) => (
+                <button
+                  key={country}
+                  onClick={() => handleCountryClick(country)}
+                  className={`px-5 py-2 rounded-full border transition-all duration-300 ease-in-out shadow-sm transform hover:scale-105 text-sm font-medium
+                    ${
+                      selectedCountry === country
+                        ? "bg-blue-600 text-white border-blue-700 scale-105 shadow-lg"
+                        : "bg-white/80 dark:bg-gray-800/80 text-gray-700 dark:text-gray-300 border-gray-300 dark:border-gray-600 hover:bg-blue-600 hover:text-white hover:border-blue-700"
+                    }`}
+                >
+                  {country}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          {/* Features Section */}
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+            {features.map((feature) => (
+              <div 
+                key={feature.title}
+                className="group p-6 bg-white/60 dark:bg-gray-800/60 backdrop-blur-sm rounded-2xl border border-gray-200/50 dark:border-gray-700/50 hover:shadow-lg transition-all duration-300 hover:scale-105"
+              >
+                <div className={`w-16 h-16 rounded-2xl bg-gradient-to-r ${feature.color} flex items-center justify-center text-white mb-4 group-hover:scale-110 transition-transform duration-300`}>
+                  {feature.icon}
+                </div>
+                <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-2">
+                  {feature.title}
+                </h3>
+                <p className="text-gray-600 dark:text-gray-400 text-sm">
+                  {feature.description}
+                </p>
+              </div>
+            ))}
+          </div>
+
+          {/* Call to Action */}
+          <div className="text-center bg-gradient-to-r from-blue-600 to-purple-600 rounded-3xl p-12 text-white">
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">
+              Ready to Start Your Journey?
+            </h2>
+            <p className="text-lg mb-8 opacity-90">
+              Get personalized guidance for your study abroad dreams
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <button className="px-8 py-4 bg-white text-blue-600 rounded-xl font-semibold hover:bg-gray-50 transition-colors">
+                Book Free Consultation
+              </button>
+              <button className="px-8 py-4 border-2 border-white text-white rounded-xl font-semibold hover:bg-white/10 transition-colors">
+                Download Brochure
+              </button>
+            </div>
+          </div>
+        </div>
       </div>
 
-      <div className="flex flex-wrap justify-center gap-3 md:gap-4 max-w-4xl">
-        {Object.keys(countryData).map((country) => (
-          <button
-            key={country}
-            onClick={() => handleCountryClick(country)}
-            className={`px-5 py-2 rounded-full border transition-all duration-300 ease-in-out shadow-sm transform hover:scale-105 text-sm 
-              ${
-                selectedCountry === country
-                  ? "bg-blue-600 text-white border-blue-700 scale-105"
-                  : "bg-white text-gray-700 border-gray-300 hover:bg-blue-600 hover:text-white hover:border-blue-700"
-              }`}
-          >
-            {country}
-          </button>
-        ))}
-      </div>
-
+      {/* University Card Popup */}
       <div
         onMouseLeave={() => setIsCardVisible(false)}
-        className={`absolute bottom-5 md:bottom-10 bg-white p-6 rounded-xl shadow-2xl w-11/12 max-w-md transition-all duration-300 ease-in-out transform
+        className={`fixed bottom-8 left-1/2 transform -translate-x-1/2 bg-white dark:bg-gray-800 p-6 rounded-2xl shadow-2xl w-11/12 max-w-md transition-all duration-300 ease-in-out z-50 border border-gray-200/50 dark:border-gray-700/50
           ${
             isCardVisible
               ? "opacity-100 translate-y-0"
@@ -383,34 +460,35 @@ export default function Globe() {
           }`}
       >
         <div className="flex justify-between items-center mb-4">
-          <h3 className="text-xl font-bold text-left">
+          <h3 className="text-xl font-bold text-gray-900 dark:text-white">
             {selectedCountry} Universities
           </h3>
           <button
             onClick={() => setIsCardVisible(false)}
-            className="text-gray-500 hover:text-gray-800"
+            className="text-gray-500 hover:text-gray-800 dark:hover:text-gray-200 text-xl"
           >
-            
+            ×
           </button>
         </div>
-        <ul className="text-left space-y-3">
+        <ul className="space-y-3 mb-6">
           {cardUniversities.map((uni) => (
-            <li key={uni.name} className="text-gray-700">
+            <li key={uni.name} className="text-gray-700 dark:text-gray-300">
               <a
                 href={uni.link}
-                className="hover:text-blue-600 hover:underline"
+                className="hover:text-blue-600 dark:hover:text-blue-400 hover:underline transition-colors"
               >
                 {uni.name}
               </a>
             </li>
           ))}
         </ul>
-        <div className="mt-6 text-right">
+        <div className="text-right">
           <button
             onClick={handleLearnMoreClick}
-            className="inline-block bg-gradient-to-r from-black to-blue-800 text-white font-semibold px-5 py-2 rounded-lg transition-colors"
+            className="inline-flex items-center bg-gradient-to-r from-blue-600 to-purple-600 text-white font-semibold px-6 py-3 rounded-xl hover:shadow-lg transition-all duration-200"
           >
-            Learn More →
+            Learn More
+            <Plane className="ml-2 w-4 h-4" />
           </button>
         </div>
       </div>
