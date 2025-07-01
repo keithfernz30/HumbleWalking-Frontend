@@ -1,16 +1,28 @@
+import { motion } from "framer-motion";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import WhatsAppSticky from "../components/whatsapp_icon";
 import founderPhoto from "../assets/founder_photo.jpg";
 
+const sectionMotionProps = {
+  initial: { opacity: 0, y: 40 },
+  whileInView: { opacity: 1, y: 0 },
+  viewport: { once: false, amount: 0.3 },
+  transition: { duration: 0.7 },
+};
+
 const AboutPage = () => {
   return (
     <div className="min-h-screen flex flex-col bg-background text-foreground">
-      <Header />
-      <WhatsAppSticky />
+      <motion.div {...sectionMotionProps}>
+        <Header />
+      </motion.div>
+      <motion.div {...sectionMotionProps}>
+        <WhatsAppSticky />
+      </motion.div>
       <main className="flex-1 container mx-auto px-4 py-12 md:py-16 pt-20">
         {/* Intro */}
-        <section className="mb-12 text-center">
+        <motion.section {...sectionMotionProps} className="mb-12 text-center">
           <h1 className="text-4xl md:text-5xl font-bold mb-4">
             About <span className="text-brand-blue">HumbleWalking</span>
           </h1>
@@ -22,10 +34,10 @@ const AboutPage = () => {
             Our mission is to guide and support students in their journey to study
             abroad.
           </p>
-        </section>
+        </motion.section>
 
         {/* Mission & Vision */}
-        <section className="mb-12 grid md:grid-cols-2 gap-8">
+        <motion.section {...sectionMotionProps} className="mb-12 grid md:grid-cols-2 gap-8">
           <div className="bg-secondary rounded-xl p-8 shadow space-y-4 flex flex-col items-center text-center">
             <div className="text-4xl">🎯</div>
             <h3 className="text-2xl font-semibold">Our Mission</h3>
@@ -43,10 +55,10 @@ const AboutPage = () => {
               gap between aspirations and achievements in international education.
             </p>
           </div>
-        </section>
+        </motion.section>
 
         {/* Values */}
-        <section className="mb-12">
+        <motion.section {...sectionMotionProps} className="mb-12">
           <h2 className="text-3xl font-bold text-center mb-8">Our Values</h2>
           <div className="grid md:grid-cols-3 gap-6">
             <div className="bg-card rounded-lg p-6 shadow flex flex-col items-center text-center">
@@ -74,10 +86,10 @@ const AboutPage = () => {
               </p>
             </div>
           </div>
-        </section>
+        </motion.section>
 
         {/* Meet Our Founder */}
-        <section className="mb-12">
+        <motion.section {...sectionMotionProps} className="mb-12">
           <div className="text-center mb-8">
             <h2 className="text-3xl font-bold">
               Meet Our{" "}
@@ -133,19 +145,21 @@ const AboutPage = () => {
               </div>
             </div>
           </div>
-        </section>
+        </motion.section>
 
         {/* Experience */}
-        <section className="mb-12 text-center">
+        <motion.section {...sectionMotionProps} className="mb-12 text-center">
           <h2 className="text-3xl font-bold mb-4">Our Experienced Team</h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
             Our team consists of experienced education consultants, former admissions
             officers, and successful alumni who understand the complexities of
             international education.
           </p>
-        </section>
+        </motion.section>
       </main>
-      <Footer />
+      <motion.div {...sectionMotionProps}>
+        <Footer />
+      </motion.div>
     </div>
   );
 };
