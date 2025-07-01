@@ -15,115 +15,107 @@ const StudyQuiz = () => (
   </div>
 );
 
-const sectionMotionProps = {
-  initial: { opacity: 0, y: 40 },
-  whileInView: { opacity: 1, y: 0 },
-  viewport: { once: false, amount: 0.3 },
-  transition: { duration: 0.7 },
-};
-
 const Tools = () => {
   const [activeTool, setActiveTool] = useState<string | null>(null);
 
   return (
-    <div style={{ fontFamily: "Segoe UI, sans-serif", background: "#f8f9fb", width: "100%" }}>
-      <motion.div {...sectionMotionProps}>
-        <Header />
+  <div style={{ fontFamily: "Segoe UI, sans-serif", background: "#f8f9fb", width: "100%" }}>
+    <Header />
+
+    <div
+      style={{
+        display: "flex",
+        alignItems: "center",
+        justifyContent: "center",
+        padding: "5rem 1.5rem",
+        maxWidth: "1200px",
+        margin: "0 auto",
+        flexWrap: "wrap",
+        gap: "2rem",
+      }}
+    >
+      {/* Left Side - Image */}
+      <motion.div
+        initial={{ opacity: 0, x: -50 }}
+        animate={{ opacity: 1, x: 0 }}
+        transition={{ duration: 0.8 }}
+        style={{ flex: "1 1 350px", textAlign: "center" }}
+      >
+        <img
+          src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png"
+          alt="Study Tools"
+          style={{ width: "100%", maxWidth: "350px", height: "auto" }}
+        />
       </motion.div>
 
-      <motion.div {...sectionMotionProps}>
+      {/* Right Side - Content */}
+      <div style={{ flex: "1 1 500px", textAlign: "left" }}>
+        <motion.h1
+          initial={{ opacity: 0, y: -40 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+          style={{ fontSize: "2.5rem", marginBottom: "1rem" }}
+        >
+          <span style={{ color: "#2c3e50" }}>Explore </span>
+          <span style={{ color: "#1d4ed8", fontWeight: "bold" }}>Student Tools </span>
+          <span style={{ color: "#2c3e50" }}>and </span>
+          <span style={{ color: "#10b981", fontWeight: "bold" }}>Services</span>
+        </motion.h1>
+
+        <motion.p
+          initial={{ opacity: 0, y: -20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.3, duration: 0.8 }}
+          style={{
+            fontSize: "1.2rem",
+            color: "#555",
+            marginBottom: "2rem",
+            lineHeight: "1.8",
+          }}
+        >
+          Everything you need to plan your{" "}
+          <span style={{ color: "#e11d48", fontWeight: "bold" }}>Study Abroad</span> journey — from{" "}
+          <span style={{ color: "#4f46e5", fontWeight: "bold" }}>GPA calculators</span> to{" "}
+          <span style={{ color: "#16a34a", fontWeight: "bold" }}>Country comparisons</span>.
+        </motion.p>
+
         <div
           style={{
             display: "flex",
-            alignItems: "center",
-            justifyContent: "center",
-            padding: "5rem 1.5rem",
-            maxWidth: "1200px",
-            margin: "0 auto",
+            justifyContent: "flex-start",
+            gap: "1rem",
             flexWrap: "wrap",
-            gap: "2rem",
           }}
         >
-          {/* Left Side - Image */}
-          <motion.div
-            initial={{ opacity: 0, x: -50 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.8 }}
-            style={{ flex: "1 1 350px", textAlign: "center" }}
-          >
-            <img
-              src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png"
-              alt="Study Tools"
-              style={{ width: "100%", maxWidth: "350px", height: "auto" }}
-            />
-          </motion.div>
-
-          {/* Right Side - Content */}
-          <motion.div
-            initial={{ opacity: 0, y: -40 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-            style={{ flex: "1 1 500px", textAlign: "left" }}
-          >
-            <h1 style={{ fontSize: "2.5rem", marginBottom: "1rem" }}>
-              <span style={{ color: "#2c3e50" }}>Explore </span>
-              <span style={{ color: "#1d4ed8", fontWeight: "bold" }}>Student Tools </span>
-              <span style={{ color: "#2c3e50" }}>and </span>
-              <span style={{ color: "#10b981", fontWeight: "bold" }}>Services</span>
-            </h1>
-
-            <p
-              style={{
-                fontSize: "1.2rem",
-                color: "#555",
-                marginBottom: "2rem",
-                lineHeight: "1.8",
-              }}
-            >
-              Everything you need to plan your{" "}
-              <span style={{ color: "#e11d48", fontWeight: "bold" }}>Study Abroad</span> journey — from{" "}
-              <span style={{ color: "#4f46e5", fontWeight: "bold" }}>GPA calculators</span> to{" "}
-              <span style={{ color: "#16a34a", fontWeight: "bold" }}>Country comparisons</span>.
-            </p>
-
-            <div
-              style={{
-                display: "flex",
-                justifyContent: "flex-start",
-                gap: "1rem",
-                flexWrap: "wrap",
-              }}
-            >
-              <button onClick={() => setActiveTool("gpa")} style={gradientButtonStyle}>
-                GPA Calculator
-              </button>
-              <button onClick={() => setActiveTool("quiz")} style={gradientButtonStyle}>
-                Study Quiz
-              </button>
-              <button onClick={() => setActiveTool("Callback")} style={gradientButtonStyle}>
-                Request Callback
-              </button>
-              <button onClick={() => setActiveTool("country")} style={gradientButtonStyle}>
-                Country Comparison
-              </button>
-            </div>
-          </motion.div>
+          <button onClick={() => setActiveTool("gpa")} style={gradientButtonStyle}>
+            GPA Calculator
+          </button>
+          <button onClick={() => setActiveTool("quiz")} style={gradientButtonStyle}>
+            Study Quiz
+          </button>
+          <button onClick={() => setActiveTool("Callback")} style={gradientButtonStyle}>
+            Request Callback
+          </button>
+          <button onClick={() => setActiveTool("country")} style={gradientButtonStyle}>
+            Country Comparison
+          </button>
         </div>
-      </motion.div>
-
-      {/* Tool Component Renderer */}
-      <motion.div {...sectionMotionProps} style={{ padding: "0 1rem", maxWidth: "1200px", margin: "0 auto" }}>
-        {activeTool === "quiz" && <StudyQuiz />}
-        {activeTool === "Callback" && <Contact_Page />}
-        {activeTool === "country" && <CountryComp />}
-        {activeTool === "gpa" && <Gpa_calci />}
-      </motion.div>
-
-      <motion.div {...sectionMotionProps}>
-        <Footer />
-      </motion.div>
+      </div>
     </div>
-  );
+
+    {/* Tool Component Renderer */}
+    <div style={{ padding: "0 1rem", maxWidth: "1200px", margin: "0 auto", marginBottom: "3rem" }}>
+
+      {activeTool === "quiz" && <StudyQuiz />}
+      {activeTool === "Callback" && <Contact_Page />}
+      {activeTool === "country" && <CountryComp />}
+      {activeTool === "gpa" && <Gpa_calci />}
+    </div>
+
+    <Footer />
+  </div>
+);
+
 };
 
 const gradientButtonStyle: React.CSSProperties = {
