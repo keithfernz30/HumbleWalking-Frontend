@@ -1,4 +1,6 @@
+
 import React from "react";
+
 import { motion } from "framer-motion";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
@@ -13,8 +15,16 @@ const pageVariants = {
   out: { opacity: 0, y: -20 }
 };
 
+const sectionMotionProps = {
+  initial: { opacity: 0, y: 40 },
+  whileInView: { opacity: 1, y: 0 },
+  viewport: { once: false, amount: 0.3 },
+  transition: { duration: 0.7 },
+};
+
 const JapanPage = () => {
   return (
+
     <motion.div
       initial="initial"
       animate="in"

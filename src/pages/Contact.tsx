@@ -1,4 +1,6 @@
+
 import React from "react";
+
 import { motion } from "framer-motion";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
@@ -18,6 +20,13 @@ const fadeInUp = {
   initial: { opacity: 0, y: 30 },
   animate: { opacity: 1, y: 0 },
   transition: { duration: 0.6 }
+};
+
+const sectionMotionProps = {
+  initial: { opacity: 0, y: 40 },
+  whileInView: { opacity: 1, y: 0 },
+  viewport: { once: false, amount: 0.3 },
+  transition: { duration: 0.7 },
 };
 
 const ContactPage = () => {
@@ -42,6 +51,7 @@ const ContactPage = () => {
             animate="animate"
             variants={fadeInUp}
           >
+
             {/* <Globe /> */}
             <h1 className="font-heading text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mt-8 mb-6">
               Contact <span className="text-primary">Us</span>
@@ -65,6 +75,7 @@ const ContactPage = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.4 }}
+
           >
             <div className="text-center">
               <h3 className="font-subheading text-xl font-semibold mb-4">
@@ -94,9 +105,11 @@ const ContactPage = () => {
             </div>
           </motion.div>
         </div>
+
       </div>
       <Footer />
     </motion.div>
+
   );
 };
 
