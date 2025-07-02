@@ -16,4 +16,4 @@ const SingaporePage = () => {
     </div>
   );
 };
-export default SingaporePage;
+export default SingaporePage;

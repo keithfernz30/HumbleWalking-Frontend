@@ -1,6 +1,4 @@
-
 import React from "react";
-
 import { motion } from "framer-motion";
 import HeroSection from "../components/countries/france/HeroSection";
 import CardSection from "../components/countries/france/CardSection";
@@ -16,16 +14,8 @@ const pageVariants = {
   out: { opacity: 0, y: -20 }
 };
 
-const sectionMotionProps = {
-  initial: { opacity: 0, y: 40 },
-  whileInView: { opacity: 1, y: 0 },
-  viewport: { once: false, amount: 0.3 },
-  transition: { duration: 0.7 },
-};
-
 const FrancePage = () => {
   return (
-
     <motion.div
       initial="initial"
       animate="in"
@@ -41,7 +31,6 @@ const FrancePage = () => {
       <CardSection />
       <Footer />
     </motion.div>
-
   );
 };
 

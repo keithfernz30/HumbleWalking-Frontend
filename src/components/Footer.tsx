@@ -77,7 +77,6 @@ const Footer = () => {
     { name: "Switzerland", href: "/switzerland" },
     { name: "Austria", href: "/austria" },
     { name: "NewZealand", href: "/NewZealand" },
-
   ];
 
   // Split destinations into chunks of 8
@@ -98,9 +97,14 @@ const Footer = () => {
               <img
                 src="/logo-mascot.png"
                 alt="HumbleWalking Logo"
-                className="w-12 h-12 rounded-lg object-cover mr-3"
+                className="w-10 h-10 rounded-lg object-cover mr-3"
               />
-              <span className="brand-name letter-spacing-3">HumbleWalking</span>
+              <h3
+                className="brand-name letter-spacing-3"
+                style={{ fontSize: "24px" }}
+              >
+                HumbleWalking
+              </h3>
             </div>
             <p className="brand-description">
               Your trusted partner for overseas education. We guide students to

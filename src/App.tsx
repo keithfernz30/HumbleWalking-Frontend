@@ -25,8 +25,7 @@ import NewZealandPage from "./pages/NewZealandPage";
 import ItalyPage from "./pages/ItalyPage";
 import GermanyPage from "./pages/GermanyPage";
 import CanadaPage from "./pages/CanadaPage";
-import SingaporePage from "./pages/SingaporePage";
-
+import SingaporePage from "./pages/Singapore";
 
 const queryClient = new QueryClient();
 

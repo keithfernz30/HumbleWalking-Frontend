@@ -25,8 +25,7 @@ import NewZealandPage from "./pages/NewZealandPage";
 import ItalyPage from "./pages/ItalyPage";
 import GermanyPage from "./pages/GermanyPage";
 import CanadaPage from "./pages/CanadaPage";
-
-
+import SingaporePage from "./pages/SingaporePage";
 const queryClient = new QueryClient();
 
 const App = () => (
@@ -57,6 +56,7 @@ const App = () => (
           <Route path="/spain" element={<SpainPage />} />
           <Route path="/sweden" element={<SwedenPage />} />
           <Route path="/uk" element={<UKPage />} />
+          <Route path="/singapore" element={<SingaporePage />} />
 
           {/* Fallback 404 */}
           <Route path="*" element={<NotFound />} />

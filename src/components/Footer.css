@@ -21,6 +21,11 @@
   margin: 20px;
 }
 
+.footer-logo {
+  display: flex;
+  align-items: center;
+}
+
 .footer-column h3 {
   font-size: 18px;
   color: #ffffff;
