@@ -1,4 +1,7 @@
-import { animate, motion } from "framer-motion";
+
+import React from "react";
+import { motion } from "framer-motion";
+
 import Header from "../components/Header";
 import HeroSection from "../components/HeroSection";
 import FeaturesSection from "../components/FeaturesSection";
@@ -9,6 +12,14 @@ import Footer from "../components/Footer";
 import Globe from "../components/Globe1";
 // import "./src/index.css";
 import WhatsAppSticky from "../components/whatsapp_icon";
+import OwlScrollIndicator from "../components/OwlScrollIndicator";
+
+// Animation variants
+const pageVariants = {
+  initial: { opacity: 0, y: 20 },
+  in: { opacity: 1, y: 0 },
+  out: { opacity: 0, y: -20 }
+};
 
 // Smooth scroll handler using Framer Motion
 function scrollToSection(id: string) {
@@ -33,44 +44,28 @@ const sectionMotionProps = {
 
 export default function Index() {
   return (
-    <>
-      <Header onNavClick={scrollToSection} />
+
+    <motion.div
+      initial="initial"
+      animate="in"
+      exit="out"
+      variants={pageVariants}
+      transition={{ duration: 0.5 }}
+    >
+      <OwlScrollIndicator />
+      <Header />
       <WhatsAppSticky />
 
-      <section id="hero">
-        <motion.div {...sectionMotionProps}>
-          <HeroSection />
-        </motion.div>
-      </section>
-      <motion.div {...sectionMotionProps}>
-        <Globe />
-      </motion.div>
-      <section id="features">
-        <motion.div {...sectionMotionProps}>
-          <FeaturesSection />
-        </motion.div>
-      </section>
-      <section id="testimonials">
-        <motion.div {...sectionMotionProps}>
-          <TestimonialsSection />
-        </motion.div>
-      </section>
-      <section id="contact">
-        <motion.div {...sectionMotionProps}>
-          <ContactCTA />
-        </motion.div>
-      </section>
-      <section id="faq">
-        <motion.div {...sectionMotionProps}>
-          <FAQ />
-        </motion.div>
-      </section>
-      <motion.div {...sectionMotionProps}>
-        <div className="border-t border-gray-200 dark:border-gray-800"></div>
-      </motion.div>
-      <motion.div {...sectionMotionProps}>
-        <Footer />
-      </motion.div>
-    </>
+      <HeroSection />
+      <Globe />
+      <FeaturesSection />
+      <TestimonialsSection />
+      <ContactCTA />
+      <FAQ />
+      {/* Thin separator line */}
+      <div className="border-t border-gray-200 dark:border-gray-800"></div>
+      <Footer />
+    </motion.div>
+
   );
 }

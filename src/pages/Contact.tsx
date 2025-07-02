@@ -1,9 +1,26 @@
+
+import React from "react";
+
 import { motion } from "framer-motion";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 // import CallbackForm from "../components/CallbackForm";
 // import Globe from "../components/Globe";
 import WhatsAppSticky from "../components/whatsapp_icon";
+import OwlScrollIndicator from "../components/OwlScrollIndicator";
+
+// Animation variants
+const pageVariants = {
+  initial: { opacity: 0, y: 20 },
+  in: { opacity: 1, y: 0 },
+  out: { opacity: 0, y: -20 }
+};
+
+const fadeInUp = {
+  initial: { opacity: 0, y: 30 },
+  animate: { opacity: 1, y: 0 },
+  transition: { duration: 0.6 }
+};
 
 const sectionMotionProps = {
   initial: { opacity: 0, y: 40 },
@@ -14,21 +31,27 @@ const sectionMotionProps = {
 
 const ContactPage = () => {
   return (
-    <div className="min-h-screen bg-white dark:bg-gray-900">
-      <motion.div {...sectionMotionProps}>
-        <Header />
-      </motion.div>
-      <motion.div {...sectionMotionProps}>
-        <WhatsAppSticky />
-      </motion.div>
-      <motion.div
-        {...sectionMotionProps}
-        className="pt-0 pb-16 text-gray-900 dark:text-gray-100"
-      ></motion.div>
-      {/* Thin separator line */}
-      <motion.div {...sectionMotionProps} className="pt-20 pb-16">
+    <motion.div 
+      className="min-h-screen bg-white dark:bg-gray-900"
+      initial="initial"
+      animate="in"
+      exit="out"
+      variants={pageVariants}
+      transition={{ duration: 0.5 }}
+    >
+      <OwlScrollIndicator />
+      <Header />
+      <WhatsAppSticky />
+      <div className="pt-0 pb-16 text-gray-900 dark:text-gray-100"></div>      {/* Thin separator line */}
+      <div className="pt-20 pb-16">
         <div className="container mx-auto px-4 lg:px-8">
-          <motion.div {...sectionMotionProps} className="text-center mb-12">
+          <motion.div 
+            className="text-center mb-12"
+            initial="initial"
+            animate="animate"
+            variants={fadeInUp}
+          >
+
             {/* <Globe /> */}
             <h1 className="font-heading text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mt-8 mb-6">
               Contact <span className="text-primary">Us</span>
@@ -38,13 +61,21 @@ const ContactPage = () => {
             </p>
           </motion.div>
 
-          <motion.div {...sectionMotionProps} className="max-w-2xl mx-auto">
+          <motion.div 
+            className="max-w-2xl mx-auto"
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.2 }}
+          >
             {/* <CallbackForm /> */}
           </motion.div>
 
-          <motion.div
-            {...sectionMotionProps}
+          <motion.div 
             className="mt-16 grid md:grid-cols-3 gap-8 max-w-4xl mx-auto"
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.4 }}
+
           >
             <div className="text-center">
               <h3 className="font-subheading text-xl font-semibold mb-4">
@@ -74,11 +105,11 @@ const ContactPage = () => {
             </div>
           </motion.div>
         </div>
-      </motion.div>
-      <motion.div {...sectionMotionProps}>
-        <Footer />
-      </motion.div>
-    </div>
+
+      </div>
+      <Footer />
+    </motion.div>
+
   );
 };
 
