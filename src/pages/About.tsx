@@ -50,7 +50,7 @@ const stats = [
   {
     icon: <Users className="w-8 h-8" />,
     number: "15,000+",
-    label: "Students Guided",
+    label: "Students",
     color: "from-blue-500 to-cyan-500",
   },
   {
@@ -152,7 +152,7 @@ const AboutPage = () => {
             </motion.div>
 
             <motion.h1
-              className="text-5xl md:text-6xl lg:text-7xl font-bold bg-gradient-to-r from-gray-900 via-blue-600 to-indigo-600 dark:from-white dark:via-blue-400 dark:to-indigo-400 bg-clip-text text-transparent mb-6"
+              className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold bg-gradient-to-r from-gray-900 via-blue-600 to-indigo-600 dark:from-white dark:via-blue-400 dark:to-indigo-400 bg-clip-text text-transparent mb-6"
               variants={fadeInUp}
             >
               About{" "}
@@ -163,7 +163,7 @@ const AboutPage = () => {
             </motion.h1>
 
             <motion.p
-              className="text-xl md:text-2xl text-gray-600 dark:text-gray-300 mb-8 leading-relaxed"
+              className="text-lg sm:text-xl md:text-2xl text-gray-600 dark:text-gray-300 mb-8 leading-relaxed px-4 sm:px-0"
               variants={fadeInUp}
             >
               Your trusted partner in achieving global education dreams,
@@ -174,10 +174,10 @@ const AboutPage = () => {
               className="flex flex-wrap justify-center gap-4"
               variants={fadeInUp}
             >
-              <button className="group relative overflow-hidden bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-8 py-4 rounded-full font-semibold shadow-lg shadow-blue-500/25 transition-all duration-300 hover:shadow-xl hover:shadow-blue-500/40 hover:scale-105">
+              <button className="group relative overflow-hidden bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold shadow-lg shadow-blue-500/25 transition-all duration-300 hover:shadow-xl hover:shadow-blue-500/40 hover:scale-105 text-sm sm:text-base">
                 <span className="relative z-10 flex items-center">
                   Learn More
-                  <ArrowRight className="ml-2 w-5 h-5 transition-transform group-hover:translate-x-1" />
+                  <ArrowRight className="ml-2 w-4 h-4 sm:w-5 sm:h-5 transition-transform group-hover:translate-x-1" />
                 </span>
                 <div className="absolute inset-0 bg-gradient-to-r from-indigo-600 to-purple-600 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               </button>
@@ -187,10 +187,10 @@ const AboutPage = () => {
       </section>
 
       {/* Statistics Section */}
-      <section className="py-16">
+      <section className="py-12 sm:py-16">
         <div className="container mx-auto px-4 lg:px-8">
           <motion.div
-            className="grid grid-cols-2 md:grid-cols-4 gap-6"
+            className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6"
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
@@ -204,16 +204,16 @@ const AboutPage = () => {
                 whileHover={{ y: -8, scale: 1.02 }}
                 transition={{ duration: 0.3 }}
               >
-                <div className="bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm rounded-2xl p-6 text-center shadow-lg shadow-gray-200/50 dark:shadow-gray-700/25 border border-gray-200/50 dark:border-gray-700/50 group-hover:shadow-xl transition-all duration-300">
+                <div className="bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm rounded-2xl p-4 sm:p-6 text-center shadow-lg shadow-gray-200/50 dark:shadow-gray-700/25 border border-gray-200/50 dark:border-gray-700/50 group-hover:shadow-xl transition-all duration-300">
                   <div
-                    className={`inline-flex items-center justify-center w-16 h-16 bg-gradient-to-r ${stat.color} rounded-full mb-4 text-white shadow-lg`}
+                    className={`inline-flex items-center justify-center w-12 h-12 sm:w-16 sm:h-16 bg-gradient-to-r ${stat.color} rounded-full mb-3 sm:mb-4 text-white shadow-lg`}
                   >
                     {stat.icon}
                   </div>
-                  <div className="text-3xl font-bold text-gray-900 dark:text-white mb-2">
+                  <div className="text-2xl sm:text-3xl font-bold text-gray-900 dark:text-white mb-2">
                     {stat.number}
                   </div>
-                  <div className="text-gray-600 dark:text-gray-300 font-medium">
+                  <div className="text-sm sm:text-base text-gray-600 dark:text-gray-300 font-medium">
                     {stat.label}
                   </div>
                 </div>
@@ -224,9 +224,9 @@ const AboutPage = () => {
       </section>
 
       {/* Story Section */}
-      <section className="py-20">
+      <section className="py-16 sm:py-20">
         <div className="container mx-auto px-4 lg:px-8">
-          <div className="grid lg:grid-cols-2 gap-16 items-center">
+          <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             <motion.div
               initial="hidden"
               whileInView="visible"
@@ -238,12 +238,12 @@ const AboutPage = () => {
                 <img
                   src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=600&h=400&fit=crop"
                   alt="Students studying abroad"
-                  className="relative rounded-2xl shadow-2xl w-full h-96 object-cover"
+                  className="relative rounded-2xl shadow-2xl w-full h-64 sm:h-80 lg:h-96 object-cover"
                 />
-                <div className="absolute -bottom-6 -right-6 bg-white dark:bg-gray-800 rounded-2xl p-4 shadow-xl border border-gray-200 dark:border-gray-700">
+                <div className="absolute -bottom-4 -right-4 sm:-bottom-6 sm:-right-6 bg-white dark:bg-gray-800 rounded-2xl p-3 sm:p-4 shadow-xl border border-gray-200 dark:border-gray-700">
                   <div className="flex items-center space-x-2">
-                    <Star className="w-5 h-5 text-yellow-500 fill-current" />
-                    <span className="font-semibold text-gray-900 dark:text-white">
+                    <Star className="w-4 h-4 sm:w-5 sm:h-5 text-yellow-500 fill-current" />
+                    <span className="font-semibold text-gray-900 dark:text-white text-sm sm:text-base">
                       4.9/5 Rating
                     </span>
                   </div>
@@ -257,13 +257,13 @@ const AboutPage = () => {
               viewport={{ once: true }}
               variants={fadeInRight}
             >
-              <h2 className="text-4xl font-bold text-gray-900 dark:text-white mb-6">
+              <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white mb-6">
                 Our Journey{" "}
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600">
                   & Story
                 </span>
               </h2>
-              <div className="space-y-6 text-gray-600 dark:text-gray-300 text-lg leading-relaxed">
+              <div className="space-y-4 sm:space-y-6 text-gray-600 dark:text-gray-300 text-base sm:text-lg leading-relaxed">
                 <p>
                   Founded in 2018, HumbleWalking began with a simple yet
                   powerful vision: to make quality international education
@@ -284,7 +284,7 @@ const AboutPage = () => {
                 </p>
               </div>
 
-              <div className="mt-8 space-y-4">
+              <div className="mt-6 sm:mt-8 space-y-3 sm:space-y-4">
                 {[
                   "Personalized counseling for every student",
                   "End-to-end support from application to arrival",
@@ -292,8 +292,8 @@ const AboutPage = () => {
                   "24/7 student support system",
                 ].map((item, index) => (
                   <div key={index} className="flex items-center space-x-3">
-                    <CheckCircle className="w-6 h-6 text-green-500" />
-                    <span className="text-gray-700 dark:text-gray-300 font-medium">
+                    <CheckCircle className="w-5 h-5 sm:w-6 sm:h-6 text-green-500 flex-shrink-0" />
+                    <span className="text-gray-700 dark:text-gray-300 font-medium text-sm sm:text-base">
                       {item}
                     </span>
                   </div>
@@ -305,29 +305,29 @@ const AboutPage = () => {
       </section>
 
       {/* Mission, Vision, Values */}
-      <section className="py-20 bg-white/50 dark:bg-gray-800/50">
+      <section className="py-16 sm:py-20 bg-white/50 dark:bg-gray-800/50">
         <div className="container mx-auto px-4 lg:px-8">
           <motion.div
-            className="text-center mb-16"
+            className="text-center mb-12 sm:mb-16"
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
             variants={fadeInUp}
           >
-            <h2 className="text-4xl font-bold text-gray-900 dark:text-white mb-4">
+            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white mb-4">
               What Drives Us{" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600">
                 Forward
               </span>
             </h2>
-            <p className="text-xl text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
+            <p className="text-lg sm:text-xl text-gray-600 dark:text-gray-300 max-w-2xl mx-auto px-4 sm:px-0">
               Our core principles that guide every decision and shape every
               interaction with our students.
             </p>
           </motion.div>
 
           <motion.div
-            className="grid md:grid-cols-3 gap-8"
+            className="grid md:grid-cols-3 gap-6 sm:gap-8"
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
@@ -341,16 +341,16 @@ const AboutPage = () => {
                 whileHover={{ y: -8 }}
                 transition={{ duration: 0.3 }}
               >
-                <div className="bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm rounded-2xl p-8 shadow-lg border border-gray-200/50 dark:border-gray-700/50 group-hover:shadow-xl transition-all duration-300">
+                <div className="bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm rounded-2xl p-6 sm:p-8 shadow-lg border border-gray-200/50 dark:border-gray-700/50 group-hover:shadow-xl transition-all duration-300">
                   <div
-                    className={`inline-flex items-center justify-center w-20 h-20 bg-gradient-to-r ${value.color} rounded-2xl mb-6 text-white shadow-lg`}
+                    className={`flex items-center justify-center w-16 h-16 sm:w-20 sm:h-20 bg-gradient-to-r ${value.color} rounded-2xl mb-4 sm:mb-6 text-white shadow-lg mx-auto md:mx-0`}
                   >
                     {value.icon}
                   </div>
-                  <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-4">
+                  <h3 className="text-xl sm:text-2xl font-bold text-gray-900 dark:text-white mb-3 sm:mb-4 text-center md:text-left">
                     {value.title}
                   </h3>
-                  <p className="text-gray-600 dark:text-gray-300 leading-relaxed">
+                  <p className="text-gray-600 dark:text-gray-300 leading-relaxed text-sm sm:text-base text-center md:text-left">
                     {value.description}
                   </p>
                 </div>
@@ -361,28 +361,28 @@ const AboutPage = () => {
       </section>
 
       {/* Team Testimonials */}
-      <section className="py-20">
+      <section className="py-16 sm:py-20">
         <div className="container mx-auto px-4 lg:px-8">
           <motion.div
-            className="text-center mb-16"
+            className="text-center mb-12 sm:mb-16"
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
             variants={fadeInUp}
           >
-            <h2 className="text-4xl font-bold text-gray-900 dark:text-white mb-4">
+            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white mb-4">
               Meet Our{" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600">
                 Expert Team
               </span>
             </h2>
-            <p className="text-xl text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
+            <p className="text-lg sm:text-xl text-gray-600 dark:text-gray-300 max-w-2xl mx-auto px-4 sm:px-0">
               Passionate professionals dedicated to your success.
             </p>
           </motion.div>
 
           <motion.div
-            className="grid md:grid-cols-3 gap-8"
+            className="grid md:grid-cols-3 gap-6 sm:gap-8"
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
@@ -396,22 +396,22 @@ const AboutPage = () => {
                 whileHover={{ y: -8 }}
                 transition={{ duration: 0.3 }}
               >
-                <div className="bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm rounded-2xl p-8 shadow-lg border border-gray-200/50 dark:border-gray-700/50 group-hover:shadow-xl transition-all duration-300">
-                  <Quote className="w-8 h-8 text-blue-500 mb-4" />
-                  <p className="text-gray-600 dark:text-gray-300 mb-6 italic leading-relaxed">
+                <div className="bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm rounded-2xl p-6 sm:p-8 shadow-lg border border-gray-200/50 dark:border-gray-700/50 group-hover:shadow-xl transition-all duration-300">
+                  <Quote className="w-6 h-6 sm:w-8 sm:h-8 text-blue-500 mb-3 sm:mb-4" />
+                  <p className="text-gray-600 dark:text-gray-300 mb-4 sm:mb-6 italic leading-relaxed text-sm sm:text-base">
                     "{testimonial.quote}"
                   </p>
-                  <div className="flex items-center space-x-4">
+                  <div className="flex items-center space-x-3 sm:space-x-4">
                     <img
                       src={testimonial.image}
                       alt={testimonial.name}
-                      className="w-12 h-12 rounded-full object-cover"
+                      className="w-10 h-10 sm:w-12 sm:h-12 rounded-full object-cover"
                     />
                     <div>
-                      <div className="font-semibold text-gray-900 dark:text-white">
+                      <div className="font-semibold text-gray-900 dark:text-white text-sm sm:text-base">
                         {testimonial.name}
                       </div>
-                      <div className="text-sm text-gray-500 dark:text-gray-400">
+                      <div className="text-xs sm:text-sm text-gray-500 dark:text-gray-400">
                         {testimonial.role}
                       </div>
                     </div>
@@ -424,7 +424,7 @@ const AboutPage = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 text-white">
+      <section className="py-16 sm:py-20 bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 text-white">
         <div className="container mx-auto px-4 lg:px-8 text-center">
           <motion.div
             initial="hidden"
@@ -433,29 +433,29 @@ const AboutPage = () => {
             variants={staggerContainer}
           >
             <motion.h2
-              className="text-4xl md:text-5xl font-bold mb-6"
+              className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 sm:mb-6"
               variants={fadeInUp}
             >
               Ready to Start Your Journey?
             </motion.h2>
             <motion.p
-              className="text-xl md:text-2xl mb-8 opacity-90"
+              className="text-lg sm:text-xl md:text-2xl mb-6 sm:mb-8 opacity-90 px-4 sm:px-0"
               variants={fadeInUp}
             >
               Join thousands of successful students who trusted us with their
               dreams.
             </motion.p>
             <motion.div
-              className="flex flex-col sm:flex-row gap-4 justify-center"
+              className="flex flex-col sm:flex-row gap-4 justify-center px-4 sm:px-0"
               variants={fadeInUp}
             >
-              <button className="group relative overflow-hidden bg-white text-blue-600 px-8 py-4 rounded-full font-semibold shadow-lg transition-all duration-300 hover:shadow-xl hover:scale-105">
+              <button className="group relative overflow-hidden bg-white text-blue-600 px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold shadow-lg transition-all duration-300 hover:shadow-xl hover:scale-105 text-sm sm:text-base">
                 <span className="relative z-10 flex items-center justify-center">
                   Start Your Application
-                  <ArrowRight className="ml-2 w-5 h-5 transition-transform group-hover:translate-x-1" />
+                  <ArrowRight className="ml-2 w-4 h-4 sm:w-5 sm:h-5 transition-transform group-hover:translate-x-1" />
                 </span>
               </button>
-              <button className="group border-2 border-white text-white px-8 py-4 rounded-full font-semibold transition-all duration-300 hover:bg-white hover:text-blue-600">
+              <button className="group border-2 border-white text-white px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold transition-all duration-300 hover:bg-white hover:text-blue-600 text-sm sm:text-base">
                 Schedule Consultation
               </button>
             </motion.div>
