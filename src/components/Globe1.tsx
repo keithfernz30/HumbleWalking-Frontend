@@ -5,7 +5,14 @@ import { OrbitControls as OrbitControlsImpl } from "three-stdlib";
 import { useNavigate } from "react-router-dom";
 import * as THREE from "three";
 import { gsap } from "gsap";
-import { GraduationCap, Users, Award, BookOpen, Globe as GlobeIcon, Plane } from "lucide-react";
+import {
+  GraduationCap,
+  Users,
+  Award,
+  BookOpen,
+  Globe as GlobeIcon,
+  Plane,
+} from "lucide-react";
 
 interface CountryCoords {
   lat: number;
@@ -99,7 +106,7 @@ const universityData: Record<string, University[]> = {
     { name: "KAIST", link: "#" },
     { name: "Korea University", link: "#" },
   ],
-  "Spain": [
+  Spain: [
     { name: "University of Barcelona", link: "#" },
     { name: "Complutense University of Madrid", link: "#" },
     { name: "Autonomous University of Barcelona", link: "#" },
@@ -261,7 +268,7 @@ export default function Globe() {
     France: "/france",
     Sweden: "/sweden",
     "United Kingdom": "/uk",
-    USA: "/usa",
+    "United States": "/usa",
     Germany: "/germany",
     Japan: "/japan",
     Singapore: "/singapore",
@@ -271,7 +278,7 @@ export default function Globe() {
     "South Korea": "/south-korea",
     Spain: "/spain",
     Ireland: "/ireland",
-    Australia : "/australia",
+    Australia: "/australia",
   };
 
   const handleLearnMoreClick = () => {
@@ -288,33 +295,33 @@ export default function Globe() {
       icon: <GraduationCap className="w-8 h-8" />,
       title: "Top Universities",
       description: "Access to world's leading educational institutions",
-      color: "from-blue-500 to-indigo-600"
+      color: "from-blue-500 to-indigo-600",
     },
     {
       icon: <Users className="w-8 h-8" />,
       title: "Expert Guidance",
       description: "Personalized support throughout your journey",
-      color: "from-purple-500 to-pink-600"
+      color: "from-purple-500 to-pink-600",
     },
     {
       icon: <Award className="w-8 h-8" />,
       title: "Scholarship Support",
       description: "Assistance with funding and scholarship applications",
-      color: "from-green-500 to-emerald-600"
+      color: "from-green-500 to-emerald-600",
     },
     {
       icon: <BookOpen className="w-8 h-8" />,
       title: "Visa Assistance",
       description: "Complete visa processing and documentation help",
-      color: "from-yellow-500 to-orange-600"
-    }
+      color: "from-yellow-500 to-orange-600",
+    },
   ];
 
   const stats = [
     { number: "15,000+", label: "Students Placed" },
     { number: "50+", label: "Countries" },
     { number: "500+", label: "Universities" },
-    { number: "98%", label: "Success Rate" }
+    { number: "98%", label: "Success Rate" },
   ];
 
   return (
@@ -343,14 +350,15 @@ export default function Globe() {
               </span>
             </h1>
             <p className="text-xl text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
-              Explore study destinations around the world and find your perfect match for international education
+              Explore study destinations around the world and find your perfect
+              match for international education
             </p>
           </div>
 
           {/* Stats Row */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-12">
             {stats.map((stat) => (
-              <div 
+              <div
                 key={stat.label}
                 className="text-center p-6 bg-white/60 dark:bg-gray-800/60 backdrop-blur-sm rounded-2xl border border-gray-200/50 dark:border-gray-700/50 hover:shadow-lg transition-all duration-300"
               >
@@ -413,11 +421,13 @@ export default function Globe() {
           {/* Features Section */}
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
             {features.map((feature) => (
-              <div 
+              <div
                 key={feature.title}
                 className="group p-6 bg-white/60 dark:bg-gray-800/60 backdrop-blur-sm rounded-2xl border border-gray-200/50 dark:border-gray-700/50 hover:shadow-lg transition-all duration-300 hover:scale-105"
               >
-                <div className={`w-16 h-16 rounded-2xl bg-gradient-to-r ${feature.color} flex items-center justify-center text-white mb-4 group-hover:scale-110 transition-transform duration-300`}>
+                <div
+                  className={`w-16 h-16 rounded-2xl bg-gradient-to-r ${feature.color} flex items-center justify-center text-white mb-4 group-hover:scale-110 transition-transform duration-300`}
+                >
                   {feature.icon}
                 </div>
                 <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-2">
