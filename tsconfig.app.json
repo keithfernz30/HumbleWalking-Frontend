@@ -7,9 +7,10 @@
     "module": "ESNext",
     "skipLibCheck": true,
     "baseUrl": ".",
-    "paths": {"@/*": ["./src/*"]},
-
-    /* Bundler mode */
+    "paths": {
+      "@/*": ["src/*"]
+    },
+      /* Bundler mode */
     "moduleResolution": "bundler",
     "allowImportingTsExtensions": true,
     "verbatimModuleSyntax": true,
@@ -21,13 +22,9 @@
     "strict": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
-    "erasableSyntaxOnly": true,
     "noFallthroughCasesInSwitch": true,
     "noUncheckedSideEffectImports": true
   },
-  
-  "include": [
-    "src",
-    "src/declarations.d.ts"
-  ]
+
+  "include": ["src", "src/declarations.d.ts"]
 }

@@ -1,16 +1,5 @@
 import React, { useState } from "react";
-import {
-  ChevronDown,
-  ChevronUp,
-  Calendar,
-  Home,
-  FileText,
-  Globe,
-  Users,
-  Clock,
-  MapPin,
-  BookOpen,
-} from "lucide-react";
+import { Calendar, Home, FileText, Globe, Users, BookOpen } from "lucide-react";
 
 interface Section {
   id: string;
@@ -619,4 +608,4 @@ const SwedenStudyGuide = () => {
   );
 };
 
-export default SwedenStudyGuide; 
+export default SwedenStudyGuide;

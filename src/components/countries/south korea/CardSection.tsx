@@ -15,8 +15,10 @@ interface Section {
   content: React.ReactNode;
 }
 
-const FranceStudyGuide = () => {
-  const [activeSection, setActiveSection] = useState<string>("language");
+
+const SouthKoreaStudyGuide = () => {
+
+const [activeSection, setActiveSection] = useState<string>("language");
 
   const sections: Section[] = [
     {
@@ -552,4 +554,6 @@ const FranceStudyGuide = () => {
   );
 };
 
-export default FranceStudyGuide;
+
+export default SouthKoreaStudyGuide;
+

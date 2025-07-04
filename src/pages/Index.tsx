@@ -1,3 +1,4 @@
+import { motion } from "framer-motion";
 import Header from "../components/Header";
 import HeroSection from "../components/HeroSection";
 import FeaturesSection from "../components/FeaturesSection";
@@ -8,10 +9,25 @@ import Footer from "../components/Footer";
 import Globe from "../components/Globe1";
 // import "./src/index.css";
 import WhatsAppSticky from "../components/whatsapp_icon";
+import OwlScrollIndicator from "../components/OwlScrollIndicator";
+
+// Animation variants
+const pageVariants = {
+  initial: { opacity: 0, y: 20 },
+  in: { opacity: 1, y: 0 },
+  out: { opacity: 0, y: -20 },
+};
 
 export default function Index() {
   return (
-    <>
+    <motion.div
+      initial="initial"
+      animate="in"
+      exit="out"
+      variants={pageVariants}
+      transition={{ duration: 0.5 }}
+    >
+      <OwlScrollIndicator />
       <Header />
       <WhatsAppSticky />
 
@@ -24,6 +40,6 @@ export default function Index() {
       {/* Thin separator line */}
       <div className="border-t border-gray-200 dark:border-gray-800"></div>
       <Footer />
-    </>
+    </motion.div>
   );
 }

@@ -1,97 +1,248 @@
 import { Button } from "./ui/button";
-import { ArrowRight, Play } from "lucide-react";
+import { ArrowRight, Play, Globe, Users, TrendingUp } from "lucide-react";
 import { Link } from "react-router-dom";
+import { useState } from "react";
+
+// React Bits inspired animated components
+const FadeInText = ({ children, delay = 0 }: { children: React.ReactNode; delay?: number }) => {
+  return (
+    <div 
+      className="animate-fade-in opacity-0"
+      style={{ 
+        animationDelay: `${delay}s`,
+        animationFillMode: 'forwards'
+      }}
+    >
+      {children}
+    </div>
+  );
+};
+
+const SlideInUp = ({ children, delay = 0 }: { children: React.ReactNode; delay?: number }) => {
+  return (
+    <div 
+      className="animate-slide-up opacity-0 translate-y-8 "
+      style={{ 
+        animationDelay: `${delay}s`,
+        animationFillMode: 'forwards'
+      }}
+    >
+      {children}
+    </div>
+  );
+};
+
+
+
+// Interactive Stats Card Component
+const InteractiveStatsCard = ({ icon: Icon, number, label, color, onClick }: {
+  icon: React.ComponentType<{ className?: string }>;
+  number: string;
+  label: string;
+  color: string;
+  onClick: () => void;
+}) => {
+  const [isHovered, setIsHovered] = useState(false);
+
+  return (
+    <div 
+      className={`relative p-6 bg-white/95 dark:bg-gray-800/95 backdrop-blur-lg rounded-2xl shadow-xl border border-gray-200/50 dark:border-gray-700/50 cursor-pointer transform transition-all duration-300 hover:scale-105 hover:shadow-2xl ${isHovered ? 'rotate-1' : ''}`}
+      onMouseEnter={() => setIsHovered(true)}
+      onMouseLeave={() => setIsHovered(false)}
+      onClick={onClick}
+    >
+      <div className={`w-12 h-12 ${color} rounded-xl flex items-center justify-center mb-4 transform transition-transform duration-300 ${isHovered ? 'scale-110' : ''}`}>
+        <Icon className="w-6 h-6 text-white" />
+      </div>
+      <div className={`text-3xl font-bold ${color.replace('bg-', 'text-')} mb-2`}>{number}</div>
+      <div className="text-sm font-medium text-gray-600 dark:text-gray-400">{label}</div>
+      <div className="absolute inset-0 bg-gradient-to-r from-blue-500/5 to-purple-500/5 rounded-2xl opacity-0 transition-opacity duration-300 hover:opacity-100"></div>
+    </div>
+  );
+};
+
+
 
 const Hero = () => {
+  const handleStatsClick = (type: string) => {
+    // Add your stats modal or navigation logic here
+    console.log(`Showing ${type} stats`);
+  };
+
   return (
-    <section className="min-h-screen flex items-center justify-center pt-20 pb-10 lg:pt-24 lg:pb-16 gradient-minimal">
-      <div className="container mx-auto px-4 lg:px-8">
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
-          {/* Content */}
+    <section className="relative min-h-screen flex items-start justify-center pt-[70px] pb-10 overflow-hidden">
+
+      <div className="absolute inset-0">
+        <div className="absolute inset-0 bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50 dark:from-gray-900 dark:via-blue-900/20 dark:to-purple-900/20"></div>
+        <div className="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg%20width%3D%2260%22%20height%3D%2260%22%20viewBox%3D%220%200%2060%2060%22%20xmlns%3D%22http://www.w3.org/2000/svg%22%3E%3Cg%20fill%3D%22none%22%20fill-rule%3D%22evenodd%22%3E%3Cg%20fill%3D%22%236366f1%22%20fill-opacity%3D%220.05%22%3E%3Ccircle%20cx%3D%2230%22%20cy%3D%2230%22%20r%3D%222%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')] opacity-40"></div>
+        
+        {/* Floating orbs with parallax effect */}
+        <div className="absolute top-1/4 left-1/4 w-64 h-64 bg-gradient-to-r from-blue-400/20 to-purple-400/20 rounded-full blur-3xl animate-float"></div>
+        <div className="absolute bottom-1/4 right-1/4 w-48 h-48 bg-gradient-to-r from-purple-400/20 to-pink-400/20 rounded-full blur-3xl animate-float [animation-delay:2s]"></div>
+      </div>
+      
+      <div className="container mx-auto px-4 lg:px-8 relative z-10">
+        <div className="grid lg:grid-cols-2 gap-16 items-center">
+          {/* Enhanced Content Section */}
           <div className="max-w-2xl space-y-8">
-            {/* Main Headline */}
-            <h1 className="font-heading text-4xl md:text-6xl lg:text-7xl font-bold text-foreground mb-6 animate-fade-in">
-              Your Gateway to{" "}
-              <span className="bg-gradient-to-r from-brand-blue to-brand-purple bg-clip-text ">
-                Global Education
-              </span>
-            </h1>
+           
 
-            {/* Subheadline */}
-            <h2 className="font-subheading text-xl md:text-2xl lg:text-3xl text-muted-foreground mb-8 animate-fade-in [animation-delay:0.2s]">
-              Expert guidance for studying abroad in top universities worldwide
-            </h2>
-
-            {/* Description */}
-            <p className="font-body text-lg md:text-xl text-muted-foreground max-w-2xl mb-10 leading-relaxed animate-fade-in [animation-delay:0.4s]">
-              From university selection to visa processing, we provide
-              comprehensive support to make your dream of studying abroad a
-              reality. Join thousands of students who have successfully secured
-              admissions in prestigious institutions.
-            </p>
-
-            {/* CTA Buttons */}
-            <div className="flex flex-col sm:flex-row gap-4 animate-fade-in [animation-delay:0.5s]">
-              <Button
-                size="lg"
-                className="font-body text-lg px-8 py-4 gradient-blue text-primary-foreground"
-              >
-                Get Started Today
-                <ArrowRight className="ml-2 w-5 h-5" />
-              </Button>
-              <Button
-                variant="outline"
-                size="lg"
-                className="font-body text-lg px-8 py-4"
-                asChild
-              >
-                <Link to="/success-stories">
-                <Play className="mr-2 w-5 h-5" />
-                Watch Success Stories
-                </Link>
-              </Button>
+            {/* Advanced Animated Headline */}
+            <div className="space-y-4 pt-[60px]">
+              <FadeInText delay={0.2}>
+                <h1 className="font-extrabold text-5xl md:text-6xl lg:text-7xl leading-tight text-gray-900 dark:text-white">
+                  Study Abroad &{" "}
+                </h1>
+              </FadeInText>
+              <SlideInUp delay={0.4}>
+                <h1 className="font-extrabold text-5xl md:text-6xl lg:text-7xl leading-tight">
+                  <span className="bg-gradient-to-r from-blue-600 via-purple-600 to-indigo-600 bg-clip-text text-transparent animate-gradient">
+                    Transform Your Future
+                  </span>
+                </h1>
+              </SlideInUp>
             </div>
 
-            {/* Trust Indicators */}
-            <div className="animate-fade-in [animation-delay:0.6s] space-y-6">
-              <p className="font-body text-sm text-muted-foreground">
-                Trusted by students for admissions to top universities
+            {/* Enhanced Subheadline */}
+            <FadeInText delay={0.6}>
+              <p className="text-xl md:text-2xl text-gray-600 dark:text-gray-300 font-medium leading-relaxed">
+                Expert guidance to secure admissions in world's top universities. 
+                <span className="text-blue-600 dark:text-blue-400 font-semibold"> Your dream education awaits.</span>
               </p>
-              <div className="flex items-center space-x-6">
-                <div className="px-4 py-2 bg-background/60 backdrop-blur-sm rounded-lg border border-border text-sm text-foreground font-medium">
-                  Harvard
-                </div>
-                <div className="px-4 py-2 bg-background/60 backdrop-blur-sm rounded-lg border border-border text-sm text-foreground font-medium">
-                  MIT
-                </div>
-                <div className="px-4 py-2 bg-background/60 backdrop-blur-sm rounded-lg border border-border text-sm text-foreground font-medium">
-                  Oxford
-                </div>
-                <div className="px-4 py-2 bg-background/60 backdrop-blur-sm rounded-lg border border-border text-sm text-foreground font-medium">
-                  Stanford
+            </FadeInText>
+
+            {/* Interactive Stats Grid */}
+            <SlideInUp delay={0.8}>
+              <div className="grid grid-cols-3 gap-4 py-6">
+                <InteractiveStatsCard
+                  icon={Users}
+                  number="500+"
+                  label="Success Stories"
+                  color="bg-blue-500"
+                  onClick={() => handleStatsClick('success-stories')}
+                />
+                <InteractiveStatsCard
+                  icon={Globe}
+                  number="50+"
+                  label="Countries"
+                  color="bg-purple-500"
+                  onClick={() => handleStatsClick('countries')}
+                />
+                <InteractiveStatsCard
+                  icon={TrendingUp}
+                  number="98%"
+                  label="Success Rate"
+                  color="bg-green-500"
+                  onClick={() => handleStatsClick('success-rate')}
+                />
+              </div>
+            </SlideInUp>
+
+            {/* Enhanced CTA Buttons */}
+            <SlideInUp delay={1.0}>
+              <div className="flex flex-col sm:flex-row gap-4">
+                <Button
+                  size="lg"
+                  className="relative font-semibold text-lg px-8 py-4 bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 group"
+                >
+                  Start Your Journey
+                  <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                </Button>
+                <Button
+                  variant="outline"
+                  size="lg"
+                  className="font-semibold text-lg px-8 py-4 border-2 border-blue-200 dark:border-blue-700 hover:bg-blue-50 dark:hover:bg-blue-900/20 transition-all duration-300 group"
+                  asChild
+                >
+                  <Link to="/success-stories">
+                    <Play className="mr-2 w-5 h-5 group-hover:scale-110 transition-transform" />
+                    Watch Success Stories
+                  </Link>
+                </Button>
+              </div>
+            </SlideInUp>
+
+            {/* Enhanced Trust Indicators */}
+            <FadeInText delay={1.2}>
+              <div className="space-y-4">
+                <p className="text-sm text-gray-600 dark:text-gray-400 font-medium">
+                  🎓 Trusted by students for admissions to top universities worldwide
+                </p>
+                <div className="flex flex-wrap items-center gap-3">
+                  {["Harvard", "MIT", "Oxford", "Stanford", "Cambridge"].map((uni, index) => (
+                    <div 
+                      key={uni}
+                      className="px-4 py-2 bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm rounded-lg border border-gray-200/50 dark:border-gray-700/50 text-sm text-gray-700 dark:text-gray-300 font-semibold shadow-sm hover:shadow-md transition-all duration-300 hover:scale-105 cursor-pointer"
+                      style={{ animationDelay: `${1.3 + index * 0.1}s` }}
+                    >
+                      {uni}
+                    </div>
+                  ))}
                 </div>
               </div>
-            </div>
+            </FadeInText>
           </div>
 
-          {/* Graduation Image */}
-          <div className="relative animate-fade-in [animation-delay:0.8s]">
-            <div className="aspect-square rounded-2xl overflow-hidden shadow-2xl border border-border">
-              <img
-                src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2340&q=80"
-                alt="Students graduating - celebrating their educational achievement"
-                className="w-full h-full object-cover "
-              />
-              <div className="absolute inset-0 gradient-subtle opacity-10"></div>
-            </div>
+                                {/* Study Abroad Image Section */}
+           <SlideInUp delay={0.7}>
+            <div className="relative mb-[100px]">
+                <div className="aspect-square rounded-2xl overflow-hidden shadow-2xl border border-gray-200/50 dark:border-gray-700/50 max-w-full">
+                  <img
+                    src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2340&q=80"
+                    alt="Students graduating - celebrating their educational achievement"
+                    className="w-full h-full object-cover"
+                    loading="eager"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-tr from-blue-600/10 via-transparent to-purple-600/10"></div>
+                </div>
 
-            {/* Floating elements */}
-            <div className="absolute -top-4 -left-4 w-12 h-12 rounded-full gradient-blue opacity-60"></div>
-            <div className="absolute -bottom-4 -right-4 w-8 h-8 rounded-full gradient-slate opacity-60"></div>
-            <div className="absolute top-1/2 -right-6 w-6 h-6 rounded-full gradient-purple opacity-60"></div>
-          </div>
+                {/* Floating elements */}
+                <div className="absolute -top-4 -left-4 w-12 h-12 rounded-full bg-gradient-to-r from-blue-400 to-blue-600 opacity-60 hidden sm:block animate-float"></div>
+                <div className="absolute -bottom-4 -right-4 w-8 h-8 rounded-full bg-gradient-to-r from-gray-400 to-gray-600 opacity-60 hidden sm:block animate-float [animation-delay:1s]"></div>
+                <div className="absolute top-1/2 -right-6 w-6 h-6 rounded-full bg-gradient-to-r from-purple-400 to-purple-600 opacity-60 hidden sm:block animate-float [animation-delay:1.5s]"></div>
+              </div>
+          
+           </SlideInUp>
         </div>
       </div>
+      
+      {/* Enhanced Bottom Wave */}
+      <div className="absolute bottom-0 left-0 right-0">
+        <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-full h-auto">
+          <path 
+            d="M0 120L48 110C96 100 192 80 288 70C384 60 480 60 576 65C672 70 768 80 864 85C960 90 1056 90 1152 85C1248 80 1344 70 1392 65L1440 60V120H1392C1344 120 1248 120 1152 120C1056 120 960 120 864 120C768 120 672 120 576 120C480 120 384 120 288 120C192 120 96 120 48 120H0Z" 
+            fill="currentColor" 
+            className="text-white/10 dark:text-white/5"
+          />
+        </svg>
+      </div>
+
+             {/* CSS Animations */}
+       <style>{`
+         @keyframes fade-in {
+           from { opacity: 0; transform: translateY(20px); }
+           to { opacity: 1; transform: translateY(0); }
+         }
+         
+         @keyframes slide-up {
+           from { opacity: 0; transform: translateY(30px); }
+           to { opacity: 1; transform: translateY(0); }
+         }
+         
+
+         
+         @keyframes gradient {
+           0%, 100% { background-position: 0% 50%; }
+           50% { background-position: 100% 50%; }
+         }
+         
+         .animate-fade-in { animation: fade-in 0.8s ease-out; }
+         .animate-slide-up { animation: slide-up 0.8s ease-out; }
+         .animate-gradient { 
+           background-size: 200% 200%; 
+           animation: gradient 3s ease infinite; 
+         }
+       `}</style>
     </section>
   );
 };
