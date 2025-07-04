@@ -7,7 +7,6 @@ import {
   Users,
   Building2,
   GraduationCap,
-  Heart,
   Star,
   Globe,
   Award,
