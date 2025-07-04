@@ -183,32 +183,32 @@ export default function Careers() {
                 <span className="font-semibold">We're Hiring!</span>
               </div>
 
-              <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
+              <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold mb-4 sm:mb-6 leading-tight">
                 Join Our{" "}
                 <span className="bg-gradient-to-r from-yellow-400 to-orange-500 bg-clip-text text-transparent">
                   Mission
                 </span>
               </h1>
 
-              <p className="text-xl md:text-2xl text-white/90 mb-10 max-w-3xl mx-auto leading-relaxed">
+              <p className="text-lg sm:text-xl md:text-2xl text-white/90 mb-8 sm:mb-10 max-w-3xl mx-auto leading-relaxed px-4 sm:px-0">
                 Help us transform international education and empower students
                 worldwide to achieve their dreams
               </p>
 
-              <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <div className="flex flex-col sm:flex-row gap-4 justify-center px-4 sm:px-0">
                 <button
                   onClick={() =>
                     document
                       .getElementById("positions")
                       ?.scrollIntoView({ behavior: "smooth" })
                   }
-                  className="px-8 py-4 bg-white text-gray-900 rounded-xl font-semibold hover:bg-gray-100 transition-all duration-300 transform hover:scale-105 shadow-lg"
+                  className="px-6 sm:px-8 py-3 sm:py-4 bg-white text-gray-900 rounded-xl font-semibold hover:bg-gray-100 transition-all duration-300 transform hover:scale-105 shadow-lg text-sm sm:text-base"
                 >
                   View Open Positions
                 </button>
                 <button
                   onClick={() => window.open(whatsappLink, "_blank")}
-                  className="px-8 py-4 border-2 border-white/30 rounded-xl font-semibold hover:bg-white/10 transition-all duration-300 backdrop-blur-sm flex items-center justify-center gap-2"
+                  className="px-6 sm:px-8 py-3 sm:py-4 border-2 border-white/30 rounded-xl font-semibold hover:bg-white/10 transition-all duration-300 backdrop-blur-sm flex items-center justify-center gap-2 text-sm sm:text-base"
                 >
                   <SendIcon />
                   Send Resume
@@ -219,71 +219,71 @@ export default function Careers() {
         </section>
 
         {/* Why Work With Us Section */}
-        <section className="py-20 bg-gray-50 dark:bg-gray-900">
+        <section className="py-16 sm:py-20 bg-gray-50 dark:bg-gray-900">
           <div className="container mx-auto px-4">
             <div className="max-w-6xl mx-auto">
-              <div className="text-center mb-16">
-                <h2 className="text-4xl md:text-5xl font-bold text-gray-900 dark:text-white mb-6">
+              <div className="text-center mb-12 sm:mb-16">
+                <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 dark:text-white mb-4 sm:mb-6">
                   Why Choose{" "}
                   <span className="text-blue-600 dark:text-blue-400">
                     Humblewalking?
                   </span>
                 </h2>
-                <p className="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
+                <p className="text-lg sm:text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto px-4 sm:px-0">
                   Join a team that's passionate about making quality education
                   accessible to students worldwide
                 </p>
               </div>
 
-              <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-                <div className="group bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 border border-gray-100 dark:border-gray-700">
-                  <div className="w-16 h-16 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+              <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+                <div className="group bg-white dark:bg-gray-800 p-6 sm:p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 border border-gray-100 dark:border-gray-700">
+                  <div className="w-12 h-12 sm:w-16 sm:h-16 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-2xl flex items-center justify-center mb-4 sm:mb-6 group-hover:scale-110 transition-transform duration-300 mx-auto md:mx-0">
                     <TrendingUpIcon />
                   </div>
-                  <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-4">
+                  <h3 className="text-lg sm:text-xl font-bold text-gray-900 dark:text-white mb-3 sm:mb-4 text-center md:text-left">
                     Growth Opportunities
                   </h3>
-                  <p className="text-gray-600 dark:text-gray-300 leading-relaxed">
+                  <p className="text-gray-600 dark:text-gray-300 leading-relaxed text-sm sm:text-base text-center md:text-left">
                     Advance your career with continuous learning, skill
                     development, and leadership opportunities in a fast-growing
                     company.
                   </p>
                 </div>
 
-                <div className="group bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 border border-gray-100 dark:border-gray-700">
-                  <div className="w-16 h-16 bg-gradient-to-r from-purple-500 to-pink-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                <div className="group bg-white dark:bg-gray-800 p-6 sm:p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 border border-gray-100 dark:border-gray-700">
+                  <div className="w-12 h-12 sm:w-16 sm:h-16 bg-gradient-to-r from-purple-500 to-pink-500 rounded-2xl flex items-center justify-center mb-4 sm:mb-6 group-hover:scale-110 transition-transform duration-300 mx-auto md:mx-0">
                     <ClockIcon />
                   </div>
-                  <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-4">
+                  <h3 className="text-lg sm:text-xl font-bold text-gray-900 dark:text-white mb-3 sm:mb-4 text-center md:text-left">
                     Work-Life Balance
                   </h3>
-                  <p className="text-gray-600 dark:text-gray-300 leading-relaxed">
+                  <p className="text-gray-600 dark:text-gray-300 leading-relaxed text-sm sm:text-base text-center md:text-left">
                     Enjoy flexible working hours, remote work options, and a
                     culture that values your personal time and well-being.
                   </p>
                 </div>
 
-                <div className="group bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 border border-gray-100 dark:border-gray-700">
-                  <div className="w-16 h-16 bg-gradient-to-r from-green-500 to-emerald-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                <div className="group bg-white dark:bg-gray-800 p-6 sm:p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 border border-gray-100 dark:border-gray-700">
+                  <div className="w-12 h-12 sm:w-16 sm:h-16 bg-gradient-to-r from-green-500 to-emerald-500 rounded-2xl flex items-center justify-center mb-4 sm:mb-6 group-hover:scale-110 transition-transform duration-300 mx-auto md:mx-0">
                     <GiftIcon />
                   </div>
-                  <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-4">
+                  <h3 className="text-lg sm:text-xl font-bold text-gray-900 dark:text-white mb-3 sm:mb-4 text-center md:text-left">
                     Premium Benefits
                   </h3>
-                  <p className="text-gray-600 dark:text-gray-300 leading-relaxed">
+                  <p className="text-gray-600 dark:text-gray-300 leading-relaxed text-sm sm:text-base text-center md:text-left">
                     Comprehensive health insurance, learning budget, equity
                     participation, and performance bonuses.
                   </p>
                 </div>
 
-                <div className="group bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 border border-gray-100 dark:border-gray-700">
-                  <div className="w-16 h-16 bg-gradient-to-r from-orange-500 to-red-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                <div className="group bg-white dark:bg-gray-800 p-6 sm:p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 border border-gray-100 dark:border-gray-700">
+                  <div className="w-12 h-12 sm:w-16 sm:h-16 bg-gradient-to-r from-orange-500 to-red-500 rounded-2xl flex items-center justify-center mb-4 sm:mb-6 group-hover:scale-110 transition-transform duration-300 mx-auto md:mx-0">
                     <StarIcon />
                   </div>
-                  <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-4">
+                  <h3 className="text-lg sm:text-xl font-bold text-gray-900 dark:text-white mb-3 sm:mb-4 text-center md:text-left">
                     Meaningful Impact
                   </h3>
-                  <p className="text-gray-600 dark:text-gray-300 leading-relaxed">
+                  <p className="text-gray-600 dark:text-gray-300 leading-relaxed text-sm sm:text-base text-center md:text-left">
                     Make a real difference in thousands of students' lives by
                     helping them achieve their educational dreams globally.
                   </p>
@@ -294,62 +294,62 @@ export default function Careers() {
         </section>
 
         {/* Open Positions Section */}
-        <section id="positions" className="py-20 bg-white dark:bg-gray-800">
+        <section id="positions" className="py-16 sm:py-20 bg-white dark:bg-gray-800">
           <div className="container mx-auto px-4">
             <div className="max-w-6xl mx-auto">
-              <div className="text-center mb-16">
-                <h2 className="text-4xl md:text-5xl font-bold text-gray-900 dark:text-white mb-6">
+              <div className="text-center mb-12 sm:mb-16">
+                <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 dark:text-white mb-4 sm:mb-6">
                   Open{" "}
                   <span className="text-blue-600 dark:text-blue-400">
                     Positions
                   </span>
                 </h2>
-                <p className="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
+                <p className="text-lg sm:text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto px-4 sm:px-0">
                   Discover exciting career opportunities and join our mission to
                   revolutionize international education
                 </p>
               </div>
 
-              <div className="grid gap-8">
+              <div className="grid gap-6 sm:gap-8">
                 {/* Software Engineer Position */}
-                <div className="group bg-gradient-to-r from-gray-50 to-blue-50 dark:from-gray-900 dark:to-blue-900/20 p-8 rounded-2xl border border-gray-200 dark:border-gray-700 hover:border-blue-300 dark:hover:border-blue-600 transition-all duration-300 hover:shadow-xl">
+                <div className="group bg-gradient-to-r from-gray-50 to-blue-50 dark:from-gray-900 dark:to-blue-900/20 p-6 sm:p-8 rounded-2xl border border-gray-200 dark:border-gray-700 hover:border-blue-300 dark:hover:border-blue-600 transition-all duration-300 hover:shadow-xl">
                   <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
                     <div className="flex-1">
-                      <div className="flex items-center gap-4 mb-4">
-                        <div className="w-12 h-12 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-xl flex items-center justify-center">
+                      <div className="flex flex-col sm:flex-row sm:items-center gap-4 mb-4 text-center sm:text-left">
+                        <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-xl flex items-center justify-center flex-shrink-0 mx-auto sm:mx-0">
                           <CodeIcon />
                         </div>
                         <div>
-                          <h3 className="text-2xl font-bold text-gray-900 dark:text-white">
+                          <h3 className="text-xl sm:text-2xl font-bold text-gray-900 dark:text-white">
                             Software Engineer - Full Stack
                           </h3>
-                          <p className="text-blue-600 dark:text-blue-400 font-semibold">
+                          <p className="text-blue-600 dark:text-blue-400 font-semibold text-sm sm:text-base">
                             Engineering • Remote • Full-time
                           </p>
                         </div>
                       </div>
 
-                      <p className="text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
+                      <p className="text-gray-600 dark:text-gray-300 mb-4 sm:mb-6 leading-relaxed text-sm sm:text-base text-center sm:text-left">
                         Build cutting-edge education technology solutions that
                         connect students with universities worldwide. Work with
                         modern technologies and contribute to a platform that
                         changes lives.
                       </p>
 
-                      <div className="flex flex-wrap gap-3 mb-6">
-                        <span className="px-4 py-2 bg-blue-100 dark:bg-blue-900/30 text-blue-800 dark:text-blue-300 rounded-full text-sm font-medium">
+                      <div className="flex flex-wrap gap-2 sm:gap-3 mb-4 sm:mb-6 justify-center sm:justify-start">
+                        <span className="px-3 py-1 sm:px-4 sm:py-2 bg-blue-100 dark:bg-blue-900/30 text-blue-800 dark:text-blue-300 rounded-full text-xs sm:text-sm font-medium">
                           React
                         </span>
-                        <span className="px-4 py-2 bg-green-100 dark:bg-green-900/30 text-green-800 dark:text-green-300 rounded-full text-sm font-medium">
+                        <span className="px-3 py-1 sm:px-4 sm:py-2 bg-green-100 dark:bg-green-900/30 text-green-800 dark:text-green-300 rounded-full text-xs sm:text-sm font-medium">
                           Node.js
                         </span>
-                        <span className="px-4 py-2 bg-purple-100 dark:bg-purple-900/30 text-purple-800 dark:text-purple-300 rounded-full text-sm font-medium">
+                        <span className="px-3 py-1 sm:px-4 sm:py-2 bg-purple-100 dark:bg-purple-900/30 text-purple-800 dark:text-purple-300 rounded-full text-xs sm:text-sm font-medium">
                           TypeScript
                         </span>
-                        <span className="px-4 py-2 bg-orange-100 dark:bg-orange-900/30 text-orange-800 dark:text-orange-300 rounded-full text-sm font-medium">
+                        <span className="px-3 py-1 sm:px-4 sm:py-2 bg-orange-100 dark:bg-orange-900/30 text-orange-800 dark:text-orange-300 rounded-full text-xs sm:text-sm font-medium">
                           AWS
                         </span>
-                        <span className="px-4 py-2 bg-gray-100 dark:bg-gray-700 text-gray-800 dark:text-gray-300 rounded-full text-sm font-medium">
+                        <span className="px-3 py-1 sm:px-4 sm:py-2 bg-gray-100 dark:bg-gray-700 text-gray-800 dark:text-gray-300 rounded-full text-xs sm:text-sm font-medium">
                           Remote
                         </span>
                       </div>
@@ -363,7 +363,7 @@ export default function Careers() {
                             "_blank"
                           )
                         }
-                        className="px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white rounded-xl font-semibold transition-all duration-300 flex items-center justify-center gap-2 group-hover:scale-105"
+                        className="px-5 sm:px-6 py-2 sm:py-3 bg-blue-600 hover:bg-blue-700 text-white rounded-xl font-semibold transition-all duration-300 flex items-center justify-center gap-2 group-hover:scale-105 text-sm sm:text-base"
                       >
                         Learn More
                         <ArrowRightIcon />
@@ -373,41 +373,41 @@ export default function Careers() {
                 </div>
 
                 {/* Education Counselor Position */}
-                <div className="group bg-gradient-to-r from-gray-50 to-amber-50 dark:from-gray-900 dark:to-amber-900/20 p-8 rounded-2xl border border-gray-200 dark:border-gray-700 hover:border-amber-300 dark:hover:border-amber-500 transition-all duration-300 hover:shadow-xl">
+                <div className="group bg-gradient-to-r from-gray-50 to-amber-50 dark:from-gray-900 dark:to-amber-900/20 p-6 sm:p-8 rounded-2xl border border-gray-200 dark:border-gray-700 hover:border-amber-300 dark:hover:border-amber-500 transition-all duration-300 hover:shadow-xl">
                   <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
                     <div className="flex-1">
-                      <div className="flex items-center gap-4 mb-4">
-                        <div className="w-12 h-12 bg-gradient-to-r from-amber-500 to-yellow-500 rounded-xl flex items-center justify-center">
+                      <div className="flex flex-col sm:flex-row sm:items-center gap-4 mb-4 text-center sm:text-left">
+                        <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-r from-amber-500 to-yellow-500 rounded-xl flex items-center justify-center flex-shrink-0 mx-auto sm:mx-0">
                           <AcademicCapIcon />
                         </div>
                         <div>
-                          <h3 className="text-2xl font-bold text-gray-900 dark:text-white">
+                          <h3 className="text-xl sm:text-2xl font-bold text-gray-900 dark:text-white">
                             Education Counselor
                           </h3>
-                          <p className="text-amber-600 dark:text-amber-400 font-semibold">
+                          <p className="text-amber-600 dark:text-amber-400 font-semibold text-sm sm:text-base">
                             Counseling • Hybrid • Full-time
                           </p>
                         </div>
                       </div>
 
-                      <p className="text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
+                      <p className="text-gray-600 dark:text-gray-300 mb-4 sm:mb-6 leading-relaxed text-sm sm:text-base text-center sm:text-left">
                         Guide students through their international education
                         journey with expert advice and personalized support.
                         Help shape futures and make dreams come true through
                         strategic counseling.
                       </p>
 
-                      <div className="flex flex-wrap gap-3 mb-6">
-                        <span className="px-4 py-2 bg-amber-100 dark:bg-amber-900/30 text-amber-800 dark:text-amber-300 rounded-full text-sm font-medium">
+                      <div className="flex flex-wrap gap-2 sm:gap-3 mb-4 sm:mb-6 justify-center sm:justify-start">
+                        <span className="px-3 py-1 sm:px-4 sm:py-2 bg-amber-100 dark:bg-amber-900/30 text-amber-800 dark:text-amber-300 rounded-full text-xs sm:text-sm font-medium">
                           Student Counseling
                         </span>
-                        <span className="px-4 py-2 bg-blue-100 dark:bg-blue-900/30 text-blue-800 dark:text-blue-300 rounded-full text-sm font-medium">
+                        <span className="px-3 py-1 sm:px-4 sm:py-2 bg-blue-100 dark:bg-blue-900/30 text-blue-800 dark:text-blue-300 rounded-full text-xs sm:text-sm font-medium">
                           International Education
                         </span>
-                        <span className="px-4 py-2 bg-purple-100 dark:bg-purple-900/30 text-purple-800 dark:text-purple-300 rounded-full text-sm font-medium">
+                        <span className="px-3 py-1 sm:px-4 sm:py-2 bg-purple-100 dark:bg-purple-900/30 text-purple-800 dark:text-purple-300 rounded-full text-xs sm:text-sm font-medium">
                           Communication
                         </span>
-                        <span className="px-4 py-2 bg-orange-100 dark:bg-orange-900/30 text-orange-800 dark:text-orange-300 rounded-full text-sm font-medium">
+                        <span className="px-3 py-1 sm:px-4 sm:py-2 bg-orange-100 dark:bg-orange-900/30 text-orange-800 dark:text-orange-300 rounded-full text-xs sm:text-sm font-medium">
                           Mentoring
                         </span>
                       </div>
@@ -421,7 +421,7 @@ export default function Careers() {
                             "_blank"
                           )
                         }
-                        className="px-6 py-3 bg-amber-600 hover:bg-amber-700 text-white rounded-xl font-semibold transition-all duration-300 flex items-center justify-center gap-2 group-hover:scale-105"
+                        className="px-5 sm:px-6 py-2 sm:py-3 bg-amber-600 hover:bg-amber-700 text-white rounded-xl font-semibold transition-all duration-300 flex items-center justify-center gap-2 group-hover:scale-105 text-sm sm:text-base"
                       >
                         Learn More
                         <ArrowRightIcon />
@@ -431,44 +431,44 @@ export default function Careers() {
                 </div>
 
                 {/* Marketing Manager Position */}
-                <div className="group bg-gradient-to-r from-gray-50 to-purple-50 dark:from-gray-900 dark:to-purple-900/20 p-8 rounded-2xl border border-gray-200 dark:border-gray-700 hover:border-purple-300 dark:hover:border-purple-600 transition-all duration-300 hover:shadow-xl">
+                <div className="group bg-gradient-to-r from-gray-50 to-purple-50 dark:from-gray-900 dark:to-purple-900/20 p-6 sm:p-8 rounded-2xl border border-gray-200 dark:border-gray-700 hover:border-purple-300 dark:hover:border-purple-600 transition-all duration-300 hover:shadow-xl">
                   <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
                     <div className="flex-1">
-                      <div className="flex items-center gap-4 mb-4">
-                        <div className="w-12 h-12 bg-gradient-to-r from-purple-500 to-pink-500 rounded-xl flex items-center justify-center">
+                      <div className="flex flex-col sm:flex-row sm:items-center gap-4 mb-4 text-center sm:text-left">
+                        <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-r from-purple-500 to-pink-500 rounded-xl flex items-center justify-center flex-shrink-0 mx-auto sm:mx-0">
                           <ChartBarIcon />
                         </div>
                         <div>
-                          <h3 className="text-2xl font-bold text-gray-900 dark:text-white">
+                          <h3 className="text-xl sm:text-2xl font-bold text-gray-900 dark:text-white">
                             Marketing Manager
                           </h3>
-                          <p className="text-purple-600 dark:text-purple-400 font-semibold">
+                          <p className="text-purple-600 dark:text-purple-400 font-semibold text-sm sm:text-base">
                             Marketing • Remote • Full-time
                           </p>
                         </div>
                       </div>
 
-                      <p className="text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
+                      <p className="text-gray-600 dark:text-gray-300 mb-4 sm:mb-6 leading-relaxed text-sm sm:text-base text-center sm:text-left">
                         Drive growth and brand awareness in the international
                         education market. Lead campaigns that connect students
                         with life-changing opportunities and build our global
                         presence.
                       </p>
 
-                      <div className="flex flex-wrap gap-3 mb-6">
-                        <span className="px-4 py-2 bg-purple-100 dark:bg-purple-900/30 text-purple-800 dark:text-purple-300 rounded-full text-sm font-medium">
+                      <div className="flex flex-wrap gap-2 sm:gap-3 mb-4 sm:mb-6 justify-center sm:justify-start">
+                        <span className="px-3 py-1 sm:px-4 sm:py-2 bg-purple-100 dark:bg-purple-900/30 text-purple-800 dark:text-purple-300 rounded-full text-xs sm:text-sm font-medium">
                           Digital Marketing
                         </span>
-                        <span className="px-4 py-2 bg-blue-100 dark:bg-blue-900/30 text-blue-800 dark:text-blue-300 rounded-full text-sm font-medium">
+                        <span className="px-3 py-1 sm:px-4 sm:py-2 bg-blue-100 dark:bg-blue-900/30 text-blue-800 dark:text-blue-300 rounded-full text-xs sm:text-sm font-medium">
                           Growth Strategy
                         </span>
-                        <span className="px-4 py-2 bg-green-100 dark:bg-green-900/30 text-green-800 dark:text-green-300 rounded-full text-sm font-medium">
+                        <span className="px-3 py-1 sm:px-4 sm:py-2 bg-green-100 dark:bg-green-900/30 text-green-800 dark:text-green-300 rounded-full text-xs sm:text-sm font-medium">
                           Brand Management
                         </span>
-                        <span className="px-4 py-2 bg-orange-100 dark:bg-orange-900/30 text-orange-800 dark:text-orange-300 rounded-full text-sm font-medium">
+                        <span className="px-3 py-1 sm:px-4 sm:py-2 bg-orange-100 dark:bg-orange-900/30 text-orange-800 dark:text-orange-300 rounded-full text-xs sm:text-sm font-medium">
                           Analytics
                         </span>
-                        <span className="px-4 py-2 bg-gray-100 dark:bg-gray-700 text-gray-800 dark:text-gray-300 rounded-full text-sm font-medium">
+                        <span className="px-3 py-1 sm:px-4 sm:py-2 bg-gray-100 dark:bg-gray-700 text-gray-800 dark:text-gray-300 rounded-full text-xs sm:text-sm font-medium">
                           Remote
                         </span>
                       </div>
@@ -482,7 +482,7 @@ export default function Careers() {
                             "_blank"
                           )
                         }
-                        className="px-6 py-3 bg-purple-600 hover:bg-purple-700 text-white rounded-xl font-semibold transition-all duration-300 flex items-center justify-center gap-2 group-hover:scale-105"
+                        className="px-5 sm:px-6 py-2 sm:py-3 bg-purple-600 hover:bg-purple-700 text-white rounded-xl font-semibold transition-all duration-300 flex items-center justify-center gap-2 group-hover:scale-105 text-sm sm:text-base"
                       >
                         Learn More
                         <ArrowRightIcon />
@@ -496,22 +496,22 @@ export default function Careers() {
         </section>
 
         {/* CTA Section */}
-        <section className="py-20 bg-gradient-to-r from-blue-600 via-purple-600 to-indigo-600 dark:from-blue-800 dark:via-purple-800 dark:to-indigo-800 text-white">
+        <section className="py-16 sm:py-20 bg-gradient-to-r from-blue-600 via-purple-600 to-indigo-600 dark:from-blue-800 dark:via-purple-800 dark:to-indigo-800 text-white">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
-              <h2 className="text-4xl md:text-5xl font-bold mb-6">
+              <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 sm:mb-6">
                 Don't See the Perfect Role?
               </h2>
-              <p className="text-xl md:text-2xl text-white/90 mb-10 leading-relaxed">
+              <p className="text-lg sm:text-xl md:text-2xl text-white/90 mb-8 sm:mb-10 leading-relaxed px-4 sm:px-0">
                 We're always looking for passionate individuals who want to make
                 a difference in education. Send us your resume and let's explore
                 how you can contribute to our mission.
               </p>
 
-              <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <div className="flex flex-col sm:flex-row gap-4 justify-center px-4 sm:px-0">
                 <button
                   onClick={() => window.open(whatsappLink, "_blank")}
-                  className="group px-8 py-4 bg-white text-gray-900 rounded-xl font-semibold hover:bg-gray-100 transition-all duration-300 transform hover:scale-105 shadow-lg flex items-center justify-center gap-3"
+                  className="group px-6 sm:px-8 py-3 sm:py-4 bg-white text-gray-900 rounded-xl font-semibold hover:bg-gray-100 transition-all duration-300 transform hover:scale-105 shadow-lg flex items-center justify-center gap-3 text-sm sm:text-base"
                 >
                   <SendIcon />
                   Send Your Resume
@@ -523,13 +523,13 @@ export default function Careers() {
                       .getElementById("positions")
                       ?.scrollIntoView({ behavior: "smooth" })
                   }
-                  className="px-8 py-4 border-2 border-white/30 rounded-xl font-semibold hover:bg-white/10 transition-all duration-300 backdrop-blur-sm"
+                  className="px-6 sm:px-8 py-3 sm:py-4 border-2 border-white/30 rounded-xl font-semibold hover:bg-white/10 transition-all duration-300 backdrop-blur-sm text-sm sm:text-base"
                 >
                   View All Positions
                 </button>
               </div>
 
-              <div className="mt-12 flex flex-col sm:flex-row items-center justify-center gap-6 text-white/80">
+              <div className="mt-8 sm:mt-12 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6 text-white/80 text-sm sm:text-base">
                 <div className="flex items-center gap-2">
                   <ClockIcon />
                   <span>Quick Response</span>

@@ -38,36 +38,36 @@ const CanadaStudyGuide = () => {
       title: "Economic Environment",
       icon: <TrendingUp className="w-5 h-5" />,
       content: (
-        <div className="space-y-6">
-          <div className="bg-blue-50 p-6 rounded-lg border-l-4 border-blue-400">
-            <h4 className="font-semibold text-blue-800 mb-4 text-lg">GDP & Economic Overview</h4>
-            <div className="grid md:grid-cols-2 gap-4">
-              <div className="space-y-3">
-                <div className="flex justify-between items-center p-3 bg-white rounded-lg shadow-sm">
-                  <span className="font-medium text-gray-700">GDP</span>
-                  <span className="font-bold text-blue-600">$2.1T USD (2023 est.)</span>
+        <div className="space-y-4 sm:space-y-6">
+          <div className="bg-blue-50 p-4 sm:p-6 rounded-lg border-l-4 border-blue-400">
+            <h4 className="font-semibold text-blue-800 mb-3 sm:mb-4 text-base sm:text-lg">GDP & Economic Overview</h4>
+            <div className="grid md:grid-cols-2 gap-3 sm:gap-4">
+              <div className="space-y-2 sm:space-y-3">
+                <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center p-2 sm:p-3 bg-white rounded-lg shadow-sm">
+                  <span className="font-medium text-gray-700 text-sm sm:text-base">GDP</span>
+                  <span className="font-bold text-blue-600 text-sm sm:text-base">$2.1T USD (2023 est.)</span>
                 </div>
-                <div className="flex justify-between items-center p-3 bg-white rounded-lg shadow-sm">
-                  <span className="font-medium text-gray-700">GDP Growth Rate</span>
-                  <span className="font-bold text-green-600">+1.5% (2024 est.)</span>
+                <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center p-2 sm:p-3 bg-white rounded-lg shadow-sm">
+                  <span className="font-medium text-gray-700 text-sm sm:text-base">GDP Growth Rate</span>
+                  <span className="font-bold text-green-600 text-sm sm:text-base">+1.5% (2024 est.)</span>
                 </div>
-                <div className="flex justify-between items-center p-3 bg-white rounded-lg shadow-sm">
-                  <span className="font-medium text-gray-700">GDP per Capita</span>
-                  <span className="font-bold text-blue-600">$53,240 USD (2023 est.)</span>
+                <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center p-2 sm:p-3 bg-white rounded-lg shadow-sm">
+                  <span className="font-medium text-gray-700 text-sm sm:text-base">GDP per Capita</span>
+                  <span className="font-bold text-blue-600 text-sm sm:text-base">$53,240 USD (2023 est.)</span>
                 </div>
               </div>
-              <div className="space-y-3">
-                <div className="flex justify-between items-center p-3 bg-white rounded-lg shadow-sm">
-                  <span className="font-medium text-gray-700">Inflation Rate</span>
-                  <span className="font-bold text-indigo-600">2.7% (May 2024)</span>
+              <div className="space-y-2 sm:space-y-3">
+                <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center p-2 sm:p-3 bg-white rounded-lg shadow-sm">
+                  <span className="font-medium text-gray-700 text-sm sm:text-base">Inflation Rate</span>
+                  <span className="font-bold text-indigo-600 text-sm sm:text-base">2.7% (May 2024)</span>
                 </div>
-                <div className="flex justify-between items-center p-3 bg-white rounded-lg shadow-sm">
-                  <span className="font-medium text-gray-700">Unemployment</span>
-                  <span className="font-bold text-green-600">6.2% (May 2024)</span>
+                <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center p-2 sm:p-3 bg-white rounded-lg shadow-sm">
+                  <span className="font-medium text-gray-700 text-sm sm:text-base">Unemployment</span>
+                  <span className="font-bold text-green-600 text-sm sm:text-base">6.2% (May 2024)</span>
                 </div>
-                <div className="flex justify-between items-center p-3 bg-white rounded-lg shadow-sm">
-                  <span className="font-medium text-gray-700">Average Income</span>
-                  <span className="font-bold text-blue-600">$63,200 CAD (Annual)</span>
+                <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center p-2 sm:p-3 bg-white rounded-lg shadow-sm">
+                  <span className="font-medium text-gray-700 text-sm sm:text-base">Average Income</span>
+                  <span className="font-bold text-blue-600 text-sm sm:text-base">$63,200 CAD (Annual)</span>
                 </div>
               </div>
             </div>
@@ -97,12 +97,12 @@ const CanadaStudyGuide = () => {
             </div>
           </div>
 
-          <div className="bg-green-50 p-6 rounded-lg border-l-4 border-green-400">
-            <h4 className="font-semibold text-green-800 mb-4 text-lg flex items-center space-x-2">
-              <Building2 className="w-5 h-5" />
+          <div className="bg-green-50 p-4 sm:p-6 rounded-lg border-l-4 border-green-400">
+            <h4 className="font-semibold text-green-800 mb-3 sm:mb-4 text-base sm:text-lg flex items-center space-x-2">
+              <Building2 className="w-4 h-4 sm:w-5 sm:h-5" />
               <span>Major Industries</span>
             </h4>
-            <div className="grid grid-cols-2 md:grid-cols-5 gap-3">
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-2 sm:gap-3">
               {[
                 "Natural Resources (Oil, Gas, Mining)",
                 "Manufacturing (Automotive, Aerospace)",
@@ -115,8 +115,8 @@ const CanadaStudyGuide = () => {
                 "Education",
                 "Clean Technology",
               ].map((industry, index) => (
-                <div key={index} className="bg-white p-3 rounded-lg text-center shadow-sm">
-                  <span className="text-sm font-medium text-gray-700">{industry}</span>
+                <div key={index} className="bg-white p-2 sm:p-3 rounded-lg text-center shadow-sm">
+                  <span className="text-xs sm:text-sm font-medium text-gray-700">{industry}</span>
                 </div>
               ))}
             </div>
@@ -130,25 +130,25 @@ const CanadaStudyGuide = () => {
       icon: <GraduationCap className="w-5 h-5" />,
       content: (
         <div className="space-y-6">
-          <div className="grid md:grid-cols-3 gap-6">
-            <div className="bg-gradient-to-r from-blue-500 to-indigo-600 text-white rounded-2xl p-6 text-center">
-              <div className="text-4xl font-bold mb-2">100+</div>
-              <p className="text-lg font-semibold">Total Universities</p>
-              <p className="text-blue-100 mt-1">Primarily Public Institutions</p>
+          <div className="grid md:grid-cols-3 gap-4 sm:gap-6">
+            <div className="bg-gradient-to-r from-blue-500 to-indigo-600 text-white rounded-2xl p-4 sm:p-6 text-center">
+              <div className="text-3xl sm:text-4xl font-bold mb-2">100+</div>
+              <p className="text-base sm:text-lg font-semibold">Total Universities</p>
+              <p className="text-blue-100 mt-1 text-sm">Primarily Public Institutions</p>
             </div>
-            <div className="bg-gradient-to-r from-indigo-500 to-purple-600 text-white rounded-2xl p-6 text-center">
-              <div className="text-4xl font-bold mb-2">2M+</div>
-              <p className="text-lg font-semibold">Total Students</p>
-              <p className="text-indigo-100 mt-1">800,000+ International (2023 est.)</p>
+            <div className="bg-gradient-to-r from-indigo-500 to-purple-600 text-white rounded-2xl p-4 sm:p-6 text-center">
+              <div className="text-3xl sm:text-4xl font-bold mb-2">2M+</div>
+              <p className="text-base sm:text-lg font-semibold">Total Students</p>
+              <p className="text-indigo-100 mt-1 text-sm">800,000+ International (2023 est.)</p>
             </div>
-            <div className="bg-gradient-to-r from-purple-500 to-pink-600 text-white rounded-2xl p-6 text-center">
-              <div className="text-4xl font-bold mb-2">13th</div>
-              <p className="text-lg font-semibold">Global Innovation</p>
-              <p className="text-purple-100 mt-1">Among 133 economies</p>
+            <div className="bg-gradient-to-r from-purple-500 to-pink-600 text-white rounded-2xl p-4 sm:p-6 text-center">
+              <div className="text-3xl sm:text-4xl font-bold mb-2">13th</div>
+              <p className="text-base sm:text-lg font-semibold">Global Innovation</p>
+              <p className="text-purple-100 mt-1 text-sm">Among 133 economies</p>
             </div>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
             {[
               {
                 name: "University of Toronto",
@@ -193,28 +193,22 @@ const CanadaStudyGuide = () => {
                 specialties: ["Health Sciences", "Engineering", "Business"],
               },
             ].map((university, index) => (
-              <div key={index} className="bg-white rounded-2xl shadow-lg p-6 hover:shadow-xl transition-shadow">
-                <div className="mb-4">
-                  <span className="bg-blue-500 text-white px-3 py-1 rounded-full text-xs font-bold">
-                    {university.ranking}
-                  </span>
-                </div>
-                <h3 className="text-lg font-bold text-gray-800 mb-3">{university.name}</h3>
-                <div className="space-y-2 mb-4">
-                  <div className="flex items-center space-x-2 text-sm text-gray-600">
-                    <MapPin className="w-4 h-4" />
-                    <span>{university.location}</span>
+              <div key={index} className="bg-white rounded-2xl p-4 sm:p-6 shadow-lg border border-gray-200 hover:shadow-xl transition-shadow">
+                <div className="flex items-start justify-between mb-3 sm:mb-4">
+                  <div className="flex-1">
+                    <h5 className="text-base sm:text-lg font-bold text-gray-800 mb-2">{university.name}</h5>
+                    <p className="text-xs sm:text-sm text-blue-600 font-semibold">{university.ranking}</p>
                   </div>
-                  <div className="flex items-center space-x-2 text-sm text-gray-600">
-                    <Users className="w-4 h-4" />
-                    <span>{university.students} students</span>
+                  <div className="text-right">
+                    <p className="text-xs sm:text-sm text-gray-600">{university.students}</p>
+                    <p className="text-xs text-gray-500">{university.location}</p>
                   </div>
                 </div>
-                <div>
-                  <h4 className="font-semibold text-gray-800 mb-2">Specialties:</h4>
-                  <div className="flex flex-wrap gap-2">
+                <div className="space-y-2">
+                  <h6 className="font-semibold text-gray-700 text-sm">Specialties:</h6>
+                  <div className="flex flex-wrap gap-1 sm:gap-2">
                     {university.specialties.map((specialty, i) => (
-                      <span key={i} className="px-2 py-1 bg-blue-100 text-blue-700 rounded-full text-xs">
+                      <span key={i} className="bg-blue-100 text-blue-700 px-2 py-1 rounded text-xs font-medium">
                         {specialty}
                       </span>
                     ))}
@@ -771,28 +765,28 @@ const CanadaStudyGuide = () => {
   ]
 
   return (
-    <div className="container mx-auto px-4 py-12">
-      <h1 className="text-5xl font-extrabold text-center text-gray-900 mb-12 leading-tight">
+    <div className="container mx-auto px-4 py-8 sm:py-12">
+      <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-center text-gray-900 mb-8 sm:mb-12 leading-tight">
         Your Comprehensive <span className="text-red-600">Canada</span> Study Guide
       </h1>
 
-      <div className="flex flex-col lg:flex-row gap-10">
+      <div className="flex flex-col lg:flex-row gap-6 lg:gap-10">
         {/* Sidebar Navigation */}
-        <nav className="w-full lg:w-1/4 bg-white rounded-3xl shadow-xl p-6 h-fit sticky top-6">
-          <ul className="space-y-4">
+        <nav className="w-full lg:w-1/4 bg-white rounded-3xl shadow-xl p-4 sm:p-6 h-fit lg:sticky lg:top-6">
+          <ul className="space-y-2 sm:space-y-4">
             {sections.map((section) => (
               <li key={section.id}>
                 <button
                   onClick={() => setActiveSection(section.id)}
-                  className={`flex items-center space-x-3 p-4 rounded-xl w-full text-left transition-all duration-300
+                  className={`flex items-center space-x-2 sm:space-x-3 p-3 sm:p-4 rounded-xl w-full text-left transition-all duration-300
                     ${
                       activeSection === section.id
                         ? "bg-red-100 text-red-700 font-bold shadow-md"
                         : "text-gray-700 hover:bg-gray-50 hover:text-gray-900"
                     }`}
                 >
-                  {section.icon}
-                  <span>{section.title}</span>
+                  <div className="flex-shrink-0">{section.icon}</div>
+                  <span className="text-sm sm:text-base">{section.title}</span>
                 </button>
               </li>
             ))}
@@ -800,13 +794,13 @@ const CanadaStudyGuide = () => {
         </nav>
 
         {/* Main Content Area */}
-        <main className="w-full lg:w-3/4 bg-white rounded-3xl shadow-xl p-8">
+        <main className="w-full lg:w-3/4 bg-white rounded-3xl shadow-xl p-4 sm:p-6 lg:p-8">
           {sections.map(
             (section) =>
               activeSection === section.id && (
                 <section key={section.id} id={section.id} className="fade-in">
-                  <h2 className="text-4xl font-bold text-gray-800 mb-8 flex items-center space-x-4">
-                    {section.icon}
+                  <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-800 mb-6 sm:mb-8 flex flex-col sm:flex-row sm:items-center space-y-2 sm:space-y-0 sm:space-x-4">
+                    <div className="flex-shrink-0">{section.icon}</div>
                     <span>{section.title}</span>
                   </h2>
                   {section.content}
