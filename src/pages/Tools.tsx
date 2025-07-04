@@ -1,4 +1,3 @@
-import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
@@ -6,10 +5,10 @@ import WhatsAppSticky from "../components/whatsapp_icon";
 import Contact_Page from "../components/tools/Contact_Page";
 import Gpa_calci from "../components/tools/Gpa_calci";
 import CountryComp from "../components/tools/CountryComp";
-import { 
-  Calculator, 
-  HelpCircle, 
-  Phone, 
+import {
+  Calculator,
+  HelpCircle,
+  Phone,
   MapPin,
   ArrowRight,
   Sparkles,
@@ -19,27 +18,27 @@ import {
   Award,
   CheckCircle,
   Star,
-  TrendingUp
+  TrendingUp,
 } from "lucide-react";
 
 // Animation variants
 const fadeInUp = {
   hidden: { opacity: 0, y: 60 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.6 } }
+  visible: { opacity: 1, y: 0, transition: { duration: 0.6 } },
 };
 
 const fadeInRight = {
   hidden: { opacity: 0, x: 60 },
-  visible: { opacity: 1, x: 0, transition: { duration: 0.6 } }
+  visible: { opacity: 1, x: 0, transition: { duration: 0.6 } },
 };
 
 const staggerContainer = {
   hidden: {},
   visible: {
     transition: {
-      staggerChildren: 0.15
-    }
-  }
+      staggerChildren: 0.15,
+    },
+  },
 };
 
 // Tools data
@@ -48,48 +47,72 @@ const tools = [
     id: "gpa",
     icon: <Calculator className="w-8 h-8" />,
     title: "GPA Calculator",
-    description: "Calculate your GPA accurately with our advanced calculator that supports multiple grading systems.",
+    description:
+      "Calculate your GPA accurately with our advanced calculator that supports multiple grading systems.",
     color: "from-blue-500 to-cyan-500",
-    features: ["Multiple grading systems", "Semester tracking", "Export results"],
-    popular: true
+    features: [
+      "Multiple grading systems",
+      "Semester tracking",
+      "Export results",
+    ],
+    popular: true,
   },
   {
     id: "quiz",
     icon: <HelpCircle className="w-8 h-8" />,
     title: "Study Destination Quiz",
-    description: "Discover your ideal study destination based on your preferences, budget, and academic background.",
+    description:
+      "Discover your ideal study destination based on your preferences, budget, and academic background.",
     color: "from-purple-500 to-pink-500",
-    features: ["Personalized results", "Country matching", "University suggestions"],
-    comingSoon: true
+    features: [
+      "Personalized results",
+      "Country matching",
+      "University suggestions",
+    ],
+    comingSoon: true,
   },
   {
     id: "Callback",
     icon: <Phone className="w-8 h-8" />,
     title: "Request Callback",
-    description: "Schedule a free consultation with our expert counselors to discuss your study abroad plans.",
+    description:
+      "Schedule a free consultation with our expert counselors to discuss your study abroad plans.",
     color: "from-green-500 to-emerald-500",
-    features: ["Free consultation", "Expert guidance", "24/7 support"]
+    features: ["Free consultation", "Expert guidance", "24/7 support"],
   },
   {
     id: "country",
     icon: <MapPin className="w-8 h-8" />,
     title: "Country Comparison",
-    description: "Compare study destinations side-by-side to make informed decisions about your education.",
+    description:
+      "Compare study destinations side-by-side to make informed decisions about your education.",
     color: "from-orange-500 to-red-500",
-    features: ["Side-by-side comparison", "Cost analysis", "Visa requirements"]
-  }
+    features: ["Side-by-side comparison", "Cost analysis", "Visa requirements"],
+  },
 ];
 
 // Success metrics
 const metrics = [
-  { icon: <Users className="w-6 h-6" />, number: "15,000+", label: "Students Helped" },
+  {
+    icon: <Users className="w-6 h-6" />,
+    number: "15,000+",
+    label: "Students Helped",
+  },
   { icon: <Award className="w-6 h-6" />, number: "98%", label: "Success Rate" },
-  { icon: <GraduationCap className="w-6 h-6" />, number: "500+", label: "Universities" },
-  { icon: <TrendingUp className="w-6 h-6" />, number: "25+", label: "Countries" }
+  {
+    icon: <GraduationCap className="w-6 h-6" />,
+    number: "500+",
+    label: "Universities",
+  },
+  {
+    icon: <TrendingUp className="w-6 h-6" />,
+    number: "25+",
+    label: "Countries",
+  },
 ];
 
 const StudyQuiz = () => (
-  <motion.div 
+  <motion.div
     className="bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm rounded-2xl p-8 shadow-lg border border-gray-200/50 dark:border-gray-700/50"
     initial={{ opacity: 0, scale: 0.9 }}
     animate={{ opacity: 1, scale: 1 }}
@@ -99,9 +122,12 @@ const StudyQuiz = () => (
       <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full mb-6">
         <Sparkles className="w-8 h-8 text-white" />
       </div>
-      <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-4">Study Destination Quiz</h2>
+      <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-4">
+        Study Destination Quiz
+      </h2>
       <p className="text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
-        Coming soon: A comprehensive quiz to guide you to your ideal study destination based on your preferences, budget, and academic background.
+        Coming soon: A comprehensive quiz to guide you to your ideal study
+        destination based on your preferences, budget, and academic background.
       </p>
       <div className="bg-purple-50 dark:bg-purple-900/20 rounded-xl p-4">
         <p className="text-purple-700 dark:text-purple-300 font-medium">
@@ -131,7 +157,7 @@ const Tools = () => {
               variants={staggerContainer}
               className="order-2 lg:order-1"
             >
-              <motion.div 
+              <motion.div
                 className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-full mb-6 shadow-lg shadow-blue-500/25"
                 variants={fadeInUp}
                 whileHover={{ scale: 1.1, rotate: 360 }}
@@ -140,28 +166,39 @@ const Tools = () => {
                 <BookOpen className="w-8 h-8 text-white" />
               </motion.div>
 
-              <motion.h1 
+              <motion.h1
                 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6"
                 variants={fadeInUp}
               >
                 <span className="text-gray-900 dark:text-white">Explore </span>
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600">Student Tools</span>
+                <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600">
+                  Student Tools
+                </span>
                 <span className="text-gray-900 dark:text-white"> and </span>
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-500 to-emerald-500">Services</span>
+                <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-500 to-emerald-500">
+                  Services
+                </span>
               </motion.h1>
 
-              <motion.p 
+              <motion.p
                 className="text-xl text-gray-600 dark:text-gray-300 mb-8 leading-relaxed"
                 variants={fadeInUp}
               >
                 Everything you need to plan your{" "}
-                <span className="font-bold text-red-500">Study Abroad</span> journey — from{" "}
-                <span className="font-bold text-purple-500">GPA calculators</span> to{" "}
-                <span className="font-bold text-green-500">Country comparisons</span>.
+                <span className="font-bold text-red-500">Study Abroad</span>{" "}
+                journey — from{" "}
+                <span className="font-bold text-purple-500">
+                  GPA calculators
+                </span>{" "}
+                to{" "}
+                <span className="font-bold text-green-500">
+                  Country comparisons
+                </span>
+                .
               </motion.p>
 
               {/* Success Metrics */}
-              <motion.div 
+              <motion.div
                 className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8"
                 variants={fadeInUp}
               >
@@ -170,16 +207,17 @@ const Tools = () => {
                     <div className="inline-flex items-center justify-center w-10 h-10 bg-gradient-to-r from-blue-500 to-indigo-500 rounded-lg mb-2 text-white">
                       {metric.icon}
                     </div>
-                    <div className="text-lg font-bold text-gray-900 dark:text-white">{metric.number}</div>
-                    <div className="text-sm text-gray-600 dark:text-gray-300">{metric.label}</div>
+                    <div className="text-lg font-bold text-gray-900 dark:text-white">
+                      {metric.number}
+                    </div>
+                    <div className="text-sm text-gray-600 dark:text-gray-300">
+                      {metric.label}
+                    </div>
                   </div>
                 ))}
               </motion.div>
 
-              <motion.div
-                className="flex flex-wrap gap-4"
-                variants={fadeInUp}
-              >
+              <motion.div className="flex flex-wrap gap-4" variants={fadeInUp}>
                 <button className="group relative overflow-hidden bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-8 py-4 rounded-full font-semibold shadow-lg shadow-blue-500/25 transition-all duration-300 hover:shadow-xl hover:shadow-blue-500/40 hover:scale-105">
                   <span className="relative z-10 flex items-center">
                     Get Started
@@ -210,7 +248,9 @@ const Tools = () => {
                 <div className="absolute -bottom-6 -right-6 bg-white dark:bg-gray-800 rounded-2xl p-4 shadow-xl border border-gray-200 dark:border-gray-700">
                   <div className="flex items-center space-x-2">
                     <Star className="w-5 h-5 text-yellow-500 fill-current" />
-                    <span className="font-semibold text-gray-900 dark:text-white">Free Tools</span>
+                    <span className="font-semibold text-gray-900 dark:text-white">
+                      Free Tools
+                    </span>
                   </div>
                 </div>
               </div>
@@ -236,11 +276,12 @@ const Tools = () => {
               </span>
             </h2>
             <p className="text-xl text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
-              Select from our comprehensive suite of tools designed to make your study abroad journey smoother.
+              Select from our comprehensive suite of tools designed to make your
+              study abroad journey smoother.
             </p>
           </motion.div>
 
-          <motion.div 
+          <motion.div
             className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16"
             initial="hidden"
             whileInView="visible"
@@ -254,9 +295,17 @@ const Tools = () => {
                 variants={fadeInUp}
                 whileHover={{ y: -8, scale: 1.02 }}
                 transition={{ duration: 0.3 }}
-                onClick={() => setActiveTool(activeTool === tool.id ? null : tool.id)}
+                onClick={() =>
+                  setActiveTool(activeTool === tool.id ? null : tool.id)
+                }
               >
-                <div className={`relative bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm rounded-2xl p-6 shadow-lg border border-gray-200/50 dark:border-gray-700/50 group-hover:shadow-xl transition-all duration-300 ${activeTool === tool.id ? 'ring-2 ring-blue-500 shadow-blue-500/25' : ''}`}>
+                <div
+                  className={`relative bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm rounded-2xl p-6 shadow-lg border border-gray-200/50 dark:border-gray-700/50 group-hover:shadow-xl transition-all duration-300 ${
+                    activeTool === tool.id
+                      ? "ring-2 ring-blue-500 shadow-blue-500/25"
+                      : ""
+                  }`}
+                >
                   {/* Popular Badge */}
                   {tool.popular && (
                     <div className="absolute -top-3 -right-3 bg-gradient-to-r from-yellow-400 to-orange-500 text-white text-xs font-bold px-3 py-1 rounded-full shadow-lg">
@@ -271,7 +320,9 @@ const Tools = () => {
                     </div>
                   )}
 
-                  <div className={`inline-flex items-center justify-center w-16 h-16 bg-gradient-to-r ${tool.color} rounded-full mb-4 text-white shadow-lg group-hover:scale-110 transition-transform duration-300`}>
+                  <div
+                    className={`inline-flex items-center justify-center w-16 h-16 bg-gradient-to-r ${tool.color} rounded-full mb-4 text-white shadow-lg group-hover:scale-110 transition-transform duration-300`}
+                  >
                     {tool.icon}
                   </div>
 
@@ -285,18 +336,35 @@ const Tools = () => {
 
                   <div className="space-y-2">
                     {tool.features.map((feature, index) => (
-                      <div key={index} className="flex items-center space-x-2 text-sm">
+                      <div
+                        key={index}
+                        className="flex items-center space-x-2 text-sm"
+                      >
                         <CheckCircle className="w-4 h-4 text-green-500" />
-                        <span className="text-gray-600 dark:text-gray-300">{feature}</span>
+                        <span className="text-gray-600 dark:text-gray-300">
+                          {feature}
+                        </span>
                       </div>
                     ))}
                   </div>
 
                   <div className="mt-6 flex items-center justify-between">
-                    <span className={`text-sm font-semibold ${activeTool === tool.id ? 'text-blue-600 dark:text-blue-400' : 'text-gray-500 dark:text-gray-400'}`}>
-                      {activeTool === tool.id ? 'Active' : 'Click to use'}
+                    <span
+                      className={`text-sm font-semibold ${
+                        activeTool === tool.id
+                          ? "text-blue-600 dark:text-blue-400"
+                          : "text-gray-500 dark:text-gray-400"
+                      }`}
+                    >
+                      {activeTool === tool.id ? "Active" : "Click to use"}
                     </span>
-                    <ArrowRight className={`w-5 h-5 transition-all duration-300 ${activeTool === tool.id ? 'text-blue-600 dark:text-blue-400 translate-x-1' : 'text-gray-400 group-hover:translate-x-1'}`} />
+                    <ArrowRight
+                      className={`w-5 h-5 transition-all duration-300 ${
+                        activeTool === tool.id
+                          ? "text-blue-600 dark:text-blue-400 translate-x-1"
+                          : "text-gray-400 group-hover:translate-x-1"
+                      }`}
+                    />
                   </div>
                 </div>
               </motion.div>
@@ -345,17 +413,18 @@ const Tools = () => {
             viewport={{ once: true }}
             variants={staggerContainer}
           >
-            <motion.h2 
+            <motion.h2
               className="text-4xl md:text-5xl font-bold mb-6"
               variants={fadeInUp}
             >
               Need Personalized Guidance?
             </motion.h2>
-            <motion.p 
+            <motion.p
               className="text-xl md:text-2xl mb-8 opacity-90"
               variants={fadeInUp}
             >
-              Let our expert counselors help you create a customized study abroad plan.
+              Let our expert counselors help you create a customized study
+              abroad plan.
             </motion.p>
             <motion.div
               className="flex flex-col sm:flex-row gap-4 justify-center"

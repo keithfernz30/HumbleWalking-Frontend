@@ -1,4 +1,3 @@
-import React from "react";
 import { motion } from "framer-motion";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
@@ -11,18 +10,18 @@ import OwlScrollIndicator from "../components/OwlScrollIndicator";
 const pageVariants = {
   initial: { opacity: 0, y: 20 },
   in: { opacity: 1, y: 0 },
-  out: { opacity: 0, y: -20 }
+  out: { opacity: 0, y: -20 },
 };
 
 const fadeInUp = {
   initial: { opacity: 0, y: 30 },
   animate: { opacity: 1, y: 0 },
-  transition: { duration: 0.6 }
+  transition: { duration: 0.6 },
 };
 
 const ContactPage = () => {
   return (
-    <motion.div 
+    <motion.div
       className="min-h-screen bg-white dark:bg-gray-900"
       initial="initial"
       animate="in"
@@ -33,10 +32,11 @@ const ContactPage = () => {
       <OwlScrollIndicator />
       <Header />
       <WhatsAppSticky />
-      <div className="pt-0 pb-16 text-gray-900 dark:text-gray-100"></div>      {/* Thin separator line */}
+      <div className="pt-0 pb-16 text-gray-900 dark:text-gray-100"></div>{" "}
+      {/* Thin separator line */}
       <div className="pt-20 pb-16">
         <div className="container mx-auto px-4 lg:px-8">
-          <motion.div 
+          <motion.div
             className="text-center mb-12"
             initial="initial"
             animate="animate"
@@ -51,7 +51,7 @@ const ContactPage = () => {
             </p>
           </motion.div>
 
-          <motion.div 
+          <motion.div
             className="max-w-2xl mx-auto"
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
@@ -60,7 +60,7 @@ const ContactPage = () => {
             {/* <CallbackForm /> */}
           </motion.div>
 
-          <motion.div 
+          <motion.div
             className="mt-16 grid md:grid-cols-3 gap-8 max-w-4xl mx-auto"
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}

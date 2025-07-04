@@ -1,16 +1,5 @@
 import React, { useState } from "react";
-import {
-  ChevronDown,
-  ChevronUp,
-  Calendar,
-  Home,
-  FileText,
-  Globe,
-  Users,
-  Clock,
-  MapPin,
-  BookOpen,
-} from "lucide-react";
+import { Calendar, Home, FileText, Globe, Users, BookOpen } from "lucide-react";
 
 interface Section {
   id: string;
@@ -381,10 +370,7 @@ const UKStudyGuide = () => {
                 3
               </div>
               <div>
-
-                <h5 className="font-semibold text-gray-800">
-                  Popular Sectors
-                </h5>
+                <h5 className="font-semibold text-gray-800">Popular Sectors</h5>
 
                 <h5 className="font-semibold text-gray-800">Popular Sectors</h5>
                 <p className="text-gray-600 text-sm">
@@ -630,4 +616,3 @@ const UKStudyGuide = () => {
 };
 
 export default UKStudyGuide;
-

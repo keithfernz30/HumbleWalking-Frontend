@@ -1,12 +1,5 @@
 import React, { useState } from "react";
-import {
-  Calendar,
-  Home,
-  FileText,
-  Globe,
-  Users,
-  BookOpen,
-} from "lucide-react";
+import { Calendar, Home, FileText, Globe, Users } from "lucide-react";
 
 interface Section {
   id: string;
@@ -39,7 +32,8 @@ const NetherlandsStudyGuide = () => {
                 around 5.5-6.0 in each section
               </p>
               <p>
-                <span className="font-medium">Top Universities:</span> University of Amsterdam and Delft University require 6.5-7.0
+                <span className="font-medium">Top Universities:</span>{" "}
+                University of Amsterdam and Delft University require 6.5-7.0
               </p>
             </div>
           </div>
@@ -89,7 +83,8 @@ const NetherlandsStudyGuide = () => {
                   <span className="font-medium">Duration:</span> Under 90 days
                 </li>
                 <li>
-                  <span className="font-medium">For:</span> Short courses or exchange programs
+                  <span className="font-medium">For:</span> Short courses or
+                  exchange programs
                 </li>
               </ul>
             </div>
@@ -100,13 +95,16 @@ const NetherlandsStudyGuide = () => {
               </h4>
               <ul className="space-y-2 text-sm">
                 <li>
-                  <span className="font-medium">Duration:</span> For entire study period
+                  <span className="font-medium">Duration:</span> For entire
+                  study period
                 </li>
                 <li>
-                  <span className="font-medium">Work Rights:</span> 16 hours/week or full-time June-August
+                  <span className="font-medium">Work Rights:</span> 16
+                  hours/week or full-time June-August
                 </li>
                 <li>
-                  <span className="font-medium">Requirement:</span> Must register with local municipality
+                  <span className="font-medium">Requirement:</span> Must
+                  register with local municipality
                 </li>
               </ul>
             </div>
@@ -124,7 +122,8 @@ const NetherlandsStudyGuide = () => {
                 <span className="font-medium">Cost:</span> €192 (2023 rate)
               </p>
               <p>
-                <span className="font-medium">Note:</span> Requires health insurance and proof of funds (€11,000/year)
+                <span className="font-medium">Note:</span> Requires health
+                insurance and proof of funds (€11,000/year)
               </p>
             </div>
           </div>
@@ -147,10 +146,12 @@ const NetherlandsStudyGuide = () => {
                   <span className="font-medium">Cost:</span> €400-€800/month
                 </li>
                 <li>
-                  <span className="font-medium">Types:</span> Student hotels, shared apartments, studios
+                  <span className="font-medium">Types:</span> Student hotels,
+                  shared apartments, studios
                 </li>
                 <li>
-                  <span className="font-medium">Booking:</span> Apply early through DUWO or other housing corporations
+                  <span className="font-medium">Booking:</span> Apply early
+                  through DUWO or other housing corporations
                 </li>
               </ul>
             </div>
@@ -164,10 +165,12 @@ const NetherlandsStudyGuide = () => {
                   <span className="font-medium">Cost:</span> €600-€1,200/month
                 </li>
                 <li>
-                  <span className="font-medium">Deposit:</span> Typically 1-3 months rent
+                  <span className="font-medium">Deposit:</span> Typically 1-3
+                  months rent
                 </li>
                 <li>
-                  <span className="font-medium">Platforms:</span> Kamernet, Pararius, Funda
+                  <span className="font-medium">Platforms:</span> Kamernet,
+                  Pararius, Funda
                 </li>
               </ul>
             </div>
@@ -179,7 +182,10 @@ const NetherlandsStudyGuide = () => {
             </h4>
             <ul className="list-disc list-inside space-y-1 text-green-700">
               <li>Start searching at least 3-4 months before arrival</li>
-              <li>University housing is limited and prioritized for international students</li>
+              <li>
+                University housing is limited and prioritized for international
+                students
+              </li>
               <li>Beware of housing scams - never pay without contract</li>
               <li>Consider proximity to campus and public transport</li>
             </ul>
@@ -203,7 +209,8 @@ const NetherlandsStudyGuide = () => {
                   Orientation Year Visa
                 </h5>
                 <p className="text-sm text-orange-700">
-                  1-year visa allowing graduates to seek employment without restrictions
+                  1-year visa allowing graduates to seek employment without
+                  restrictions
                 </p>
               </div>
               <div className="border-l-4 border-blue-400 pl-3">
@@ -215,11 +222,10 @@ const NetherlandsStudyGuide = () => {
                 </p>
               </div>
               <div className="border-l-4 border-green-400 pl-3">
-                <h5 className="font-medium text-green-800">
-                  EU Blue Card
-                </h5>
+                <h5 className="font-medium text-green-800">EU Blue Card</h5>
                 <p className="text-sm text-green-700">
-                  For highly qualified employment with minimum salary requirements
+                  For highly qualified employment with minimum salary
+                  requirements
                 </p>
               </div>
             </div>
@@ -231,13 +237,16 @@ const NetherlandsStudyGuide = () => {
             </h4>
             <ul className="space-y-2 text-blue-700">
               <li>
-                <span className="font-medium">Residency:</span> 5 continuous years
+                <span className="font-medium">Residency:</span> 5 continuous
+                years
               </li>
               <li>
-                <span className="font-medium">Integration:</span> Pass civic integration exam
+                <span className="font-medium">Integration:</span> Pass civic
+                integration exam
               </li>
               <li>
-                <span className="font-medium">Income:</span> Stable and sufficient income
+                <span className="font-medium">Income:</span> Stable and
+                sufficient income
               </li>
             </ul>
           </div>
@@ -255,7 +264,8 @@ const NetherlandsStudyGuide = () => {
               Public Holidays in Netherlands
             </h4>
             <p className="text-blue-700 text-sm mb-4">
-              Understanding national holidays helps with planning your studies and work schedule.
+              Understanding national holidays helps with planning your studies
+              and work schedule.
             </p>
           </div>
 

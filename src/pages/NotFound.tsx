@@ -1,4 +1,3 @@
-import React from "react";
 import { motion } from "framer-motion";
 import Header from "../components/Header";
 import OwlScrollIndicator from "../components/OwlScrollIndicator";
@@ -7,20 +6,20 @@ import OwlScrollIndicator from "../components/OwlScrollIndicator";
 const pageVariants = {
   initial: { opacity: 0, y: 20 },
   in: { opacity: 1, y: 0 },
-  out: { opacity: 0, y: -20 }
+  out: { opacity: 0, y: -20 },
 };
 
 const bounceVariants = {
   initial: { opacity: 0, scale: 0.8 },
-  animate: { 
-    opacity: 1, 
+  animate: {
+    opacity: 1,
     scale: 1,
     transition: {
       type: "spring" as const,
       damping: 10,
-      stiffness: 100
-    }
-  }
+      stiffness: 100,
+    },
+  },
 };
 
 export default function NotFound() {
@@ -35,7 +34,7 @@ export default function NotFound() {
       <OwlScrollIndicator />
       <Header />
       <div className="flex flex-col items-center justify-center h-screen bg-gray-100 dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300">
-        <motion.h1 
+        <motion.h1
           className="text-4xl font-bold mb-4"
           initial="initial"
           animate="animate"
@@ -43,7 +42,7 @@ export default function NotFound() {
         >
           404 - Page Not Found
         </motion.h1>
-        <motion.p 
+        <motion.p
           className="text-lg text-gray-600 dark:text-gray-400 mb-8"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -51,8 +50,8 @@ export default function NotFound() {
         >
           Sorry, the page you are looking for does not exist.
         </motion.p>
-        <motion.a 
-          href="/" 
+        <motion.a
+          href="/"
           className="px-6 py-3 bg-blue-600 hover:bg-blue-700 dark:bg-blue-500 dark:hover:bg-blue-600 text-white rounded-lg transition-colors duration-300"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}

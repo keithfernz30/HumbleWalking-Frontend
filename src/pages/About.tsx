@@ -1,4 +1,3 @@
-import React from "react";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 // import About from '../components/About';
@@ -6,11 +5,11 @@ import Footer from "../components/Footer";
 import WhatsAppSticky from "../components/whatsapp_icon";
 import OwlScrollIndicator from "../components/OwlScrollIndicator";
 import { motion } from "framer-motion";
-import { 
-  GraduationCap, 
-  Users, 
-  Award, 
-  MapPin, 
+import {
+  GraduationCap,
+  Users,
+  Award,
+  MapPin,
   Star,
   CheckCircle,
   ArrowRight,
@@ -18,40 +17,60 @@ import {
   Heart,
   Building,
   Target,
-  Lightbulb
+  Lightbulb,
 } from "lucide-react";
 
 // Animation variants
 const fadeInUp = {
   hidden: { opacity: 0, y: 60 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.6 } }
+  visible: { opacity: 1, y: 0, transition: { duration: 0.6 } },
 };
 
 const fadeInLeft = {
   hidden: { opacity: 0, x: -60 },
-  visible: { opacity: 1, x: 0, transition: { duration: 0.6 } }
+  visible: { opacity: 1, x: 0, transition: { duration: 0.6 } },
 };
 
 const fadeInRight = {
   hidden: { opacity: 0, x: 60 },
-  visible: { opacity: 1, x: 0, transition: { duration: 0.6 } }
+  visible: { opacity: 1, x: 0, transition: { duration: 0.6 } },
 };
 
 const staggerContainer = {
   hidden: {},
   visible: {
     transition: {
-      staggerChildren: 0.2
-    }
-  }
+      staggerChildren: 0.2,
+    },
+  },
 };
 
 // Statistics data
 const stats = [
-  { icon: <Users className="w-8 h-8" />, number: "15,000+", label: "Students Guided", color: "from-blue-500 to-cyan-500" },
-  { icon: <Award className="w-8 h-8" />, number: "98%", label: "Success Rate", color: "from-green-500 to-emerald-500" },
-  { icon: <MapPin className="w-8 h-8" />, number: "25+", label: "Countries", color: "from-purple-500 to-pink-500" },
-  { icon: <Building className="w-8 h-8" />, number: "500+", label: "Universities", color: "from-orange-500 to-red-500" }
+  {
+    icon: <Users className="w-8 h-8" />,
+    number: "15,000+",
+    label: "Students Guided",
+    color: "from-blue-500 to-cyan-500",
+  },
+  {
+    icon: <Award className="w-8 h-8" />,
+    number: "98%",
+    label: "Success Rate",
+    color: "from-green-500 to-emerald-500",
+  },
+  {
+    icon: <MapPin className="w-8 h-8" />,
+    number: "25+",
+    label: "Countries",
+    color: "from-purple-500 to-pink-500",
+  },
+  {
+    icon: <Building className="w-8 h-8" />,
+    number: "500+",
+    label: "Universities",
+    color: "from-orange-500 to-red-500",
+  },
 ];
 
 // Mission values
@@ -59,21 +78,24 @@ const values = [
   {
     icon: <Target className="w-12 h-12" />,
     title: "Our Mission",
-    description: "To democratize global education by making study abroad accessible, affordable, and achievable for every ambitious student.",
-    color: "from-blue-500 to-indigo-600"
+    description:
+      "To democratize global education by making study abroad accessible, affordable, and achievable for every ambitious student.",
+    color: "from-blue-500 to-indigo-600",
   },
   {
     icon: <Lightbulb className="w-12 h-12" />,
     title: "Our Vision",
-    description: "To be the world's most trusted platform connecting students with their dream universities and creating a borderless educational ecosystem.",
-    color: "from-purple-500 to-pink-600"
+    description:
+      "To be the world's most trusted platform connecting students with their dream universities and creating a borderless educational ecosystem.",
+    color: "from-purple-500 to-pink-600",
   },
   {
     icon: <Heart className="w-12 h-12" />,
     title: "Our Values",
-    description: "Integrity, Excellence, Innovation, and Student-centricity guide everything we do. Your success is our ultimate measure of achievement.",
-    color: "from-green-500 to-teal-600"
-  }
+    description:
+      "Integrity, Excellence, Innovation, and Student-centricity guide everything we do. Your success is our ultimate measure of achievement.",
+    color: "from-green-500 to-teal-600",
+  },
 ];
 
 // Team testimonials
@@ -81,21 +103,27 @@ const testimonials = [
   {
     name: "Sarah Johnson",
     role: "Senior Education Counselor",
-    image: "https://images.unsplash.com/photo-1494790108755-2616b612b77c?w=150&h=150&fit=crop&crop=face",
-    quote: "Seeing students achieve their dreams of studying abroad is what drives me every day. Every success story motivates us to do better."
+    image:
+      "https://images.unsplash.com/photo-1494790108755-2616b612b77c?w=150&h=150&fit=crop&crop=face",
+    quote:
+      "Seeing students achieve their dreams of studying abroad is what drives me every day. Every success story motivates us to do better.",
   },
   {
     name: "Michael Chen",
     role: "Visa Specialist",
-    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face",
-    quote: "The visa process doesn't have to be daunting. With the right guidance and preparation, students can navigate it confidently."
+    image:
+      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face",
+    quote:
+      "The visa process doesn't have to be daunting. With the right guidance and preparation, students can navigate it confidently.",
   },
   {
     name: "Emily Rodriguez",
     role: "University Relations Manager",
-    image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop&crop=face",
-    quote: "Building strong relationships with universities worldwide ensures our students get the best opportunities and support."
-  }
+    image:
+      "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop&crop=face",
+    quote:
+      "Building strong relationships with universities worldwide ensures our students get the best opportunities and support.",
+  },
 ];
 
 const AboutPage = () => {
@@ -108,13 +136,13 @@ const AboutPage = () => {
       {/* Hero Section */}
       <section className="pt-24 pb-16 overflow-hidden">
         <div className="container mx-auto px-4 lg:px-8">
-          <motion.div 
+          <motion.div
             className="text-center max-w-4xl mx-auto"
             initial="hidden"
             animate="visible"
             variants={staggerContainer}
           >
-            <motion.div 
+            <motion.div
               className="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-full mb-8 shadow-lg shadow-blue-500/25"
               variants={fadeInUp}
               whileHover={{ scale: 1.1, rotate: 360 }}
@@ -123,7 +151,7 @@ const AboutPage = () => {
               <GraduationCap className="w-10 h-10 text-white" />
             </motion.div>
 
-            <motion.h1 
+            <motion.h1
               className="text-5xl md:text-6xl lg:text-7xl font-bold bg-gradient-to-r from-gray-900 via-blue-600 to-indigo-600 dark:from-white dark:via-blue-400 dark:to-indigo-400 bg-clip-text text-transparent mb-6"
               variants={fadeInUp}
             >
@@ -134,11 +162,12 @@ const AboutPage = () => {
               </span>
             </motion.h1>
 
-            <motion.p 
+            <motion.p
               className="text-xl md:text-2xl text-gray-600 dark:text-gray-300 mb-8 leading-relaxed"
               variants={fadeInUp}
             >
-              Your trusted partner in achieving global education dreams, transforming aspirations into achievements.
+              Your trusted partner in achieving global education dreams,
+              transforming aspirations into achievements.
             </motion.p>
 
             <motion.div
@@ -160,7 +189,7 @@ const AboutPage = () => {
       {/* Statistics Section */}
       <section className="py-16">
         <div className="container mx-auto px-4 lg:px-8">
-          <motion.div 
+          <motion.div
             className="grid grid-cols-2 md:grid-cols-4 gap-6"
             initial="hidden"
             whileInView="visible"
@@ -176,11 +205,17 @@ const AboutPage = () => {
                 transition={{ duration: 0.3 }}
               >
                 <div className="bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm rounded-2xl p-6 text-center shadow-lg shadow-gray-200/50 dark:shadow-gray-700/25 border border-gray-200/50 dark:border-gray-700/50 group-hover:shadow-xl transition-all duration-300">
-                  <div className={`inline-flex items-center justify-center w-16 h-16 bg-gradient-to-r ${stat.color} rounded-full mb-4 text-white shadow-lg`}>
+                  <div
+                    className={`inline-flex items-center justify-center w-16 h-16 bg-gradient-to-r ${stat.color} rounded-full mb-4 text-white shadow-lg`}
+                  >
                     {stat.icon}
                   </div>
-                  <div className="text-3xl font-bold text-gray-900 dark:text-white mb-2">{stat.number}</div>
-                  <div className="text-gray-600 dark:text-gray-300 font-medium">{stat.label}</div>
+                  <div className="text-3xl font-bold text-gray-900 dark:text-white mb-2">
+                    {stat.number}
+                  </div>
+                  <div className="text-gray-600 dark:text-gray-300 font-medium">
+                    {stat.label}
+                  </div>
                 </div>
               </motion.div>
             ))}
@@ -208,7 +243,9 @@ const AboutPage = () => {
                 <div className="absolute -bottom-6 -right-6 bg-white dark:bg-gray-800 rounded-2xl p-4 shadow-xl border border-gray-200 dark:border-gray-700">
                   <div className="flex items-center space-x-2">
                     <Star className="w-5 h-5 text-yellow-500 fill-current" />
-                    <span className="font-semibold text-gray-900 dark:text-white">4.9/5 Rating</span>
+                    <span className="font-semibold text-gray-900 dark:text-white">
+                      4.9/5 Rating
+                    </span>
                   </div>
                 </div>
               </div>
@@ -228,26 +265,37 @@ const AboutPage = () => {
               </h2>
               <div className="space-y-6 text-gray-600 dark:text-gray-300 text-lg leading-relaxed">
                 <p>
-                  Founded in 2018, HumbleWalking began with a simple yet powerful vision: to make quality international education accessible to every deserving student, regardless of their background or circumstances.
+                  Founded in 2018, HumbleWalking began with a simple yet
+                  powerful vision: to make quality international education
+                  accessible to every deserving student, regardless of their
+                  background or circumstances.
                 </p>
                 <p>
-                  What started as a small consultancy has grown into a comprehensive platform serving thousands of students worldwide. Our team of dedicated professionals brings together decades of experience in international education, visa processing, and student support services.
+                  What started as a small consultancy has grown into a
+                  comprehensive platform serving thousands of students
+                  worldwide. Our team of dedicated professionals brings together
+                  decades of experience in international education, visa
+                  processing, and student support services.
                 </p>
                 <p>
-                  Today, we're proud to have helped over 15,000 students achieve their dreams of studying abroad, with partnerships spanning 25+ countries and 500+ universities globally.
+                  Today, we're proud to have helped over 15,000 students achieve
+                  their dreams of studying abroad, with partnerships spanning
+                  25+ countries and 500+ universities globally.
                 </p>
               </div>
-              
+
               <div className="mt-8 space-y-4">
                 {[
                   "Personalized counseling for every student",
                   "End-to-end support from application to arrival",
                   "Transparent and affordable services",
-                  "24/7 student support system"
+                  "24/7 student support system",
                 ].map((item, index) => (
                   <div key={index} className="flex items-center space-x-3">
                     <CheckCircle className="w-6 h-6 text-green-500" />
-                    <span className="text-gray-700 dark:text-gray-300 font-medium">{item}</span>
+                    <span className="text-gray-700 dark:text-gray-300 font-medium">
+                      {item}
+                    </span>
                   </div>
                 ))}
               </div>
@@ -273,11 +321,12 @@ const AboutPage = () => {
               </span>
             </h2>
             <p className="text-xl text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
-              Our core principles that guide every decision and shape every interaction with our students.
+              Our core principles that guide every decision and shape every
+              interaction with our students.
             </p>
           </motion.div>
 
-          <motion.div 
+          <motion.div
             className="grid md:grid-cols-3 gap-8"
             initial="hidden"
             whileInView="visible"
@@ -293,11 +342,17 @@ const AboutPage = () => {
                 transition={{ duration: 0.3 }}
               >
                 <div className="bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm rounded-2xl p-8 shadow-lg border border-gray-200/50 dark:border-gray-700/50 group-hover:shadow-xl transition-all duration-300">
-                  <div className={`inline-flex items-center justify-center w-20 h-20 bg-gradient-to-r ${value.color} rounded-2xl mb-6 text-white shadow-lg`}>
+                  <div
+                    className={`inline-flex items-center justify-center w-20 h-20 bg-gradient-to-r ${value.color} rounded-2xl mb-6 text-white shadow-lg`}
+                  >
                     {value.icon}
                   </div>
-                  <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-4">{value.title}</h3>
-                  <p className="text-gray-600 dark:text-gray-300 leading-relaxed">{value.description}</p>
+                  <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-4">
+                    {value.title}
+                  </h3>
+                  <p className="text-gray-600 dark:text-gray-300 leading-relaxed">
+                    {value.description}
+                  </p>
                 </div>
               </motion.div>
             ))}
@@ -326,7 +381,7 @@ const AboutPage = () => {
             </p>
           </motion.div>
 
-          <motion.div 
+          <motion.div
             className="grid md:grid-cols-3 gap-8"
             initial="hidden"
             whileInView="visible"
@@ -353,8 +408,12 @@ const AboutPage = () => {
                       className="w-12 h-12 rounded-full object-cover"
                     />
                     <div>
-                      <div className="font-semibold text-gray-900 dark:text-white">{testimonial.name}</div>
-                      <div className="text-sm text-gray-500 dark:text-gray-400">{testimonial.role}</div>
+                      <div className="font-semibold text-gray-900 dark:text-white">
+                        {testimonial.name}
+                      </div>
+                      <div className="text-sm text-gray-500 dark:text-gray-400">
+                        {testimonial.role}
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -373,17 +432,18 @@ const AboutPage = () => {
             viewport={{ once: true }}
             variants={staggerContainer}
           >
-            <motion.h2 
+            <motion.h2
               className="text-4xl md:text-5xl font-bold mb-6"
               variants={fadeInUp}
             >
               Ready to Start Your Journey?
             </motion.h2>
-            <motion.p 
+            <motion.p
               className="text-xl md:text-2xl mb-8 opacity-90"
               variants={fadeInUp}
             >
-              Join thousands of successful students who trusted us with their dreams.
+              Join thousands of successful students who trusted us with their
+              dreams.
             </motion.p>
             <motion.div
               className="flex flex-col sm:flex-row gap-4 justify-center"
