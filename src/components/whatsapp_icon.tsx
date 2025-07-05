@@ -8,7 +8,7 @@ const WhatsAppSticky: React.FC = () => (
     href={whatsappLink}
     target="_blank"
     rel="noopener noreferrer"
-    className="fixed bottom-4 right-4 z-50 bg-green-500 hover:bg-green-600 rounded-full p-2 sm:p-4 shadow-lg transition-colors opacity-90 hover:opacity-100"
+    className="fixed bottom-28 right-6 z-[9999] bg-green-500 hover:bg-green-600 rounded-full p-2 sm:p-4 shadow-lg transition-colors opacity-90 hover:opacity-100"
     aria-label="Chat with us on WhatsApp"
   >
     {/* WhatsApp SVG Icon */}
