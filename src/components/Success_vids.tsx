@@ -1,9 +1,7 @@
-import { Card, CardContent } from "./ui/card";
 import {
   Play,
   ChevronLeft,
   ChevronRight,
-  MapPin,
   GraduationCap,
   Star,
   Trophy,
