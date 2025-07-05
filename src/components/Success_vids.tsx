@@ -1,7 +1,9 @@
+import { Card, CardContent } from "./ui/card";
 import {
   Play,
   ChevronLeft,
   ChevronRight,
+  MapPin,
   GraduationCap,
   Star,
   Trophy,
@@ -116,7 +118,8 @@ const SuccessVideos = () => {
     setCurrentIndex((prev) => (prev - 1 + videos.length) % videos.length);
   };
 
-  const handleMouseMove = (e) => {
+  // Mouse tracking for parallax effect
+  const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
     const rect = e.currentTarget.getBoundingClientRect();
     setMousePosition({
       x: (e.clientX - rect.left) / rect.width,
@@ -124,6 +127,7 @@ const SuccessVideos = () => {
     });
   };
 
+  // Auto-play functionality
   useEffect(() => {
     if (!isAutoPlaying) return;
 
@@ -138,11 +142,13 @@ const SuccessVideos = () => {
 
   return (
     <section className="min-h-screen bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 relative overflow-hidden">
+      {/* Animated Background Elements */}
       <div className="absolute inset-0 overflow-hidden">
         <div className="absolute top-20 left-20 w-72 h-72 bg-blue-500/20 rounded-full filter blur-3xl animate-pulse"></div>
         <div className="absolute top-40 right-20 w-96 h-96 bg-purple-500/20 rounded-full filter blur-3xl animate-pulse delay-1000"></div>
         <div className="absolute bottom-20 left-1/3 w-80 h-80 bg-pink-500/20 rounded-full filter blur-3xl animate-pulse delay-2000"></div>
 
+        {/* Floating Particles */}
         {[...Array(20)].map((_, i) => (
           <div
             key={i}
@@ -181,6 +187,7 @@ const SuccessVideos = () => {
           </p>
         </div>
 
+        {/* Main Featured Video */}
         <div
           className="relative mb-12 group max-w-6xl mx-auto"
           onMouseMove={handleMouseMove}
@@ -188,6 +195,7 @@ const SuccessVideos = () => {
           onMouseLeave={() => setIsAutoPlaying(true)}
         >
           <div className="relative">
+            {/* Glass Card Container */}
             <div className="bg-white/10 backdrop-blur-xl border border-white/20 rounded-3xl p-6 shadow-2xl">
               <div className="relative overflow-hidden rounded-2xl">
                 <img
@@ -203,11 +211,13 @@ const SuccessVideos = () => {
                   }}
                 />
 
+                {/* Dynamic Gradient Overlay */}
                 <div
                   className={`absolute inset-0 bg-gradient-to-t ${currentVideo.gradient} opacity-60`}
                 ></div>
                 <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent"></div>
 
+                {/* Floating Play Button */}
                 <div className="absolute inset-0 flex items-center justify-center">
                   <div className="relative group/play">
                     <div className="absolute inset-0 w-24 h-24 bg-white/20 rounded-full animate-ping"></div>
@@ -218,6 +228,7 @@ const SuccessVideos = () => {
                   </div>
                 </div>
 
+                {/* Premium Badges */}
                 <div className="absolute top-6 left-6 flex gap-3">
                   <div className="bg-white/20 backdrop-blur-md text-white px-4 py-2 rounded-full text-sm font-bold border border-white/30">
                     🏆 Featured
@@ -366,7 +377,7 @@ const SuccessVideos = () => {
               color: "from-green-400 to-emerald-500",
             },
             {
-              number: "1+",
+              number: "15+",
               label: "Years Excellence",
               icon: Calendar,
               color: "from-pink-400 to-rose-500",
@@ -403,38 +414,27 @@ const SuccessVideos = () => {
         </div>
       </div>
 
-      <style jsx>{`
+      <style>{`
         @keyframes float {
-          0%,
-          100% {
-            transform: translateY(0px) rotate(0deg);
-          }
-          50% {
-            transform: translateY(-20px) rotate(180deg);
-          }
+          0%, 100% { transform: translateY(0px) rotate(0deg); }
+          50% { transform: translateY(-20px) rotate(180deg); }
         }
-
+        
         @keyframes gradient {
-          0% {
-            background-position: 0% 50%;
-          }
-          50% {
-            background-position: 100% 50%;
-          }
-          100% {
-            background-position: 0% 50%;
-          }
+          0% { background-position: 0% 50%; }
+          50% { background-position: 100% 50%; }
+          100% { background-position: 0% 50%; }
         }
-
+        
         .animate-float {
           animation: float 6s ease-in-out infinite;
         }
-
+        
         .animate-gradient {
           background-size: 200% 200%;
           animation: gradient 3s ease infinite;
         }
-
+        
         .animation-delay-1000 {
           animation-delay: 1s;
         }
