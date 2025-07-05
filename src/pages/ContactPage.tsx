@@ -43,7 +43,7 @@ const ContactPage: React.FC = () => {
     e.preventDefault();
     setIsSending(true);
     try {console.log ("message sent");
-      await fetch('https://script.google.com/macros/s/AKfycbzJTVsrpfFZuYKVEJxwIvVP5YRfMUFh3k8nNucRFls8Utz78JsMBlzaRSbPJvAEi8FL/exec', {
+      await fetch('https://script.google.com/macros/s/AKfycbx6XKgmU4nPSDeTCZBFzBvkEZYlXCFRsHxv9SjGRAhdbj0VzwOTITvO6ttjeSiGViY-CA/exec', {
         method: 'POST',
         mode: 'no-cors',
         headers: {

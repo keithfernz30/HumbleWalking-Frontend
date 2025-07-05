@@ -28,6 +28,10 @@ import CanadaPage from "./pages/CanadaPage";
 import SingaporePage from "./pages/Singapore";
 import AustraliaPage from "./pages/AustraliaPage";
 import USA from "./pages/USAPage";
+// Quiz App Components
+import Home from "./components/Home_quiz";
+import Quiz from "./components/Quiz";
+import StartQuiz from "./components/StartQuiz";
 
 const queryClient = new QueryClient();
 
@@ -62,6 +66,11 @@ const App = () => (
           <Route path="/singapore" element={<SingaporePage />} />
           <Route path="/australia" element={<AustraliaPage />} />
           <Route path="/usa" element={<USA />} />
+
+          {/* Quiz App Routes */} 
+          <Route path="/home" element={<Home />} />
+          <Route path="/quiz" element={<Quiz />} />
+          <Route path="/startquiz" element={<StartQuiz />} />
 
           {/* Fallback 404 */}
           <Route path="*" element={<NotFound />} />

@@ -5,6 +5,7 @@ import WhatsAppSticky from "../components/whatsapp_icon";
 import Contact_Page from "../components/tools/Contact_Page";
 import Gpa_calci from "../components/tools/Gpa_calci";
 import CountryComp from "../components/tools/CountryComp";
+import Quiz from "../components/Quiz";
 import { useState } from "react";
 import OwlScrollIndicator from "../components/OwlScrollIndicator";
 import {
@@ -44,7 +45,16 @@ const staggerContainer = {
 };
 
 // Tools data
-const tools = [
+const tools: Array<{
+  id: string;
+  icon: React.ReactElement;
+  title: string;
+  description: string;
+  color: string;
+  features: string[];
+  popular?: boolean;
+  comingSoon?: boolean;
+}> = [
   {
     id: "gpa",
     icon: <Calculator className="w-8 h-8" />,
@@ -71,7 +81,7 @@ const tools = [
       "Country matching",
       "University suggestions",
     ],
-    comingSoon: true,
+
   },
   {
     id: "Callback",
@@ -120,23 +130,7 @@ const StudyQuiz = () => (
     animate={{ opacity: 1, scale: 1 }}
     transition={{ duration: 0.3 }}
   >
-    <div className="text-center">
-      <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full mb-6">
-        <Sparkles className="w-8 h-8 text-white" />
-      </div>
-      <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-4">
-        Study Destination Quiz
-      </h2>
-      <p className="text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
-        Coming soon: A comprehensive quiz to guide you to your ideal study
-        destination based on your preferences, budget, and academic background.
-      </p>
-      <div className="bg-purple-50 dark:bg-purple-900/20 rounded-xl p-4">
-        <p className="text-purple-700 dark:text-purple-300 font-medium">
-          🚀 Feature launching soon with AI-powered recommendations!
-        </p>
-      </div>
-    </div>
+    <Quiz />
   </motion.div>
 );
 
