@@ -1,7 +1,7 @@
 import React, { useRef, useEffect, Suspense, useState } from "react";
 import { Canvas, useThree, useFrame } from "@react-three/fiber";
 import { OrbitControls, useTexture, Text, Billboard } from "@react-three/drei";
-import { OrbitControls as OrbitControlsImpl } from "three-stdlib";
+// import { OrbitControls as OrbitControlsImpl } from "three-stdlib";
 import { useNavigate } from "react-router-dom";
 import * as THREE from "three";
 import { gsap } from "gsap";
@@ -155,7 +155,7 @@ function GlobeMesh({
 }: {
   targetCountry?: string;
   onAnimationComplete?: () => void;
-  controlsRef: React.RefObject<OrbitControlsImpl | null>;
+  controlsRef: React.RefObject<any>;
 }) {
   const { camera } = useThree();
   const pinRef = useRef<THREE.Object3D>(null);
@@ -247,7 +247,7 @@ export default function Globe() {
   const [selectedCountry, setSelectedCountry] = useState<string | undefined>();
   const [isCardVisible, setIsCardVisible] = useState<boolean>(false);
   const [cardUniversities, setCardUniversities] = useState<University[]>([]);
-  const controlsRef = useRef<OrbitControlsImpl | null>(null);
+  const controlsRef = useRef<any>(null);
   const navigate = useNavigate();
 
   const handleCountryClick = (country: string) => {
@@ -279,6 +279,7 @@ export default function Globe() {
     Spain: "/spain",
     Ireland: "/ireland",
     Australia: "/australia",
+    Canada: "/canada",
   };
 
   const handleLearnMoreClick = () => {

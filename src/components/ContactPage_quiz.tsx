@@ -1,13 +1,19 @@
-import React, { useState } from 'react';
+import React, { useState } from "react";
 
 // Responsive ContactPage for QuizPopup dialog/modal
-const ContactPage: React.FC<{ onSubmit: (details: { firstName: string; lastName: string; email: string }) => void }> = ({ onSubmit }) => {
+const ContactPage: React.FC<{
+  onSubmit: (details: {
+    firstName: string;
+    lastName: string;
+    email: string;
+  }) => void;
+}> = ({ onSubmit }) => {
   const [formData, setFormData] = useState({
-    firstName: '',
-    lastName: '',
-    email: '',
-    phone: '',
-    country: '',
+    firstName: "",
+    lastName: "",
+    email: "",
+    phone: "",
+    country: "",
   });
   const [submitted, setSubmitted] = useState(false);
   const [isSending, setIsSending] = useState(false);
@@ -20,14 +26,17 @@ const ContactPage: React.FC<{ onSubmit: (details: { firstName: string; lastName:
     e.preventDefault();
     setIsSending(true);
     try {
-      await fetch('https://script.google.com/macros/s/AKfycbzJTVsrpfFZuYKVEJxwIvVP5YRfMUFh3k8nNucRFls8Utz78JsMBlzaRSbPJvAEi8FL/exec', {
-        method: 'POST',
-        mode: 'no-cors',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify(formData),
-      });
+      await fetch(
+        "https://script.google.com/macros/s/AKfycbx6XKgmU4nPSDeTCZBFzBvkEZYlXCFRsHxv9SjGRAhdbj0VzwOTITvO6ttjeSiGViY-CA/exec",
+        {
+          method: "POST",
+          mode: "no-cors",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify(formData),
+        }
+      );
       setSubmitted(true);
       setIsSending(false);
       onSubmit({
@@ -42,8 +51,12 @@ const ContactPage: React.FC<{ onSubmit: (details: { firstName: string; lastName:
 
   return (
     <div className="w-full max-w-md mx-auto p-4 bg-white dark:bg-gray-900 rounded-lg shadow-lg border border-gray-200">
-      <h2 className="text-2xl font-bold text-center mb-2 text-blue-700">Contact Details</h2>
-      <p className="text-center text-gray-600 dark:text-gray-300 mb-4 text-sm">Please fill your details to get personalized recommendations.</p>
+      <h2 className="text-2xl font-bold text-center mb-2 text-blue-700">
+        Contact Details
+      </h2>
+      <p className="text-center text-gray-600 dark:text-gray-300 mb-4 text-sm">
+        Please fill your details to get personalized recommendations.
+      </p>
       {!submitted ? (
         <form onSubmit={handleSubmit} className="space-y-3">
           <div className="flex gap-2">
@@ -81,9 +94,10 @@ const ContactPage: React.FC<{ onSubmit: (details: { firstName: string; lastName:
             onChange={handleChange}
             required
           />
-        <p className="text-xs text-gray-500 mt-1 mb-2">
-            Please add number with country code in the following format (e.g., (+91) for India)
-        </p>
+          <p className="text-xs text-gray-500 mt-1 mb-2">
+            Please add number with country code in the following format (e.g.,
+            (+91) for India)
+          </p>
           <input
             className="w-full p-2 rounded border border-gray-300 bg-white dark:bg-gray-800 dark:text-white"
             name="country"
@@ -97,13 +111,17 @@ const ContactPage: React.FC<{ onSubmit: (details: { firstName: string; lastName:
             disabled={isSending}
             className="w-full py-2 bg-blue-600 text-white font-semibold rounded hover:bg-blue-700 transition"
           >
-            {isSending ? 'Sending...' : 'Submit'}
+            {isSending ? "Sending..." : "Submit"}
           </button>
         </form>
       ) : (
         <div className="text-center py-6">
-          <p className="text-lg font-semibold text-green-700 mb-2">Thank you! Your details have been submitted.</p>
-          <p className="text-gray-700 dark:text-gray-200">Redirecting to recommendations...</p>
+          <p className="text-lg font-semibold text-green-700 mb-2">
+            Thank you! Your details have been submitted.
+          </p>
+          <p className="text-gray-700 dark:text-gray-200">
+            Redirecting to recommendations...
+          </p>
         </div>
       )}
     </div>

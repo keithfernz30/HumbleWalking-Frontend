@@ -852,9 +852,9 @@ function validate(values: FormValues) {
 
 // for summary and WhatsApp submission
 // Define your firm's contact details here
-const firmWhatsApp = "+919321815216"; // Replace with your WhatsApp number (with country code, no +)
+const firmWhatsApp = "+919082386427"; // Replace with your WhatsApp number (with country code, no +)
 const firmEmail = "info@humblewalking.com"; // Replace with your email
-const firmPhone = "+919321815216"; // Replace with your phone number (with country code, no +)
+const firmPhone = "+919082386427"; // Replace with your phone number (with country code, no +)
 
 export const QuizSummary: React.FC<{
   questions: Question[];
