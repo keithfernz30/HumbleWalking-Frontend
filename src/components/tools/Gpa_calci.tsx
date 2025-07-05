@@ -79,15 +79,17 @@ const Gpa: React.FC = () => {
           initial={{ opacity: 0, x: -20 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ delay: index * 0.1 }}
-          className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 mb-4"
+          className="w-full flex flex-col sm:flex-row gap-2 mb-4"
         >
-          <input
-            type="number"
-            placeholder={`Year ${index + 1} CGPA`}
-            value={val}
-            onChange={(e) => handleCgpaChange(index, e.target.value)}
-            className="w-full sm:flex-1 p-3 border border-gray-300 rounded-md text-base focus:outline-none focus:ring-2 focus:ring-blue-400"
-          />
+          <div className="w-full">
+            <input
+              type="number"
+              placeholder={`Year ${index + 1} CGPA`}
+              value={val}
+              onChange={(e) => handleCgpaChange(index, e.target.value)}
+              className="w-full p-3 border border-gray-300 rounded-md text-base focus:outline-none focus:ring-2 focus:ring-blue-400"
+            />
+          </div>
           {cgpaYears.length > 1 && (
             <button
               onClick={() => removeYear(index)}
