@@ -29,9 +29,9 @@ const ContactPage = () => {
       variants={pageVariants}
       transition={{ duration: 0.5 }}
     >
-      <OwlScrollIndicator />
       <Header />
       <WhatsAppSticky />
+      <OwlScrollIndicator />
       <div className="pt-0 pb-16 text-gray-900 dark:text-gray-100"></div>{" "}
       {/* Thin separator line */}
       <div className="pt-20 pb-16">

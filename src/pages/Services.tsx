@@ -23,9 +23,10 @@ const ServicesPage = () => {
       variants={pageVariants}
       transition={{ duration: 0.5 }}
     >
-      <OwlScrollIndicator />
+      
       <Header />
       <WhatsAppSticky />
+      <OwlScrollIndicator />
       <div className="pt-0 pb-16 text-gray-900 dark:text-gray-100">
         <div className="container mx-auto px-4 lg:px-8">
           <div className="text-center mb-12"></div>

@@ -4,7 +4,7 @@ import CardSection from "../components/countries/canada/CardSection";
 import Footer from "../components/Footer";
 import Header from "../components/Header";
 import OwlScrollIndicator from "../components/OwlScrollIndicator";
-
+import WhatsAppSticky from "../components/whatsapp_icon";
 // Animation variants
 const pageVariants = {
   initial: { opacity: 0, y: 20 },
@@ -21,8 +21,9 @@ const CanadaPage = () => {
       variants={pageVariants}
       transition={{ duration: 0.5 }}
     >
-      <OwlScrollIndicator />
       <Header />
+      <WhatsAppSticky />
+      <OwlScrollIndicator />
       <HeroSection />
       <CardSection />
       <Footer />

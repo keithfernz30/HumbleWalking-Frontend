@@ -27,10 +27,9 @@ export default function Index() {
       variants={pageVariants}
       transition={{ duration: 0.5 }}
     >
-      <OwlScrollIndicator />
       <Header />
       <WhatsAppSticky />
-
+      <OwlScrollIndicator />
       <HeroSection />
       <Globe />
       <FeaturesSection />
