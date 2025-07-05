@@ -21,6 +21,7 @@ const FrancePage = () => {
       exit="out"
       variants={pageVariants}
       transition={{ duration: 0.5 }}
+      className="relative min-h-screen flex flex-col overflow-hidden"
     >
       <Header />
       <WhatsAppSticky />

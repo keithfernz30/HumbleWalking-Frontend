@@ -79,7 +79,7 @@ const FranceStudyGuide = () => {
       icon: <FileText className="w-5 h-5" />,
       content: (
         <div className="space-y-6">
-          <div className="grid md:grid-cols-2 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div className="bg-gray-50 p-4 rounded-lg">
               <h4 className="font-semibold text-gray-800 mb-3">
                 Short-stay Visa (Schengen)
@@ -152,7 +152,7 @@ const FranceStudyGuide = () => {
       icon: <Home className="w-5 h-5" />,
       content: (
         <div className="space-y-6">
-          <div className="grid md:grid-cols-2 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div className="bg-gray-50 p-4 rounded-lg">
               <h4 className="font-semibold text-gray-800 mb-3">
                 On-Campus (CROUS)
@@ -527,10 +527,10 @@ const FranceStudyGuide = () => {
         </p>
       </div>
 
-      <div className="grid lg:grid-cols-4 gap-6">
+      <div className="flex flex-col lg:flex-row gap-6">
         {/* Navigation Sidebar */}
-        <div className="lg:col-span-1">
-          <div className="bg-gray-50 rounded-lg p-4 sticky top-6">
+        <div className="w-full lg:w-1/4">
+          <div className="bg-gray-50 rounded-lg p-4 lg:sticky lg:top-6">
             <h3 className="font-semibold text-gray-800 mb-4">
               Quick Navigation
             </h3>
@@ -554,7 +554,7 @@ const FranceStudyGuide = () => {
         </div>
 
         {/* Main Content */}
-        <div className="lg:col-span-3">
+        <div className="w-full lg:w-3/4">
           <div className="bg-white border border-gray-200 rounded-lg shadow-sm">
             {sections.map((section) => (
               <div
