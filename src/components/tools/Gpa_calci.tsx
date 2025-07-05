@@ -1,4 +1,3 @@
-
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 
@@ -70,10 +69,9 @@ const Gpa: React.FC = () => {
       initial={{ opacity: 0, y: 40 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.6, ease: "easeOut" }}
-      className="max-w-2xl mx-auto bg-white text-black p-8 rounded-xl shadow-lg"
+      className="max-w-2xl mx-auto bg-white text-black p-4 sm:p-6 md:p-8 rounded-xl shadow-lg"
     >
-      <h1 className="text-3xl font-bold mb-6 text-center text-blue-700">GPA Converter Tool</h1>
-     
+      <h1 className="text-2xl sm:text-3xl font-bold mb-6 text-center text-blue-700">GPA Converter Tool</h1>
 
       {cgpaYears.map((val, index) => (
         <motion.div
@@ -81,19 +79,19 @@ const Gpa: React.FC = () => {
           initial={{ opacity: 0, x: -20 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ delay: index * 0.1 }}
-          className="flex items-center gap-4 mb-4"
+          className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 mb-4"
         >
           <input
             type="number"
             placeholder={`Year ${index + 1} CGPA`}
             value={val}
             onChange={(e) => handleCgpaChange(index, e.target.value)}
-            className="flex-1 p-3 border border-gray-300 rounded-md text-base focus:outline-none focus:ring-2 focus:ring-blue-400"
+            className="w-full sm:flex-1 p-3 border border-gray-300 rounded-md text-base focus:outline-none focus:ring-2 focus:ring-blue-400"
           />
           {cgpaYears.length > 1 && (
             <button
               onClick={() => removeYear(index)}
-              className="bg-red-500 hover:bg-red-600 text-white px-3 py-2 rounded transition-transform hover:scale-105"
+              className="bg-red-500 hover:bg-red-600 text-white px-3 py-2 rounded transition-transform hover:scale-105 w-full sm:w-auto"
             >
               Remove
             </button>
@@ -101,24 +99,24 @@ const Gpa: React.FC = () => {
         </motion.div>
       ))}
 
-      <div className="flex gap-4 flex-wrap justify-center">
+      <div className="flex flex-col sm:flex-row gap-4 justify-center items-center sm:items-stretch">
         <button
           onClick={addYear}
-          className="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded transition-all hover:scale-105"
+          className="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded transition-all hover:scale-105 w-full sm:w-auto"
         >
           Add Year
         </button>
 
         <button
           onClick={convertYearWiseGPA}
-          className="bg-blue-700 hover:bg-blue-800 text-white px-6 py-2 rounded font-semibold transition-transform hover:scale-105"
+          className="bg-blue-700 hover:bg-blue-800 text-white px-6 py-2 rounded font-semibold transition-transform hover:scale-105 w-full sm:w-auto"
         >
           Convert GPA
         </button>
 
         <button
           onClick={resetForm}
-          className="bg-gray-700 hover:bg-gray-800 text-white px-5 py-2 rounded font-semibold transition-transform hover:scale-105"
+          className="bg-gray-700 hover:bg-gray-800 text-white px-5 py-2 rounded font-semibold transition-transform hover:scale-105 w-full sm:w-auto"
         >
           Reset
         </button>
@@ -138,7 +136,6 @@ const Gpa: React.FC = () => {
         </motion.div>
       )}
     </motion.div>
-    
   );
 };
 
