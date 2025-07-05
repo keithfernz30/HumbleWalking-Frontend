@@ -22,9 +22,9 @@ const UKPage = () => {
       variants={pageVariants}
       transition={{ duration: 0.5 }}
     >
-      <OwlScrollIndicator />
       <Header />
       <WhatsAppSticky />
+      <OwlScrollIndicator />
       {/* Thin separator line */}
       <HeroSection />
       <CardSection />

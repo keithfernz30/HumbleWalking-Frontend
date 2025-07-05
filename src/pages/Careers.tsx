@@ -1,6 +1,7 @@
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import WhatsAppSticky from "../components/whatsapp_icon";
+import OwlScrollIndicator from "../components/OwlScrollIndicator";
 
 export default function Careers() {
   const whatsappNumber = "8355994104";
@@ -161,6 +162,7 @@ export default function Careers() {
     <>
       <Header />
       <WhatsAppSticky />
+      <OwlScrollIndicator />
       {/* Thin separator line */}
 
       <main className="min-h-screen">

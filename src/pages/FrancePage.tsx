@@ -23,13 +23,12 @@ const FrancePage = () => {
       transition={{ duration: 0.5 }}
       className="relative min-h-screen flex flex-col overflow-hidden"
     >
-      <OwlScrollIndicator />
       <Header />
       <WhatsAppSticky />
-      <main className="flex-grow"> 
-        <HeroSection />
-        <CardSection />
-      </main>
+      <OwlScrollIndicator />
+      {/* Thin separator line */}
+      <HeroSection />
+      <CardSection />
       <Footer />
     </motion.div>
   );
