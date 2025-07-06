@@ -7,14 +7,14 @@ import OwlScrollIndicator from "../components/OwlScrollIndicator";
 
 const NetherlandsPage = () => {
   return (
-    <div className="netherlands-page">
+    <div className="flex flex-col min-h-screen bg-white dark:bg-gray-900 transition-colors duration-300">
       <Header />
       <WhatsAppSticky />
       <OwlScrollIndicator />
-  
+  <main className="flex-grow">
       <HeroSection /> 
       <CardSection />  
-      
+      </main>
       <Footer />
     </div>
   );
