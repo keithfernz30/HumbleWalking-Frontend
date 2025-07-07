@@ -38,12 +38,11 @@ interface Feature {
   color: string;
 }
 
-const HeroSection: React.FC = () => {
+const NewZealandHeroSection: React.FC = () => {
   const [currentSlide, setCurrentSlide] = useState<number>(0);
   const [isAnimating, setIsAnimating] = useState<boolean>(false);
-  const [progress, setProgress] = useState<number>(0);
 
-const slides: Slide[] = [
+ const slides: Slide[] = [
   {
     image: "https://media.rnztools.nz/rnz/image/upload/s--C0TdRwqH--/c_scale%2Cf_auto%2Cq_auto%2Cw_1050/v1643788748/4MDYFTQ_image_crop_118747?_a=BACCd2AD",
     title: "University of Auckland",
@@ -88,15 +87,15 @@ const slides: Slide[] = [
   },
 ];
 
- const stats: Stat[] = [
+  const stats: Stat[] = [
     {
       icon: <Users className="w-7 h-7" />,
       label: "Population",
       value: "5.2M",
       detail: "Multicultural society",
       color: "from-teal-700 to-emerald-800",
-      bgColor: "bg-teal-50/90",
-      textColor: "text-teal-800",
+      bgColor: "bg-teal-50 dark:bg-teal-900/20",
+      textColor: "text-teal-700 dark:text-teal-300",
     },
     {
       icon: <GraduationCap className="w-7 h-7" />,
@@ -104,8 +103,8 @@ const slides: Slide[] = [
       value: "8",
       detail: "All globally ranked",
       color: "from-blue-700 to-indigo-800",
-      bgColor: "bg-blue-50/90",
-      textColor: "text-blue-800",
+      bgColor: "bg-blue-50 dark:bg-blue-900/20",
+      textColor: "text-blue-700 dark:text-blue-300",
     },
     {
       icon: <Heart className="w-7 h-7" />,
@@ -113,8 +112,8 @@ const slides: Slide[] = [
       value: "Top 10",
       detail: "Safe & scenic",
       color: "from-emerald-600 to-green-700",
-      bgColor: "bg-emerald-50/90",
-      textColor: "text-emerald-800",
+      bgColor: "bg-emerald-50 dark:bg-emerald-900/20",
+      textColor: "text-emerald-700 dark:text-emerald-300",
     },
     {
       icon: <Building2 className="w-7 h-7" />,
@@ -122,8 +121,8 @@ const slides: Slide[] = [
       value: "NZ$25,000",
       detail: "Annual tuition (avg.)",
       color: "from-cyan-700 to-teal-800",
-      bgColor: "bg-cyan-50/90",
-      textColor: "text-cyan-800",
+      bgColor: "bg-cyan-50 dark:bg-cyan-900/20",
+      textColor: "text-cyan-700 dark:text-cyan-300",
     },
   ];
 
@@ -131,22 +130,22 @@ const slides: Slide[] = [
     {
       icon: <Award className="w-6 h-6" />,
       text: "Affordable world-class education",
-      color: "text-teal-700",
+      color: "text-teal-600 dark:text-teal-400",
     },
     {
       icon: <Globe className="w-6 h-6" />,
       text: "Post-study work visa up to 3 years",
-      color: "text-blue-700",
+      color: "text-blue-600 dark:text-blue-400",
     },
     {
       icon: <Star className="w-6 h-6" />,
       text: "Top 3% universities globally",
-      color: "text-indigo-700",
+      color: "text-indigo-600 dark:text-indigo-400",
     },
     {
       icon: <Sparkles className="w-6 h-6" />,
       text: "Stunning natural landscapes",
-      color: "text-green-700",
+      color: "text-green-600 dark:text-green-400",
     },
   ];
 
@@ -155,29 +154,15 @@ const slides: Slide[] = [
       if (!isAnimating) {
         setCurrentSlide((prev) => (prev + 1) % slides.length);
       }
-    }, 5000);
-    const progressTimer = setInterval(() => {
-      setProgress((prev) => {
-        const newProgress = prev + 100 / (5000 / 100);
-        if (newProgress >= 100) {
-          setCurrentSlide((prev) => (prev + 1) % slides.length);
-          return 0;
-        }
-        return newProgress;
-      });
-    }, 100);
-    return () => {
-      clearInterval(timer);
-      clearInterval(progressTimer);
-    };
+    }, 4000);
+    return () => clearInterval(timer);
   }, [isAnimating, slides.length]);
 
   const nextSlide = (): void => {
     if (!isAnimating) {
       setIsAnimating(true);
       setCurrentSlide((prev) => (prev + 1) % slides.length);
-      setProgress(0);
-      setTimeout(() => setIsAnimating(false), 800);
+      setTimeout(() => setIsAnimating(false), 600);
     }
   };
 
@@ -185,8 +170,7 @@ const slides: Slide[] = [
     if (!isAnimating) {
       setIsAnimating(true);
       setCurrentSlide((prev) => (prev - 1 + slides.length) % slides.length);
-      setProgress(0);
-      setTimeout(() => setIsAnimating(false), 800);
+      setTimeout(() => setIsAnimating(false), 600);
     }
   };
 
@@ -194,187 +178,143 @@ const slides: Slide[] = [
     if (!isAnimating && index !== currentSlide) {
       setIsAnimating(true);
       setCurrentSlide(index);
-      setProgress(0);
-      setTimeout(() => setIsAnimating(false), 800);
+      setTimeout(() => setIsAnimating(false), 600);
     }
   };
 
   return (
-    <div className="relative min-h-screen bg-gray-50 overflow-hidden">
-      <style>
-        {`
-          @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap');
-          .gradient-text {
-            background-clip: text;
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-          }
-          .animate-slide-in {
-            animation: slideIn 1s cubic-bezier(0.4, 0, 0.2, 1) forwards;
-          }
-          @keyframes slideIn {
-            from { transform: translateY(20px); opacity: 0; }
-            to { transform: translateY(0); opacity: 1; }
-          }
-          .animate-scale-pulse {
-            animation: scalePulse 2s ease-in-out infinite;
-          }
-          @keyframes scalePulse {
-            0%, 100% { transform: scale(1); }
-            50% { transform: scale(1.05); }
-          }
-          .custom-wave path {
-            transition: all 0.3s ease-in-out;
-          }
-          .hover\\:glow:hover {
-            box-shadow: 0 0 20px rgba(20, 184, 166, 0.3);
-          }
-          .progress-bar {
-            transition: width 5s linear;
-          }
-        `}
-      </style>
-
-      {/* Enhanced Decorative Background */}
+    <div className="relative min-h-screen bg-white dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300 overflow-hidden">
       <div className="absolute inset-0">
-        <div className="absolute top-20 left-10 w-96 h-96 bg-teal-200/30 rounded-full blur-3xl animate-pulse"></div>
-        <div className="absolute bottom-40 right-10 w-80 h-80 bg-emerald-200/30 rounded-full blur-3xl animate-pulse delay-700"></div>
-        <div className="absolute top-1/2 left-1/3 w-64 h-64 bg-blue-200/20 rounded-full blur-3xl animate-pulse delay-300"></div>
+        <div className="absolute top-20 left-10 w-72 h-72 bg-blue-100/60 dark:bg-blue-900/20 rounded-full blur-3xl animate-pulse"></div>
+        <div className="absolute bottom-32 right-16 w-96 h-96 bg-indigo-100/40 dark:bg-indigo-900/20 rounded-full blur-3xl animate-pulse delay-1000"></div>
+        <div className="absolute top-1/2 left-1/3 w-64 h-64 bg-purple-100/30 dark:bg-purple-900/20 rounded-full blur-3xl animate-pulse delay-500"></div>
       </div>
 
-      {/* New Zealand Flag Accent */}
-      <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-blue-900 via-red-700 to-blue-900 shadow-lg"></div>
+      <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-red-600 via-white to-blue-600 shadow-sm"></div>
 
-      <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-12 pt-24 pb-24">
-        <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center min-h-screen">
-          {/* Left Content */}
-          <div className="space-y-10 order-2 lg:order-1">
-            {/* Header with Flag */}
+      <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-20">
+        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center min-h-screen">
+          <div className="space-y-8 order-2 lg:order-1">
             <div className="space-y-6">
-              <div className="flex items-center space-x-4 animate-slide-in">
-                <div className="flex items-center space-x-3 bg-teal-100/70 px-5 py-2 rounded-full shadow-sm">
-                  <MapPin className="w-6 h-6 text-teal-700 animate-pulse" />
-                  <span className="text-sm font-semibold text-teal-800 tracking-wider uppercase">
+              <div className="flex items-center space-x-3">
+                <div className="flex items-center space-x-2 bg-teal-50 dark:bg-teal-900/20 px-4 py-2 rounded-full">
+                  <MapPin className="w-5 h-5 text-teal-600 dark:text-teal-400 animate-bounce" />
+                  <span className="text-sm font-bold text-teal-700 dark:text-teal-300 tracking-wide uppercase">
                     Study Abroad
                   </span>
                 </div>
-                <div className="text-4xl animate-bounce">🇳🇿</div>
+                <div className="text-3xl animate-bounce">🇳🇿</div>
               </div>
 
               <div className="space-y-4">
-                <h1 className="text-5xl sm:text-6xl lg:text-7xl font-extrabold leading-tight">
-                  <span className="gradient-text bg-gradient-to-r from-teal-700 via-blue-800 to-emerald-700">
+                <h1 className="text-5xl sm:text-6xl lg:text-7xl font-black leading-tight">
+                  <span className="bg-gradient-to-r from-teal-600 via-blue-700 to-blue-700 bg-clip-text text-transparent">
                     New Zealand
                   </span>
-                  <span className="ml-3 text-3xl">🇳🇿</span>
                 </h1>
-                <p className="text-2xl lg:text-3xl font-semibold text-gray-900 leading-tight">
-                  Where Nature Meets
-                  <span className="gradient-text bg-gradient-to-r from-teal-700 to-emerald-700">
+                <p className="text-2xl lg:text-3xl font-bold text-gray-800 dark:text-gray-200 leading-tight">
+                  World-Class Education in
+                  <span className="text-transparent bg-gradient-to-r from-teal-600 to-blue-600 bg-clip-text">
                     {" "}
-                    Excellence
+                    Nature's Playground
                   </span>
                 </p>
               </div>
             </div>
 
-            {/* Description */}
-            <div className="space-y-6 animate-slide-in" style={{ animationDelay: "0.2s" }}>
-              <p className="text-lg text-gray-700 leading-relaxed font-medium max-w-lg">
+            <div className="space-y-6">
+              <p className="text-lg text-gray-700 dark:text-gray-300 leading-relaxed font-medium">
                 Join{" "}
-                <span className="font-semibold text-teal-700">
-                  20,000+ international students
+                <span className="font-bold text-teal-600 dark:text-teal-400">
+                  100,000+ international students
                 </span>{" "}
-                in New Zealand’s globally renowned universities. Immerse yourself in cutting-edge education, breathtaking landscapes, and a vibrant, inclusive culture.
+                in New Zealand's globally recognized universities. Experience high-quality
+                education, post-study work opportunities, and an unparalleled
+                quality of life surrounded by breathtaking landscapes.
               </p>
 
-              {/* Action Buttons */}
-              <div className="flex flex-col sm:flex-row gap-5">
-                <button className="group relative overflow-hidden bg-gradient-to-r from-teal-700 to-blue-800 hover:from-teal-800 hover:to-blue-900 text-white px-10 py-4 rounded-xl font-semibold text-lg transition-all duration-500 transform hover:scale-105 hover:shadow-2xl hover:glow shadow-xl">
-                  <span className="relative z-10 flex items-center justify-center space-x-3">
-                    <span>Begin Your Adventure</span>
-                    <Sparkles className="w-6 h-6 animate-pulse" />
+              <div className="flex flex-col sm:flex-row gap-4">
+                <button className="group relative overflow-hidden bg-gradient-to-r from-teal-600 to-blue-700 hover:from-teal-700 hover:to-blue-800 text-white px-8 py-4 rounded-2xl font-bold text-lg transition-all duration-300 transform hover:scale-105 hover:shadow-xl shadow-lg">
+                  <span className="relative z-10 flex items-center justify-center space-x-2">
+                    <span>Start Your Journey</span>
+                    <Sparkles className="w-5 h-5" />
                   </span>
-                  <div className="absolute inset-0 bg-white/30 transform -skew-x-12 -translate-x-full group Ascendancy group-hover:translate-x-full transition-transform duration-700"></div>
+                  <div className="absolute inset-0 bg-white/20 transform -skew-x-12 -translate-x-full group-hover:translate-x-full transition-transform duration-700"></div>
                 </button>
-                <button className="border-2 border-gray-300 hover:border-teal-600 text-gray-900 hover:text-teal-700 px-10 py-4 rounded-xl font-semibold text-lg transition-all duration-500 hover:bg-teal-100/50 hover:shadow-lg transform hover:scale-105">
-                  Request Brochure
+                <button className="border-2 border-gray-300 dark:border-gray-700 hover:border-teal-500 text-gray-800 dark:text-gray-200 hover:text-teal-600 dark:hover:text-teal-400 px-8 py-4 rounded-2xl font-bold text-lg transition-all duration-300 hover:bg-teal-50 dark:hover:bg-gray-800 hover:shadow-lg transform hover:scale-105">
+                  Download Brochure
                 </button>
               </div>
             </div>
 
-            {/* Features Grid */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 animate-slide-in" style={{ animationDelay: "0.4s" }}>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {features.map((feature, index) => (
                 <div
                   key={index}
-                  className="group flex items-center space-x-4 bg-white border border-gray-200 hover:border-teal-400 rounded-xl p-5 hover:shadow-xl transition-all duration-500 transform hover:scale-105 hover:glow"
+                  className="group flex items-center space-x-4 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 hover:border-teal-300 dark:hover:border-teal-500 rounded-2xl p-4 hover:shadow-lg transition-all duration-300 transform hover:scale-105"
                 >
                   <div
-                    className={`p-3 bg-gradient-to-br from-teal-100 to-blue-100 rounded-lg ${feature.color} group-hover:scale-110 transition-transform duration-300`}
+                    className={`p-3 bg-gradient-to-br from-blue-50 dark:from-blue-900/20 to-indigo-50 dark:to-indigo-900/20 rounded-xl ${feature.color} group-hover:scale-110 transition-transform duration-300`}
                   >
                     {feature.icon}
                   </div>
-                  <span className="text-sm font-semibold text-gray-800 group-hover:text-gray-900">
+                  <span className="text-sm font-semibold text-gray-700 dark:text-gray-300 group-hover:text-gray-900 dark:group-hover:text-white">
                     {feature.text}
                   </span>
                 </div>
               ))}
             </div>
 
-            {/* Quick Stats */}
-            <div className="grid grid-cols-2 gap-6 animate-slide-in" style={{ animationDelay: "0.6s" }}>
-              <div className="bg-gradient-to-r from-teal-700 to-blue-800 text-white rounded-xl p-6 shadow-xl hover:shadow-2xl transition-all duration-500 hover:scale-105 hover:glow">
-                <div className="flex items-center space-x-3 mb-3">
-                  <Star className="w-7 h-7" />
-                  <span className="text-3xl font-extrabold">Top 3%</span>
+            <div className="grid grid-cols-2 gap-6">
+              <div className="bg-gradient-to-r from-teal-600 to-blue-700 text-white rounded-2xl p-6 shadow-lg">
+                <div className="flex items-center space-x-3 mb-2">
+                  <Star className="w-6 h-6" />
+                  <span className="text-3xl font-black">3rd</span>
                 </div>
                 <p className="text-sm font-semibold opacity-90">
-                  Universities in Global Rankings
+                  Safest country in the world
                 </p>
               </div>
-              <div className="bg-gradient-to-r from-emerald-700 to-teal-800 text-white rounded-xl p-6 shadow-xl hover:shadow-2xl transition-all duration-500 hover:scale-105 hover:glow">
-                <div className="flex items-center space-x-3 mb-3">
-                  <Award className="w-7 h-7" />
-                  <span className="text-3xl font-extrabold">NZ$25K</span>
+              <div className="bg-gradient-to-r from-green-600 to-teal-700 text-white rounded-2xl p-6 shadow-lg">
+                <div className="flex items-center space-x-3 mb-2">
+                  <Award className="w-6 h-6" />
+                  <span className="text-3xl font-black">3 Years</span>
                 </div>
                 <p className="text-sm font-semibold opacity-90">
-                  Average Annual Tuition
+                  Post-study work visa
                 </p>
               </div>
             </div>
           </div>
 
-          {/* Right Content - Slider & Stats */}
-          <div className="space-y-10 order-1 lg:order-2">
-            {/* University Slider */}
-            <div className="relative rounded-2xl overflow-hidden shadow-2xl group bg-white border border-gray-200 hover:border-teal-400 transition-all duration-500 hover:glow">
-              <div className="relative h-80 lg:h-[28rem]">
+          <div className="space-y-8 order-1 lg:order-2">
+            <div className="relative rounded-3xl overflow-hidden shadow-2xl group bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700">
+              <div className="relative h-80 lg:h-96">
                 {slides.map((slide, index) => (
                   <div
                     key={index}
-                    className={`absolute inset-0 transition-all duration-1000 ease-in-out ${
+                    className={`absolute inset-0 transition-all duration-700 ${
                       index === currentSlide
                         ? "opacity-100 scale-100"
-                        : "opacity-0 scale-105"
+                        : "opacity-0 scale-110"
                     }`}
                   >
                     <img
                       src={slide.image}
                       alt={slide.title}
-                      className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+                      loading="lazy"
+                      className="w-full h-full object-cover"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent"></div>
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
 
-                    {/* University Info Overlay */}
                     <div className="absolute bottom-0 left-0 right-0 p-6 text-white">
                       <div className="space-y-3">
                         <div className="flex items-center space-x-2">
-                          <span className="bg-teal-700 text-white px-4 py-1.5 rounded-full text-sm font-semibold shadow-sm">
+                          <span className="bg-teal-600 text-white px-3 py-1 rounded-full text-xs font-bold">
                             {slide.ranking}
                           </span>
                         </div>
-                        <h3 className="text-2xl lg:text-3xl font-extrabold">
+                        <h3 className="text-2xl lg:text-3xl font-black">
                           {slide.title}
                         </h3>
                         <p className="text-base text-gray-200 font-medium">
@@ -382,13 +322,13 @@ const slides: Slide[] = [
                         </p>
                         <div className="flex items-center justify-between text-sm">
                           <div className="flex items-center space-x-2">
-                            <MapPin className="w-5 h-5 text-teal-400 animate-pulse" />
+                            <MapPin className="w-4 h-4 text-teal-400" />
                             <span className="font-semibold">
                               {slide.location}
                             </span>
                           </div>
                           <div className="flex items-center space-x-2">
-                            <Users className="w-5 h-5 text-emerald-400 animate-pulse" />
+                            <Users className="w-4 h-4 text-green-400" />
                             <span className="font-semibold">
                               {slide.students}
                             </span>
@@ -400,68 +340,57 @@ const slides: Slide[] = [
                 ))}
               </div>
 
-              {/* Navigation Controls */}
               <button
                 onClick={prevSlide}
-                className="absolute left-4 top-1/2 transform -translate-y-1/2 bg-white/95 hover:bg-white text-gray-900 p-3 rounded-full shadow-xl transition-all duration-500 opacity-0 group-hover:opacity-100 hover:scale-110 hover:glow"
+                aria-label="Previous slide"
+                className="absolute left-4 top-1/2 transform -translate-y-1/2 bg-white/90 hover:bg-white text-gray-800 p-3 rounded-full shadow-lg transition-all duration-300 opacity-0 group-hover:opacity-100 hover:scale-110"
               >
-                <ChevronLeft className="w-6 h-6" />
+                <ChevronLeft className="w-5 h-5" />
               </button>
               <button
                 onClick={nextSlide}
-                className="absolute right-4 top-1/2 transform -translate-y-1/2 bg-white/95 hover:bg-white text-gray-900 p-3 rounded-full shadow-xl transition-all duration-500 opacity-0 group-hover:opacity-100 hover:scale-110 hover:glow"
+                aria-label="Next slide"
+                className="absolute right-4 top-1/2 transform -translate-y-1/2 bg-white/90 hover:bg-white text-gray-800 p-3 rounded-full shadow-lg transition-all duration-300 opacity-0 group-hover:opacity-100 hover:scale-110"
               >
-                <ChevronRight className="w-6 h-6" />
+                <ChevronRight className="w-5 h-5" />
               </button>
 
-              {/* Progress Bar */}
-              <div className="absolute bottom-4 left-0 right-0 px-6">
-                <div className="w-full bg-white/30 rounded-full h-2 overflow-hidden">
-                  <div
-                    className="bg-teal-600 h-full progress-bar"
-                    style={{ width: `${progress}%` }}
-                  ></div>
-                </div>
-              </div>
-
-              {/* Progress Dots */}
-              <div className="absolute bottom-12 left-1/2 transform -translate-x-1/2 flex space-x-2">
+              <div className="absolute bottom-4 left-1/2 transform -translate-x-1/2 flex space-x-2">
                 {slides.map((_, index) => (
                   <button
                     key={index}
                     onClick={() => goToSlide(index)}
-                    className={`transition-all duration-500 rounded-full ${
+                    className={`transition-all duration-300 rounded-full ${
                       index === currentSlide
-                        ? "bg-teal-600 w-10 h-3"
-                        : "bg-white/70 hover:bg-white/90 w-3 h-3"
+                        ? "bg-teal-500 w-8 h-3"
+                        : "bg-white/60 hover:bg-white/80 w-3 h-3"
                     }`}
                   />
                 ))}
               </div>
             </div>
 
-            {/* Stats Grid */}
-            <div className="grid grid-cols-2 gap-5">
+            <div className="grid grid-cols-2 gap-4">
               {stats.map((stat, index) => (
                 <div
                   key={index}
-                  className={`group ${stat.bgColor} border border-gray-200 hover:border-teal-400 rounded-xl p-6 transition-all duration-500 transform hover:scale-105 hover:shadow-xl hover:glow cursor-pointer`}
+                  className={`group ${stat.bgColor} border border-gray-200 dark:border-gray-700 hover:border-gray-300 dark:hover:border-gray-600 rounded-2xl p-6 transition-all duration-500 transform hover:scale-105 hover:shadow-xl cursor-pointer`}
                 >
                   <div className="flex items-center space-x-3 mb-4">
                     <div
-                      className={`p-3 bg-gradient-to-r ${stat.color} rounded-lg text-white group-hover:scale-110 transition-transform duration-300`}
+                      className={`p-3 bg-gradient-to-r ${stat.color} rounded-xl text-white group-hover:scale-110 transition-transform duration-300`}
                     >
                       {stat.icon}
                     </div>
                   </div>
                   <div className="space-y-1">
-                    <p className={`text-sm font-semibold ${stat.textColor}`}>
+                    <p className={`text-sm font-bold ${stat.textColor}`}>
                       {stat.label}
                     </p>
-                    <p className="text-2xl lg:text-3xl font-extrabold text-gray-900">
+                    <p className="text-2xl lg:text-3xl font-black text-gray-900 dark:text-white">
                       {stat.value}
                     </p>
-                    <p className="text-xs text-gray-600 font-medium">
+                    <p className="text-xs text-gray-600 dark:text-gray-400 font-medium">
                       {stat.detail}
                     </p>
                   </div>
@@ -469,21 +398,22 @@ const slides: Slide[] = [
               ))}
             </div>
 
-            {/* Additional CTA Card */}
-            <div className="bg-gradient-to-r from-teal-700 to-blue-800 text-white rounded-xl p-6 shadow-2xl hover:shadow-2xl transition-all duration-500 hover:scale-105 hover:glow">
+            <div className="bg-gradient-to-r from-teal-600 to-blue-700 text-white rounded-2xl p-6 shadow-xl">
               <div className="flex items-start space-x-4">
-                <div className="p-3 bg-white/20 rounded-lg">
-                  <Globe className="w-7 h-7 animate-spin-slow" />
+                <div className="p-3 bg-white/20 rounded-xl">
+                  <Globe className="w-6 h-6" />
                 </div>
                 <div className="flex-1">
-                  <h3 className="text-xl font-extrabold mb-2">
-                    Shape Your Global Future
+                  <h3 className="text-xl font-bold mb-2">
+                    Ready for Your Kiwi Adventure?
                   </h3>
                   <p className="text-sm opacity-90 mb-4">
-                    Join thousands of successful graduates from New Zealand’s prestigious institutions. Your path to academic and professional excellence begins here.
+                    Join thousands of international students enjoying New Zealand's 
+                    world-class education and incredible lifestyle. Your journey to 
+                    academic and personal growth starts here.
                   </p>
-                  <button className="bg-white text-teal-800 px-6 py-2 rounded-lg font-semibold text-sm hover:bg-gray-100 transition-colors duration-500 hover:shadow-lg">
-                    Start Now
+                  <button className="bg-white text-teal-700 px-6 py-2 rounded-xl font-bold text-sm hover:bg-gray-100 transition-colors duration-300">
+                    Get Started Today
                   </button>
                 </div>
               </div>
@@ -492,36 +422,34 @@ const slides: Slide[] = [
         </div>
       </div>
 
-      {/* Floating Particles */}
       <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute top-1/5 left-1/5 w-3 h-3 bg-teal-500/30 rounded-full animate-ping delay-200"></div>
-        <div className="absolute top-3/5 right-1/5 w-2 h-2 bg-blue-500/30 rounded-full animate-ping delay-1000"></div>
-        <div className="absolute bottom-1/4 left-3/5 w-4 h-4 bg-emerald-500/30 rounded-full animate-ping delay-500"></div>
+        <div className="absolute top-1/4 left-1/4 w-2 h-2 bg-blue-400/40 rounded-full animate-ping"></div>
+        <div className="absolute top-3/4 right-1/4 w-1 h-1 bg-indigo-400/40 rounded-full animate-ping delay-1000"></div>
+        <div className="absolute bottom-1/3 left-3/4 w-3 h-3 bg-purple-400/30 rounded-full animate-ping delay-500"></div>
       </div>
 
-      {/* Enhanced Bottom Wave */}
       <div className="absolute bottom-0 left-0 right-0">
         <svg
           viewBox="0 0 1200 120"
           preserveAspectRatio="none"
-          className="relative block w-full h-24"
+          className="relative block w-full h-20"
         >
           <path
             d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z"
-            opacity=".3"
+            opacity=".25"
             fill="currentColor"
-            className="text-teal-200 custom-wave"
+            className="text-blue-100 dark:text-blue-900/30"
           ></path>
           <path
             d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z"
             opacity=".5"
             fill="currentColor"
-            className="text-blue-100 custom-wave"
+            className="text-blue-50 dark:text-blue-900/20"
           ></path>
           <path
             d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z"
             fill="currentColor"
-            className="text-gray-100 custom-wave"
+            className="text-gray-50 dark:text-gray-900"
           ></path>
         </svg>
       </div>
@@ -529,4 +457,4 @@ const slides: Slide[] = [
   );
 };
 
-export default HeroSection;
+export default NewZealandHeroSection;
