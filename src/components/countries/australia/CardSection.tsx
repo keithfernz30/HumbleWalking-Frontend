@@ -18,8 +18,8 @@ const AustraliaStudyGuide = () => {
       icon: <Globe className="w-5 h-5" />,
       content: (
         <div className="space-y-6">
-          <div className="bg-gray-50 p-4 rounded-lg">
-            <h4 className="font-semibold text-gray-800 mb-3">
+          <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg">
+            <h4 className="font-semibold text-gray-800 dark:text-white mb-3">
                 IELTS Requirements
             </h4>
             <div className="space-y-2">
@@ -43,8 +43,8 @@ const AustraliaStudyGuide = () => {
 
 
 
-            <div className="bg-gray-50 p-4 rounded-lg">
-                <h4 className="font-semibold text-gray-800 mb-3">
+            <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg">
+                <h4 className="font-semibold text-gray-800 dark:text-white mb-3">
                     TOEFL Requirements
                 </h4>
                 <div className="space-y-2">
@@ -95,8 +95,8 @@ const AustraliaStudyGuide = () => {
       content: (
         <div className="space-y-6">
           <div className="grid md:grid-cols-2 gap-4">
-          <div className="bg-gray-50 p-4 rounded-lg">
-            <h4 className="font-semibold text-gray-800 mb-3">
+          <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg">
+            <h4 className="font-semibold text-gray-800 dark:text-white mb-3">
                 Short-term Study (Visitor Visa - Subclass 600)
             </h4>
             <ul className="space-y-2 text-sm">
@@ -121,8 +121,8 @@ const AustraliaStudyGuide = () => {
 
 
 
-            <div className="bg-gray-50 p-4 rounded-lg">
-                <h4 className="font-semibold text-gray-800 mb-3">
+            <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg">
+                <h4 className="font-semibold text-gray-800 dark:text-white mb-3">
                     Long-term Study (Student Visa - Subclass 500)
                 </h4>
                 <ul className="space-y-2 text-sm">
@@ -177,8 +177,8 @@ const AustraliaStudyGuide = () => {
       content: (
         <div className="space-y-6">
           <div className="grid md:grid-cols-2 gap-4">
-          <div className="bg-gray-50 p-4 rounded-lg">
-            <h4 className="font-semibold text-gray-800 mb-3">
+          <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg">
+            <h4 className="font-semibold text-gray-800 dark:text-white mb-3">
                 On-Campus Accommodation 
             </h4>
             <ul className="space-y-2 text-sm">
@@ -204,8 +204,8 @@ const AustraliaStudyGuide = () => {
 
 
 
-          <div className="bg-gray-50 p-4 rounded-lg">
-            <h4 className="font-semibold text-gray-800 mb-3">Off-Campus Accommodation</h4>
+          <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg">
+            <h4 className="font-semibold text-gray-800 dark:text-white mb-3">Off-Campus Accommodation</h4>
             <ul className="space-y-2 text-sm">
                 <li>
                 <span className="font-medium">Shared Apartments:</span> 
@@ -240,7 +240,7 @@ const AustraliaStudyGuide = () => {
                 <li>On-campus accommodation is limited and competitive—apply early</li>
                 <li>Check if rent includes electricity, water, internet, and furnishings</li>
                 <li>Homestays offer a cultural exchange and may include meals and utilities</li>
-                <li>Off-campus rentals often require a bond (security deposit) and at least 2–4 weeks’ notice to vacate</li>
+                <li>Off-campus rentals often require a bond (security deposit) and at least 2–4 weeks' notice to vacate</li>
             </ul>
           </div>
 
@@ -254,8 +254,8 @@ const AustraliaStudyGuide = () => {
       icon: <Users className="w-5 h-5" />,
       content: (
         <div className="space-y-6">
-          <div className="bg-gray-50 p-4 rounded-lg">
-            <h4 className="font-semibold text-gray-800 mb-3">
+          <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg">
+            <h4 className="font-semibold text-gray-800 dark:text-white mb-3">
                 Post-Study Work Visa Options 
             </h4>
             <div className="space-y-3">
@@ -272,7 +272,7 @@ const AustraliaStudyGuide = () => {
                     Post-Study Work Stream
                 </h5>
                 <p className="text-sm text-purple-700">
-                    For recent graduates of CRICOS-registered courses. Bachelor’s (2 years), Master’s (2–3 years), and Doctoral degrees (4 years) are eligible.
+                    For recent graduates of CRICOS-registered courses. Bachelor's (2 years), Master's (2–3 years), and Doctoral degrees (4 years) are eligible.
                 </p>
                 </div>
                 <div className="border-l-4 border-green-400 pl-3">
@@ -373,10 +373,10 @@ const AustraliaStudyGuide = () => {
                 1
                 </div>
                 <div>
-                <h5 className="font-semibold text-gray-800">
+                <h5 className="font-semibold text-gray-800 dark:text-white">
                     Check Visa Conditions
                 </h5>
-                <p className="text-gray-600 text-sm">
+                <p className="text-gray-600 dark:text-gray-400 text-sm">
                     Ensure your student visa allows work rights and internships. Most subclass 500 visa holders can work up to 48 hours per fortnight during study periods.
                 </p>
                 </div>
@@ -387,10 +387,10 @@ const AustraliaStudyGuide = () => {
                 2
                 </div>
                 <div>
-                <h5 className="font-semibold text-gray-800">
+                <h5 className="font-semibold text-gray-800 dark:text-white">
                     Get University Approval
                 </h5>
-                <p className="text-gray-600 text-sm">
+                <p className="text-gray-600 dark:text-gray-400 text-sm">
                     Coordinate with your university's career services or academic department if the internship is part of a course (Work Integrated Learning).
                 </p>
                 </div>
@@ -401,10 +401,10 @@ const AustraliaStudyGuide = () => {
                 3
                 </div>
                 <div>
-                <h5 className="font-semibold text-gray-800">
+                <h5 className="font-semibold text-gray-800 dark:text-white">
                     Understand Fair Work Rules
                 </h5>
-                <p className="text-gray-600 text-sm">
+                <p className="text-gray-600 dark:text-gray-400 text-sm">
                     Unpaid internships must be legally compliant under Fair Work Australia guidelines. Paid internships must follow minimum wage and labor regulations.
                 </p>
                 </div>
@@ -415,10 +415,10 @@ const AustraliaStudyGuide = () => {
                 4
                 </div>
                 <div>
-                <h5 className="font-semibold text-gray-800">
+                <h5 className="font-semibold text-gray-800 dark:text-white">
                     Prepare Required Documents
                 </h5>
-                <p className="text-gray-600 text-sm">
+                <p className="text-gray-600 dark:text-gray-400 text-sm">
                     Collect an official internship offer letter including position details, duration, location, and remuneration terms if applicable.
                 </p>
                 </div>
@@ -429,10 +429,10 @@ const AustraliaStudyGuide = () => {
                 5
                 </div>
                 <div>
-                <h5 className="font-semibold text-gray-800">
+                <h5 className="font-semibold text-gray-800 dark:text-white">
                     Submit Reports (If Needed)
                 </h5>
-                <p className="text-gray-600 text-sm">
+                <p className="text-gray-600 dark:text-gray-400 text-sm">
                     If your internship is credit-based, your university may require a final evaluation, report, or reflection to fulfill course requirements.
                 </p>
                 </div>
@@ -503,7 +503,7 @@ const AustraliaStudyGuide = () => {
           <div className="overflow-x-auto">
   <table className="w-full border-collapse border border-gray-300">
     <thead>
-      <tr className="bg-gray-100">
+      <tr className="bg-gray-100 dark:bg-gray-800">
         <th className="border border-gray-300 px-4 py-2 text-left">Date</th>
         <th className="border border-gray-300 px-4 py-2 text-left">English Name</th>
         <th className="border border-gray-300 px-4 py-2 text-left">Local Name</th>
@@ -545,7 +545,7 @@ const AustraliaStudyGuide = () => {
         {
           date: "Moveable (typically June)",
           english: "King's Birthday",
-          local: "King’s Birthday",
+          local: "King's Birthday",
           remarks: "Date varies by state",
         },
         {
@@ -563,7 +563,7 @@ const AustraliaStudyGuide = () => {
       ].map((holiday, index) => (
         <tr
           key={index}
-          className={index % 2 === 0 ? "bg-gray-50" : "bg-white"}
+          className={index % 2 === 0 ? "bg-gray-50 dark:bg-gray-800" : "bg-white dark:bg-gray-900"}
         >
           <td className="border border-gray-300 px-4 py-2 text-sm">
             {holiday.date}
@@ -574,7 +574,7 @@ const AustraliaStudyGuide = () => {
           <td className="border border-gray-300 px-4 py-2 text-sm font-italic">
             {holiday.local}
           </td>
-          <td className="border border-gray-300 px-4 py-2 text-sm text-gray-600">
+          <td className="border border-gray-300 px-4 py-2 text-sm text-gray-600 dark:text-gray-300">
             {holiday.remarks}
           </td>
         </tr>
@@ -591,12 +591,12 @@ const AustraliaStudyGuide = () => {
   ];
 
   return (
-    <div className="max-w-6xl mx-auto p-6 bg-white">
+    <div className="max-w-6xl mx-auto p-6 bg-white dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300">
       <div className="text-center mb-8">
-        <h1 className="text-3xl font-bold text-gray-800 mb-2">
+        <h1 className="text-3xl font-bold text-gray-800 dark:text-white mb-2">
           Complete Guide to Studying & Working in Australia
         </h1>
-        <p className="text-gray-600">
+        <p className="text-gray-600 dark:text-gray-300">
           Everything you need to know about language requirements, visas,
           accommodation, and more
         </p>
@@ -605,8 +605,8 @@ const AustraliaStudyGuide = () => {
       <div className="grid lg:grid-cols-4 gap-6">
         {/* Navigation Sidebar */}
         <div className="lg:col-span-1">
-          <div className="bg-gray-50 rounded-lg p-4 sticky top-6">
-            <h3 className="font-semibold text-gray-800 mb-4">
+          <div className="bg-gray-50 dark:bg-gray-800 rounded-lg p-4 sticky top-6">
+            <h3 className="font-semibold text-gray-800 dark:text-white mb-4">
               Quick Navigation
             </h3>
             <nav className="space-y-2">
@@ -617,7 +617,7 @@ const AustraliaStudyGuide = () => {
                   className={`w-full flex items-center space-x-3 px-3 py-2 rounded-lg text-left transition-colors ${
                     activeSection === section.id
                       ? "bg-blue-500 text-white"
-                      : "text-gray-700 hover:bg-gray-200"
+                      : "text-gray-700 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-700"
                   }`}
                 >
                   {section.icon}
@@ -630,16 +630,16 @@ const AustraliaStudyGuide = () => {
 
         {/* Main Content */}
         <div className="lg:col-span-3">
-          <div className="bg-white border border-gray-200 rounded-lg shadow-sm">
+          <div className="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg shadow-sm">
             {sections.map((section) => (
               <div
                 key={section.id}
                 className={activeSection === section.id ? "block" : "hidden"}
               >
-                <div className="border-b border-gray-200 px-6 py-4">
+                <div className="border-b border-gray-200 dark:border-gray-700 px-6 py-4">
                   <div className="flex items-center space-x-3">
                     <div className="text-blue-500">{section.icon}</div>
-                    <h2 className="text-2xl font-bold text-gray-800">
+                    <h2 className="text-2xl font-bold text-gray-800 dark:text-white">
                       {section.title}
                     </h2>
                   </div>
@@ -652,9 +652,9 @@ const AustraliaStudyGuide = () => {
       </div>
 
       <div className="mt-8 text-center">
-        <div className="bg-gray-50 rounded-lg p-6">
-          <h3 className="font-semibold text-gray-800 mb-2">Important Note</h3>
-          <p className="text-gray-600 text-sm">
+        <div className="bg-gray-50 dark:bg-gray-800 rounded-lg p-6">
+          <h3 className="font-semibold text-gray-800 dark:text-white mb-2">Important Note</h3>
+          <p className="text-gray-600 dark:text-gray-300 text-sm">
             Always verify requirements with official university websites and
             Australia government sources, as policies and requirements can change.
             This guide provides general information based on current data.
