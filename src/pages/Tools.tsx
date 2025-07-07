@@ -8,6 +8,7 @@ import CountryComp from "../components/tools/CountryComp";
 import Quiz from "../components/Quiz";
 import { useState } from "react";
 import OwlScrollIndicator from "../components/OwlScrollIndicator";
+import { useRef} from "react";
 import {
   Calculator,
   HelpCircle,
@@ -55,53 +56,53 @@ const tools: Array<{
   popular?: boolean;
   comingSoon?: boolean;
 }> = [
-  {
-    id: "gpa",
-    icon: <Calculator className="w-8 h-8" />,
-    title: "GPA Calculator",
-    description:
-      "Calculate your GPA accurately with our advanced calculator that supports multiple grading systems.",
-    color: "from-blue-500 to-cyan-500",
-    features: [
-      "Multiple grading systems",
-      "Semester tracking",
-      "Export results",
-    ],
-    popular: true,
-  },
-  {
-    id: "quiz",
-    icon: <HelpCircle className="w-8 h-8" />,
-    title: "Study Destination Quiz",
-    description:
-      "Discover your ideal study destination based on your preferences, budget, and academic background.",
-    color: "from-purple-500 to-pink-500",
-    features: [
-      "Personalized results",
-      "Country matching",
-      "University suggestions",
-    ],
+    {
+      id: "gpa",
+      icon: <Calculator className="w-8 h-8" />,
+      title: "GPA Calculator",
+      description:
+        "Calculate your GPA accurately with our advanced calculator that supports multiple grading systems.",
+      color: "from-blue-500 to-cyan-500",
+      features: [
+        "Multiple grading systems",
+        "Semester tracking",
+        "Export results",
+      ],
+      popular: true,
+    },
+    {
+      id: "quiz",
+      icon: <HelpCircle className="w-8 h-8" />,
+      title: "Study Destination Quiz",
+      description:
+        "Discover your ideal study destination based on your preferences, budget, and academic background.",
+      color: "from-purple-500 to-pink-500",
+      features: [
+        "Personalized results",
+        "Country matching",
+        "University suggestions",
+      ],
 
-  },
-  {
-    id: "Callback",
-    icon: <Phone className="w-8 h-8" />,
-    title: "Request Callback",
-    description:
-      "Schedule a free consultation with our expert counselors to discuss your study abroad plans.",
-    color: "from-green-500 to-emerald-500",
-    features: ["Free consultation", "Expert guidance", "24/7 support"],
-  },
-  {
-    id: "country",
-    icon: <MapPin className="w-8 h-8" />,
-    title: "Country Comparison",
-    description:
-      "Compare study destinations side-by-side to make informed decisions about your education.",
-    color: "from-orange-500 to-red-500",
-    features: ["Side-by-side comparison", "Cost analysis", "Visa requirements"],
-  },
-];
+    },
+    {
+      id: "Callback",
+      icon: <Phone className="w-8 h-8" />,
+      title: "Request Callback",
+      description:
+        "Schedule a free consultation with our expert counselors to discuss your study abroad plans.",
+      color: "from-green-500 to-emerald-500",
+      features: ["Free consultation", "Expert guidance", "24/7 support"],
+    },
+    {
+      id: "country",
+      icon: <MapPin className="w-8 h-8" />,
+      title: "Country Comparison",
+      description:
+        "Compare study destinations side-by-side to make informed decisions about your education.",
+      color: "from-orange-500 to-red-500",
+      features: ["Side-by-side comparison", "Cost analysis", "Visa requirements"],
+    },
+  ];
 
 // Success metrics
 const metrics = [
@@ -136,6 +137,11 @@ const StudyQuiz = () => (
 
 const Tools = () => {
   const [activeTool, setActiveTool] = useState<string | null>(null);
+  const toolsSectionRef = useRef<HTMLDivElement>(null);
+
+  const scrollToTools = () => {
+    toolsSectionRef.current?.scrollIntoView({ behavior: "smooth" });
+  };
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-50 dark:from-gray-900 dark:via-gray-800 dark:to-gray-900">
@@ -212,9 +218,11 @@ const Tools = () => {
                   </div>
                 ))}
               </motion.div>
-
               <motion.div className="flex flex-wrap gap-4" variants={fadeInUp}>
-                <button className="group relative overflow-hidden bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-8 py-4 rounded-full font-semibold shadow-lg shadow-blue-500/25 transition-all duration-300 hover:shadow-xl hover:shadow-blue-500/40 hover:scale-105">
+                <button
+                  onClick={scrollToTools}
+                  className="group relative overflow-hidden bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-8 py-4 rounded-full font-semibold shadow-lg shadow-blue-500/25 transition-all duration-300 hover:shadow-xl hover:shadow-blue-500/40 hover:scale-105"
+                >
                   <span className="relative z-10 flex items-center">
                     Get Started
                     <ArrowRight className="ml-2 w-5 h-5 transition-transform group-hover:translate-x-1" />
@@ -256,7 +264,7 @@ const Tools = () => {
       </section>
 
       {/* Tools Grid */}
-      <section className="py-20">
+      <section className="py-20" ref={toolsSectionRef}>
         <div className="container mx-auto px-4 lg:px-8">
           <motion.div
             className="text-center mb-16"
@@ -296,11 +304,10 @@ const Tools = () => {
                 }
               >
                 <div
-                  className={`relative bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm rounded-2xl p-6 shadow-lg border border-gray-200/50 dark:border-gray-700/50 group-hover:shadow-xl transition-all duration-300 ${
-                    activeTool === tool.id
+                  className={`relative bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm rounded-2xl p-6 shadow-lg border border-gray-200/50 dark:border-gray-700/50 group-hover:shadow-xl transition-all duration-300 ${activeTool === tool.id
                       ? "ring-2 ring-blue-500 shadow-blue-500/25"
                       : ""
-                  }`}
+                    }`}
                 >
                   {/* Popular Badge */}
                   {tool.popular && (
@@ -346,20 +353,18 @@ const Tools = () => {
 
                   <div className="mt-6 flex items-center justify-between">
                     <span
-                      className={`text-sm font-semibold ${
-                        activeTool === tool.id
+                      className={`text-sm font-semibold ${activeTool === tool.id
                           ? "text-blue-600 dark:text-blue-400"
                           : "text-gray-500 dark:text-gray-400"
-                      }`}
+                        }`}
                     >
                       {activeTool === tool.id ? "Active" : "Click to use"}
                     </span>
                     <ArrowRight
-                      className={`w-5 h-5 transition-all duration-300 ${
-                        activeTool === tool.id
+                      className={`w-5 h-5 transition-all duration-300 ${activeTool === tool.id
                           ? "text-blue-600 dark:text-blue-400 translate-x-1"
                           : "text-gray-400 group-hover:translate-x-1"
-                      }`}
+                        }`}
                     />
                   </div>
                 </div>
