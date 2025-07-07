@@ -15,10 +15,8 @@ interface Section {
   content: React.ReactNode;
 }
 
-
-const SouthKoreaStudyGuide = () => {
-
-const [activeSection, setActiveSection] = useState<string>("language");
+const FranceStudyGuide = () => {
+  const [activeSection, setActiveSection] = useState<string>("language");
 
   const sections: Section[] = [
     {
@@ -27,8 +25,8 @@ const [activeSection, setActiveSection] = useState<string>("language");
       icon: <Globe className="w-5 h-5" />,
       content: (
         <div className="space-y-6">
-          <div className="bg-gray-50 p-4 rounded-lg">
-            <h4 className="font-semibold text-gray-800 mb-3">
+          <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg">
+            <h4 className="font-semibold text-gray-800 dark:text-white mb-3">
               IELTS Requirements
             </h4>
             <div className="space-y-2">
@@ -48,8 +46,8 @@ const [activeSection, setActiveSection] = useState<string>("language");
             </div>
           </div>
 
-          <div className="bg-gray-50 p-4 rounded-lg">
-            <h4 className="font-semibold text-gray-800 mb-3">
+          <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg">
+            <h4 className="font-semibold text-gray-800 dark:text-white mb-3">
               TOEFL Requirements
             </h4>
             <div className="space-y-2">
@@ -74,8 +72,8 @@ const [activeSection, setActiveSection] = useState<string>("language");
       content: (
         <div className="space-y-6">
           <div className="grid md:grid-cols-2 gap-4">
-            <div className="bg-gray-50 p-4 rounded-lg">
-              <h4 className="font-semibold text-gray-800 mb-3">
+            <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg">
+              <h4 className="font-semibold text-gray-800 dark:text-white mb-3">
                 Short-stay Visa (C-3)
               </h4>
               <ul className="space-y-2 text-sm">
@@ -95,8 +93,8 @@ const [activeSection, setActiveSection] = useState<string>("language");
               </ul>
             </div>
 
-            <div className="bg-gray-50 p-4 rounded-lg">
-              <h4 className="font-semibold text-gray-800 mb-3">
+            <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg">
+              <h4 className="font-semibold text-gray-800 dark:text-white mb-3">
                 Long-stay Visa (D-2)
               </h4>
               <ul className="space-y-2 text-sm">
@@ -146,8 +144,8 @@ const [activeSection, setActiveSection] = useState<string>("language");
       content: (
         <div className="space-y-6">
           <div className="grid md:grid-cols-2 gap-4">
-            <div className="bg-gray-50 p-4 rounded-lg">
-              <h4 className="font-semibold text-gray-800 mb-3">
+            <div className="bg-gray-50 p-4 dark:bg-gray-800 rounded-lg">
+              <h4 className="font-semibold text-gray-800 dark:text-white mb-3">
                 On-Campus (DORMITORIES)
               </h4>
               <ul className="space-y-2 text-sm">
@@ -168,8 +166,8 @@ const [activeSection, setActiveSection] = useState<string>("language");
               </ul>
             </div>
 
-            <div className="bg-gray-50 p-4 rounded-lg">
-              <h4 className="font-semibold text-gray-800 mb-3">Off-Campus</h4>
+            <div className="bg-gray-50 p-4 dark:bg-gray-800 rounded-lg">
+              <h4 className="font-semibold text-gray-800 dark:text-white mb-3">Off-Campus</h4>
               <ul className="space-y-2 text-sm">
                 <li>
                   <span className="font-medium">Shared Flats/Goshiwon:</span> Cheaper
@@ -295,10 +293,10 @@ const [activeSection, setActiveSection] = useState<string>("language");
                 1
               </div>
               <div>
-                <h5 className="font-semibold text-gray-800">
+                <h5 className="font-semibold text-gray-800 dark:text-white">
                   Confirm the Details
                 </h5>
-                <p className="text-gray-600 text-sm">
+                <p className="text-gray-600 text-sm dark:text-gray-400">
                   Make sure the start date, duration, role, and payment terms (paid or unpaid) are clearly defined.
                 </p>
               </div>
@@ -309,11 +307,11 @@ const [activeSection, setActiveSection] = useState<string>("language");
                 2
               </div>
               <div>
-                <h5 className="font-semibold text-gray-800">
+                <h5 className="font-semibold text-gray-800 dark:text-white">
                   Talk to Your University
                 </h5>
-                <p className="text-gray-600 text-sm">
-                  Your university will help provide the internship agreement and assist with applying for any necessary approvals 
+                <p className="text-gray-600 text-sm dark:text-gray-400">
+                  Your university will help provide the internship agreement and assist with applying for any necessary approvals
                 </p>
               </div>
             </div>
@@ -323,10 +321,10 @@ const [activeSection, setActiveSection] = useState<string>("language");
                 3
               </div>
               <div>
-                <h5 className="font-semibold text-gray-800">
+                <h5 className="font-semibold text-gray-800 dark:text-white">
                   Follow Korean Regualtions
                 </h5>
-                <p className="text-gray-600 text-sm">
+                <p className="text-gray-600 text-sm dark:text-gray-400">
                   For paid internships, immigration approval is required. 
                   Unpaid or for-credit internships through your university generally do not need separate approval.
                 </p>
@@ -338,10 +336,10 @@ const [activeSection, setActiveSection] = useState<string>("language");
                 4
               </div>
               <div>
-                <h5 className="font-semibold text-gray-800">
+                <h5 className="font-semibold text-gray-800 dark:text-white">
                   Get the Signatures
                 </h5>
-                <p className="text-gray-600 text-sm">
+                <p className="text-gray-600 text-sm dark:text-gray-400">
                   You, your university, and the company must all sign the internship agreement before you begin.
                 </p>
               </div>
@@ -368,7 +366,7 @@ const [activeSection, setActiveSection] = useState<string>("language");
           <div className="overflow-x-auto">
             <table className="w-full border-collapse border border-gray-300">
               <thead>
-                <tr className="bg-gray-100">
+                <tr className="bg-gray-100 dark:bg-gray-800">
                   <th className="border border-gray-300 px-4 py-2 text-left">
                     Date
                   </th>
@@ -457,16 +455,16 @@ const [activeSection, setActiveSection] = useState<string>("language");
                     key={index}
                     className={index % 2 === 0 ? "bg-gray-50" : "bg-white"}
                   >
-                    <td className="border border-gray-300 px-4 py-2 text-sm">
+                    <td className="border border-gray-300 px-4 py-2 text-sm dark:bg-gray-800">
                       {holiday.date}
                     </td>
-                    <td className="border border-gray-300 px-4 py-2 text-sm font-medium">
+                    <td className="border border-gray-300 px-4 py-2 text-sm font-medium dark:bg-gray-800">
                       {holiday.english}
                     </td>
-                    <td className="border border-gray-300 px-4 py-2 text-sm font-italic">
+                    <td className="border border-gray-300 px-4 py-2 text-sm font-italic dark:bg-gray-800">
                       {holiday.local}
                     </td>
-                    <td className="border border-gray-300 px-4 py-2 text-sm text-gray-600">
+                    <td className="border border-gray-300 px-4 py-2 text-sm text-black-600 dark:bg-gray-800 dark:text-white-300">
                       {holiday.remarks}
                     </td>
                   </tr>
@@ -479,13 +477,13 @@ const [activeSection, setActiveSection] = useState<string>("language");
     },
   ];
 
-  return (
-    <div className="max-w-6xl mx-auto p-6 bg-white">
+ return (
+    <div className="max-w-6xl mx-auto p-6 bg-white dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300">
       <div className="text-center mb-8">
-        <h1 className="text-3xl font-bold text-gray-800 mb-2">
+        <h1 className="text-3xl font-bold text-gray-800 dark:text-white mb-2">
           Complete Guide to Studying & Working in South Korea
         </h1>
-        <p className="text-gray-600">
+        <p className="text-gray-600 dark:text-gray-300">
           Everything you need to know about language requirements, visas,
           accommodation, and more
         </p>
@@ -494,8 +492,8 @@ const [activeSection, setActiveSection] = useState<string>("language");
       <div className="grid lg:grid-cols-4 gap-6">
         {/* Navigation Sidebar */}
         <div className="lg:col-span-1">
-          <div className="bg-gray-50 rounded-lg p-4 sticky top-6">
-            <h3 className="font-semibold text-gray-800 mb-4">
+          <div className="bg-gray-50 dark:bg-gray-800 rounded-lg p-4 sticky top-6">
+            <h3 className="font-semibold text-gray-800 dark:text-white mb-4">
               Quick Navigation
             </h3>
             <nav className="space-y-2">
@@ -506,7 +504,7 @@ const [activeSection, setActiveSection] = useState<string>("language");
                   className={`w-full flex items-center space-x-3 px-3 py-2 rounded-lg text-left transition-colors ${
                     activeSection === section.id
                       ? "bg-blue-500 text-white"
-                      : "text-gray-700 hover:bg-gray-200"
+                      : "text-gray-700 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-700"
                   }`}
                 >
                   {section.icon}
@@ -519,16 +517,16 @@ const [activeSection, setActiveSection] = useState<string>("language");
 
         {/* Main Content */}
         <div className="lg:col-span-3">
-          <div className="bg-white border border-gray-200 rounded-lg shadow-sm">
+          <div className="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg shadow-sm">
             {sections.map((section) => (
               <div
                 key={section.id}
                 className={activeSection === section.id ? "block" : "hidden"}
               >
-                <div className="border-b border-gray-200 px-6 py-4">
+                <div className="border-b border-gray-200 dark:border-gray-700 px-6 py-4">
                   <div className="flex items-center space-x-3">
                     <div className="text-blue-500">{section.icon}</div>
-                    <h2 className="text-2xl font-bold text-gray-800">
+                    <h2 className="text-2xl font-bold text-gray-800 dark:text-white">
                       {section.title}
                     </h2>
                   </div>
@@ -541,9 +539,9 @@ const [activeSection, setActiveSection] = useState<string>("language");
       </div>
 
       <div className="mt-8 text-center">
-        <div className="bg-gray-50 rounded-lg p-6">
-          <h3 className="font-semibold text-gray-800 mb-2">Important Note</h3>
-          <p className="text-gray-600 text-sm">
+        <div className="bg-gray-50 dark:bg-gray-800 rounded-lg p-6">
+          <h3 className="font-semibold text-gray-800 dark:text-white mb-2">Important Note</h3>
+          <p className="text-gray-600 dark:text-gray-300 text-sm">
             Always verify requirements with official university websites and
             South Korea government sources, as policies and requirements can change.
             This guide provides general information based on current data.
@@ -554,6 +552,4 @@ const [activeSection, setActiveSection] = useState<string>("language");
   );
 };
 
-
-export default SouthKoreaStudyGuide;
-
+export default FranceStudyGuide;
