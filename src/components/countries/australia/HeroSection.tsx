@@ -61,7 +61,7 @@ const HeroSection: React.FC = () => {
       image:
         "https://keystoneacademic-res.cloudinary.com/image/upload/c_fill,w_1920,h_636,g_auto/dpr_auto/f_auto/q_auto/v1/element/18/181958_181668_Main_Quadrangle_University_of_Sydney_1.jpg",
       title: "University of Sydney",
-      subtitle: "Australia’s oldest university • Founded in 1850",
+      subtitle: "Australia's oldest university • Founded in 1850",
       location: "Sydney",
       students: "70,000+ students",
       ranking: "Top 40 globally",
@@ -202,12 +202,12 @@ const goToSlide = (index: number) => {
 
 
  return (
-    <div className="relative min-h-screen bg-white overflow-hidden">
+    <div className="relative min-h-screen bg-white dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300 overflow-hidden">
       {/* Decorative Background Elements */}
       <div className="absolute inset-0">
-        <div className="absolute top-20 left-10 w-72 h-72 bg-blue-200/60 rounded-full blur-3xl animate-pulse"></div>
-        <div className="absolute bottom-32 right-16 w-96 h-96 bg-red-100/40 rounded-full blur-3xl animate-pulse delay-1000"></div>
-        <div className="absolute top-1/2 left-1/3 w-64 h-64 bg-yellow-100/30 rounded-full blur-3xl animate-pulse delay-500"></div>
+        <div className="absolute top-20 left-10 w-72 h-72 bg-blue-200/60 dark:bg-blue-900/20 rounded-full blur-3xl animate-pulse"></div>
+        <div className="absolute bottom-32 right-16 w-96 h-96 bg-red-100/40 dark:bg-red-900/20 rounded-full blur-3xl animate-pulse delay-1000"></div>
+        <div className="absolute top-1/2 left-1/3 w-64 h-64 bg-yellow-100/30 dark:bg-yellow-900/20 rounded-full blur-3xl animate-pulse delay-500"></div>
       </div>
 
       {/* Australia Flag Accent */}
@@ -236,7 +236,7 @@ const goToSlide = (index: number) => {
                     Australia
                   </span>
                 </h1>
-                <p className="text-2xl lg:text-3xl font-bold text-gray-800 leading-tight">
+                <p className="text-2xl lg:text-3xl font-bold text-gray-800 dark:text-gray-200 leading-tight">
                   Where Excellence Meets
                   <span className="text-transparent bg-gradient-to-r from-red-600 to-yellow-600 bg-clip-text">
                     {" "}
@@ -248,7 +248,7 @@ const goToSlide = (index: number) => {
 
             {/* Description */}
             <div className="space-y-6">
-              <p className="text-lg text-gray-700 leading-relaxed font-medium">
+              <p className="text-lg text-gray-700 dark:text-gray-400 leading-relaxed font-medium">
                 Join{" "}
                 <span className="font-bold text-blue-900">
                   40,000+ international students
@@ -266,7 +266,7 @@ const goToSlide = (index: number) => {
                   </span>
                   <div className="absolute inset-0 bg-white/20 transform -skew-x-12 -translate-x-full group-hover:translate-x-full transition-transform duration-700"></div>
                 </button>
-                <button className="border-2 border-gray-300 hover:border-blue-900 text-gray-800 hover:text-blue-900 px-8 py-4 rounded-2xl font-bold text-lg transition-all duration-300 hover:bg-blue-50 hover:shadow-lg transform hover:scale-105">
+                <button className="border-2 border-gray-300 hover:border-blue-900 text-gray-800 hover:text-blue-900 px-8 py-4 rounded-2xl font-bold text-lg transition-all duration-300 hover:bg-blue-50 hover:shadow-lg transform hover:scale-105 dark:text-white dark:hover:text-blue-400 dark:hover:bg-gray-800">
                   Download Brochure
                 </button>
               </div>
@@ -277,14 +277,14 @@ const goToSlide = (index: number) => {
               {features.map((feature, idx) => (
                 <div
                   key={idx}
-                  className="group flex items-center space-x-4 bg-white border border-gray-200 hover:border-blue-900 rounded-2xl p-4 hover:shadow-lg transition-all duration-300 transform hover:scale-105"
+                  className="group flex items-center space-x-4 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 hover:border-blue-900 dark:hover:border-blue-400 rounded-2xl p-4 hover:shadow-lg transition-all duration-300 transform hover:scale-105"
                 >
                   <div
-                    className={`p-3 bg-gradient-to-br from-blue-50 to-red-50 rounded-xl ${feature.color} group-hover:scale-110 transition-transform duration-300`}
+                    className={`p-3 bg-gradient-to-br from-blue-50 to-red-50 dark:from-blue-900/20 dark:to-red-900/20 rounded-xl ${feature.color} group-hover:scale-110 transition-transform duration-300`}
                   >
                     {feature.icon}
                   </div>
-                  <span className="text-sm font-semibold text-gray-700 group-hover:text-gray-900">
+                  <span className="text-sm font-semibold text-gray-700 dark:text-gray-300 group-hover:text-gray-900 dark:group-hover:text-white">
                     {feature.text}
                   </span>
                 </div>
@@ -317,7 +317,7 @@ const goToSlide = (index: number) => {
           {/* Right Content - Slider & Stats */}
           <div className="space-y-8 order-1 lg:order-2">
             {/* University Slider */}
-            <div className="relative rounded-3xl overflow-hidden shadow-2xl group bg-white border border-gray-200">
+            <div className="relative rounded-3xl overflow-hidden shadow-2xl group bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700">
               <div className="relative h-80 lg:h-96">
                 {slides.map((slide, idx) => (
                   <div
@@ -378,16 +378,16 @@ const goToSlide = (index: number) => {
             {/* Stats Grid */}
             <div className="grid grid-cols-2 gap-4">
               {stats.map((stat, idx) => (
-                <div key={idx} className={`group ${stat.bgColor} border border-gray-200 hover:border-gray-300 rounded-2xl p-6 transition-all duration-500 transform hover:scale-105 hover:shadow-xl cursor-pointer`}>
+                <div key={idx} className={`group ${stat.bgColor} dark:bg-gray-800 border border-gray-200 dark:border-gray-700 hover:border-gray-300 dark:hover:border-gray-600 rounded-2xl p-6 transition-all duration-500 transform hover:scale-105 hover:shadow-xl cursor-pointer`}>
                   <div className="flex items-center space-x-3 mb-4">
                     <div className={`p-3 bg-gradient-to-r ${stat.color} rounded-xl text-white group-hover:scale-110 transition-transform duration-300`}>
                       {stat.icon}
                     </div>
                   </div>
                   <div className="space-y-1">
-                    <p className={`text-sm font-bold ${stat.textColor}`}>{stat.label}</p>
-                    <p className="text-2xl lg:text-3xl font-black text-gray-900">{stat.value}</p>
-                    <p className="text-xs text-gray-600 font-medium">{stat.detail}</p>
+                    <p className={`text-sm font-bold ${stat.textColor} dark:text-gray-300`}>{stat.label}</p>
+                    <p className="text-2xl lg:text-3xl font-black text-gray-900 dark:text-white">{stat.value}</p>
+                    <p className="text-xs text-gray-600 dark:text-gray-400 font-medium">{stat.detail}</p>
                   </div>
                 </div>
               ))}
