@@ -11,7 +11,7 @@ function Quiz() {
   };
 
   return (
-    <div className="h-full w-screen bg-gradient-to-l from-gray-200 via-blue-100 to-stone-100">
+    <div className="h-full w-30 bg-gradient-to-l from-gray-200 via-blue-100 to-stone-100">
       <section className="flex flex-col items-center justify-center min-h-[80vh] px-4">
         <div className="bg-white bg-opacity-80 rounded-xl shadow-lg p-8 max-w-xl w-full text-center border border-gray-300 text-justify">
           <h1 className="text-4xl font-bold mb-4 text-blue-900 cursor-pointer hover:text-sky-700">
@@ -45,7 +45,7 @@ function Quiz() {
           </div>
         </div>
       </section>
-      <Footer />
+      
     </div>
   );
 }
