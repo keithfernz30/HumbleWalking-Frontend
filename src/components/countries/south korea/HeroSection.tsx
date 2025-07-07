@@ -47,7 +47,7 @@ const HeroSection: React.FC = () => {
       image:
         "https://en.snu.ac.kr/webdata/eng/gallery/thumb/3aazf10z25bza2fzc93z253za81zf38z4dcza21z8b.jpg",
       title: "Seoul National University",
-      subtitle: "South Korea’s top national university, known for academic excellence.",
+      subtitle: "South Korea's top national university, known for academic excellence.",
       location: "Seoul,Seoul Special City",
       students: "28,000 students",
       ranking: "#1 Seoul National University (SNU) in South Korea",
@@ -83,10 +83,10 @@ const HeroSection: React.FC = () => {
       image:
         "https://www.hanyang.ac.kr/image/journal/article?img_id=13383129&t=1749688674017",
       title: "Hanyang University",
-      subtitle: "Renowned for engineering and industry ties.",
-      location: "Seoul,Seoul Special City",
+      subtitle: "Renowned for engineering and industry ties.",
+      location: "Seoul,Seoul Special City",
       students: "4,500 students",
-      ranking: "#5 Hanyang University of Korea",
+      ranking: "#5 Hanyang University of Korea",
     },
   ];
 
@@ -137,7 +137,7 @@ const HeroSection: React.FC = () => {
     },
     {
       icon: <Globe className="w-5 h-5" />,
-      text: "Global tech hub with vibrant city life and rich culture",
+      text: "Global tech hub with vibrant city life and rich culture",
       color: "text-indigo-600",
     },
     {
@@ -147,7 +147,7 @@ const HeroSection: React.FC = () => {
     },
     {
       icon: <Sparkles className="w-5 h-5" />,
-      text: "Fuel Your Ambitions in a Country Where Learning Meets Lifestyle.",
+      text: "Fuel Your Ambitions in a Country Where Learning Meets Lifestyle.",
       color: "text-pink-600",
     },
   ];
@@ -187,16 +187,50 @@ const HeroSection: React.FC = () => {
 
   
   return (
-    <div className="relative min-h-screen bg-white overflow-hidden">
+    <div className="relative min-h-screen bg-white dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300 overflow-hidden">
       {/* Decorative Background Elements */}
       <div className="absolute inset-0">
-        <div className="absolute top-20 left-10 w-72 h-72 bg-blue-100/60 rounded-full blur-3xl animate-pulse"></div>
-        <div className="absolute bottom-32 right-16 w-96 h-96 bg-indigo-100/40 rounded-full blur-3xl animate-pulse delay-1000"></div>
-        <div className="absolute top-1/2 left-1/3 w-64 h-64 bg-purple-100/30 rounded-full blur-3xl animate-pulse delay-500"></div>
+        <div className="absolute top-20 left-10 w-72 h-72 bg-blue-100/60 dark:bg-blue-900/20 rounded-full blur-3xl animate-pulse"></div>
+        <div className="absolute bottom-32 right-16 w-96 h-96 bg-indigo-100/40 dark:bg-indigo-900/20 rounded-full blur-3xl animate-pulse delay-1000"></div>
+        <div className="absolute top-1/2 left-1/3 w-64 h-64 bg-purple-100/30 dark:bg-purple-900/20 rounded-full blur-3xl animate-pulse delay-500"></div>
       </div>
 
       {/* France Flag Accent */}
       <div className="absolute top-0 left-0 w-full h-0.5 bg-gradient-to-r from-blue-600 via-white to-red-600 shadow-sm"></div>
+
+      {/* Floating Particles */}
+      <div className="absolute inset-0 pointer-events-none">
+        <div className="absolute top-1/4 left-1/4 w-2 h-2 bg-blue-400/40 rounded-full animate-ping"></div>
+        <div className="absolute top-3/4 right-1/4 w-1 h-1 bg-indigo-400/40 rounded-full animate-ping delay-1000"></div>
+        <div className="absolute bottom-1/3 left-3/4 w-3 h-3 bg-purple-400/30 rounded-full animate-ping delay-500"></div>
+      </div>
+
+      {/* Bottom Decorative Wave */}
+      <div className="absolute bottom-0 left-0 right-0">
+        <svg
+          viewBox="0 0 1200 120"
+          preserveAspectRatio="none"
+          className="relative block w-full h-20"
+        >
+          <path
+            d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z"
+            opacity=".25"
+            fill="currentColor"
+            className="text-blue-100"
+          ></path>
+          <path
+            d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z"
+            opacity=".5"
+            fill="currentColor"
+            className="text-blue-50"
+          ></path>
+          <path
+            d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z"
+            fill="currentColor"
+            className="text-gray-50"
+          ></path>
+        </svg>
+      </div>
 
       <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-20">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center min-h-screen">
@@ -220,7 +254,7 @@ const HeroSection: React.FC = () => {
                     South Korea
                   </span>
                 </h1>
-                <p className="text-2xl lg:text-3xl font-bold text-gray-800 leading-tight">
+                <p className="text-2xl lg:text-3xl font-bold text-gray-800 dark:text-gray-200 leading-tight">
                   Where Tradition empowers
                   <span className="text-transparent bg-gradient-to-r from-red-600 to-blue-600 bg-clip-text">
                     {" "}
@@ -232,19 +266,16 @@ const HeroSection: React.FC = () => {
 
             {/* Description */}
             <div className="space-y-6">
-              <p className="text-lg text-gray-700 leading-relaxed font-medium">
+              <p className="text-lg text-gray-700 dark:text-gray-400 leading-relaxed font-medium">
                 Join{" "}
                 <span className="font-bold text-blue-600">
                   25,000+ international students
                 </span>{" "}
-                in South Korea’s top-ranked universities.
+                in South Korea's top-ranked universities.
                 Experience world-class education blending advanced research, 
                 high-tech campuses, and a deep-rooted cultural heritage. 
                 Discover a unique academic environment that thrives on innovation, global collaboration, 
-                and unmatched quality of life in the heart of East Asia.
-                  280,000+ international students
-                
-                
+                and unmatched quality of life in the heart of East Asia.
               </p>
 
               {/* Action Buttons */}
@@ -256,7 +287,7 @@ const HeroSection: React.FC = () => {
                   </span>
                   <div className="absolute inset-0 bg-white/20 transform -skew-x-12 -translate-x-full group-hover:translate-x-full transition-transform duration-700"></div>
                 </button>
-                <button className="border-2 border-gray-300 hover:border-blue-500 text-gray-800 hover:text-blue-600 px-8 py-4 rounded-2xl font-bold text-lg transition-all duration-300 hover:bg-blue-50 hover:shadow-lg transform hover:scale-105">
+                <button className="border-2 border-gray-300 hover:border-blue-500 text-gray-800 hover:text-blue-600 px-8 py-4 rounded-2xl font-bold text-lg transition-all duration-300 hover:bg-blue-50 hover:shadow-lg transform hover:scale-105 dark:text-white dark:hover:text-blue-400 dark:hover:bg-gray-800">
                   Download Brochure
                 </button>
               </div>
@@ -267,14 +298,14 @@ const HeroSection: React.FC = () => {
               {features.map((feature, index) => (
                 <div
                   key={index}
-                  className="group flex items-center space-x-4 bg-white border border-gray-200 hover:border-blue-300 rounded-2xl p-4 hover:shadow-lg transition-all duration-300 transform hover:scale-105"
+                  className="group flex items-center space-x-4 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 hover:border-blue-300 dark:hover:border-blue-400 rounded-2xl p-4 hover:shadow-lg transition-all duration-300 transform hover:scale-105"
                 >
                   <div
-                    className={`p-3 bg-gradient-to-br from-blue-50 to-indigo-50 rounded-xl ${feature.color} group-hover:scale-110 transition-transform duration-300`}
+                    className={`p-3 bg-gradient-to-br from-blue-50 to-indigo-50 dark:from-blue-900/20 dark:to-indigo-900/20 rounded-xl ${feature.color} group-hover:scale-110 transition-transform duration-300`}
                   >
                     {feature.icon}
                   </div>
-                  <span className="text-sm font-semibold text-gray-700 group-hover:text-gray-900">
+                  <span className="text-sm font-semibold text-gray-700 dark:text-gray-300 group-hover:text-gray-900 dark:group-hover:text-white">
                     {feature.text}
                   </span>
                 </div>
@@ -286,15 +317,10 @@ const HeroSection: React.FC = () => {
               <div className="bg-gradient-to-r from-blue-600 to-indigo-700 text-white rounded-2xl p-6 shadow-lg">
                 <div className="flex items-center space-x-3 mb-2">
                   <Star className="w-6 h-6" />
-                  <span className="text-3xl font-black">10th</span>
-                </div>
-                <p className="text-sm font-semibold opacity-90">
-                  Technology and Innovation education.
                   <span className="text-3xl font-black">4th</span>
-                </p> 
                 </div>
                 <p className="text-sm font-semibold opacity-90">
-                  Most Popular Study Destination
+                  Technology and Innovation education.
                 </p>
               </div>
               <div className="bg-gradient-to-r from-emerald-600 to-teal-700 text-white rounded-2xl p-6 shadow-lg">
@@ -312,7 +338,7 @@ const HeroSection: React.FC = () => {
           {/* Right Content - Slider & Stats */}
           <div className="space-y-8 order-1 lg:order-2">
             {/* University Slider */}
-            <div className="relative rounded-3xl overflow-hidden shadow-2xl group bg-white border border-gray-200">
+            <div className="relative rounded-3xl overflow-hidden shadow-2xl group bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700">
               <div className="relative h-80 lg:h-96">
                 {slides.map((slide, index) => (
                   <div
@@ -399,7 +425,7 @@ const HeroSection: React.FC = () => {
               {stats.map((stat, index) => (
                 <div
                   key={index}
-                  className={`group ${stat.bgColor} border border-gray-200 hover:border-gray-300 rounded-2xl p-6 transition-all duration-500 transform hover:scale-105 hover:shadow-xl cursor-pointer`}
+                  className={`group ${stat.bgColor} dark:bg-gray-800 border border-gray-200 dark:border-gray-700 hover:border-gray-300 dark:hover:border-gray-600 rounded-2xl p-6 transition-all duration-500 transform hover:scale-105 hover:shadow-xl cursor-pointer`}
                 >
                   <div className="flex items-center space-x-3 mb-4">
                     <div
@@ -409,52 +435,19 @@ const HeroSection: React.FC = () => {
                     </div>
                   </div>
                   <div className="space-y-1">
-                    <p className={`text-sm font-bold ${stat.textColor}`}>
+                    <p className={`text-sm font-bold ${stat.textColor} dark:text-gray-300`}>
                       {stat.label}
                     </p>
-                    <p className="text-2xl lg:text-3xl font-black text-gray-900">
+                    <p className="text-2xl lg:text-3xl font-black text-gray-900 dark:text-white">
                       {stat.value}
                     </p>
-                    <p className="text-xs text-gray-600 font-medium">
+                    <p className="text-xs text-gray-600 dark:text-gray-400 font-medium">
                       {stat.detail}
                     </p>
                   </div>
                 </div>
               ))}
             </div>
-            {/* Floating Particles */}
-      <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute top-1/4 left-1/4 w-2 h-2 bg-blue-400/40 rounded-full animate-ping"></div>
-        <div className="absolute top-3/4 right-1/4 w-1 h-1 bg-indigo-400/40 rounded-full animate-ping delay-1000"></div>
-        <div className="absolute bottom-1/3 left-3/4 w-3 h-3 bg-purple-400/30 rounded-full animate-ping delay-500"></div>
-      </div>
-
-      {/* Bottom Decorative Wave */}
-      <div className="absolute bottom-0 left-0 right-0">
-        <svg
-          viewBox="0 0 1200 120"
-          preserveAspectRatio="none"
-          className="relative block w-full h-20"
-        >
-          <path
-            d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z"
-            opacity=".25"
-            fill="currentColor"
-            className="text-blue-100"
-          ></path>
-          <path
-            d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z"
-            opacity=".5"
-            fill="currentColor"
-            className="text-blue-50"
-          ></path>
-          <path
-            d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z"
-            fill="currentColor"
-            className="text-gray-50"
-          ></path>
-        </svg>
-      </div>
 
             {/* Additional CTA Card */}
             <div className="bg-gradient-to-r from-blue-600 to-purple-700 text-white rounded-2xl p-6 shadow-xl">
@@ -480,9 +473,8 @@ const HeroSection: React.FC = () => {
           </div>
         </div>
       </div>
-      
-  )
-    
+    </div>
+  );
+};
 
-}
 export default HeroSection;
