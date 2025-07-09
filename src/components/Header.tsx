@@ -78,7 +78,11 @@ const Header = () => {
           </Link>
 
           {/* Desktop Navigation with enhanced styling */}
+ jai_dev
           <nav className="hidden lg:flex items-center space-x-6 xl:space-x-8">
+
+          <nav className="hidden lg:flex items-center space-x-4 xl:space-x-10">
+ master
             {renderNavLinks()}
 
             {/* Enhanced Join Community Dropdown */}
