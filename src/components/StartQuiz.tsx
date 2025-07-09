@@ -1,11 +1,9 @@
 import * as React from "react";
 import { motion } from "framer-motion"; // Import framer-motion
 import { Button } from "./ui/button_quiz";
-import { ProgressBar } from "./ui/progress-bar_quiz";
 import { QuizSummary } from "./QuizSummary";
 import Header from "./Header";
 import Footer from "./Footer";
-import { toast } from "sonner";
 import ContactPage from "./ContactPage_quiz";
 
 const PEXELS_API_KEY =
@@ -185,7 +183,7 @@ const questions = [
 function StartQuiz() {
   const [currentQuestionIndex, setCurrentQuestionIndex] = React.useState(0);
   const [answers, setAnswers] = React.useState<Record<number, string>>({});
-  const [imageUrl, setImageUrl] = React.useState<string | null>(null);
+  const [, setImageUrl] = React.useState<string | null>(null);
   const [showSummary, setShowSummary] = React.useState(false);
   const [showContact, setShowContact] = React.useState(false);
   const [contactDetails, setContactDetails] = React.useState<
@@ -220,17 +218,6 @@ function StartQuiz() {
     fetchImage();
   }, [currentQuestionIndex]);
 
-  const handleAnswer = (answer: string) => {
-    const updatedAnswers = { ...answers, [currentQuestionIndex]: answer };
-    setAnswers(updatedAnswers);
-    if (currentQuestionIndex < questions.length - 1) {
-      setCurrentQuestionIndex(currentQuestionIndex + 1);
-    } else {
-      toast.success("Quiz submitted!");
-      setShowContact(true);
-      localStorage.removeItem("quizState");
-    }
-  };
 
   const handleRestart = () => {
     setCurrentQuestionIndex(0);
@@ -240,22 +227,12 @@ function StartQuiz() {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
-  const handlePrevious = () => {
-    if (currentQuestionIndex > 0) {
-      setCurrentQuestionIndex(currentQuestionIndex - 1);
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    }
-  };
-
-  const handleSkip = () => {
-    const updatedAnswers = { ...answers, [currentQuestionIndex]: "" };
-    setAnswers(updatedAnswers);
+  const handleAnswer = (answer: string) => {
+    setAnswers((prev) => ({ ...prev, [currentQuestionIndex]: answer }));
     if (currentQuestionIndex < questions.length - 1) {
-      setCurrentQuestionIndex(currentQuestionIndex + 1);
+      setCurrentQuestionIndex((prev) => prev + 1);
     } else {
-      toast.success("Quiz submitted!");
       setShowContact(true);
-      localStorage.removeItem("quizState");
     }
   };
 
@@ -267,7 +244,7 @@ function StartQuiz() {
 
   if (showContact) {
     return (
-      <div className="min-h-screen flex items-center justify-center bg-gradient-to-l from-gray-200 via-blue-100 to-stone-100">
+      <div className="min-h-screen flex items-center justify-center bg-gradient-to-b from-blue-700 to-purple-600">
         <div className="flex flex-1 items-center justify-center w-full h-full">
           <ContactPage
             onSubmit={(details: {
@@ -290,10 +267,10 @@ function StartQuiz() {
 
   if (showSummary) {
     return (
-      <div className="flex flex-col h-full bg-gradient-to-l from-gray-200 via-blue-100 to-stone-100 items-center justify-center">
+      <div className="flex flex-col h-full min-h-screen bg-gradient-to-b from-blue-700 to-purple-600 items-center justify-center">
         <Header />
         <motion.div
-          className="mb-7 w-[90vw] flex items-center justify-center bg-white text-gray-900 bg-gradient-to-l from-gray-200 via-blue-100 to-stone-100"
+          className="mb-7 w-[90vw] flex items-center justify-center bg-white text-gray-900 bg-opacity-90"
           initial="initial"
           animate="animate"
           exit="exit"
@@ -333,71 +310,48 @@ function StartQuiz() {
   }
 
   return (
-    <div className="h-screen align-center items-center w-screen flex items-center justify-center bg-white text-gray-900 bg-gradient-to-l from-gray-200 via-blue-100 to-stone-100">
+    <div className="min-h-screen flex items-center justify-center bg-gradient-to-b from-blue-700 to-purple-600">
       <motion.div
-        className="h-max-[97vh] bg-white bg-opacity-90 rounded-xl shadow-lg p-8 max-w-2xl w-full text-center border border-gray-300"
+        className="w-full max-w-md mx-auto bg-[#19223a] text-white rounded-2xl shadow-2xl flex flex-col justify-between min-h-[420px] p-6 sm:p-8 relative"
         initial="initial"
         animate="animate"
         exit="exit"
         variants={questionVariants}
         transition={{ duration: 0.5 }}
       >
-        {imageUrl ? (
-          <img
-            src={imageUrl}
-            alt="Random Pexels"
-            className="w-full h-[33vh] object-cover rounded mt-2 mb-2"
-            style={{ objectFit: "cover" }}
-          />
-        ) : (
-          <div className="w-full h-34 flex items-center justify-center bg-gray-100 rounded mt-2 mb-2">
-            <span className="text-gray-400 text-xs">Loading image...</span>
+        {/* Question Content */}
+        <div className="flex-1 flex flex-col justify-center">
+          <h2 className="text-2xl sm:text-3xl font-bold mb-4 text-center">
+            {questions[currentQuestionIndex].question}
+          </h2>
+          <div className="flex flex-col gap-3">
+            {questions[currentQuestionIndex].options.map((option, index) => {
+              const isSelected = answers[currentQuestionIndex] === option;
+              return (
+                <Button
+                  key={index}
+                  onClick={() => handleAnswer(option)}
+                  className={`w-full py-3 rounded-xl text-lg font-semibold transition-all duration-200
+                    ${isSelected ? "bg-blue-600 text-white" : "bg-[#22305a] text-white hover:bg-blue-700"}
+                  `}
+                >
+                  {option}
+                </Button>
+              );
+            })}
           </div>
-        )}
-        <ProgressBar
-          currentStep={currentQuestionIndex + 1}
-          totalSteps={questions.length}
-        />
-        <h2 className="text-xs font-semibold mt-1 text-center">
-          {`Question ${currentQuestionIndex + 1} of ${questions.length}`}
-        </h2>
-        <p className="mt-2 text-sm font-bold p-2 rounded shadow text-center break-words">
-          {questions[currentQuestionIndex].question}
-        </p>
-        <div className="mt-2 space-y-1 flex flex-col">
-          {questions[currentQuestionIndex].options.map((option, index) => {
-            // Fix: Only mark as selected if answer matches exactly, and answers is not undefined
-            const isSelected = answers[currentQuestionIndex] === option;
-            return (
-              <Button
-                key={index}
-                onClick={() => handleAnswer(option)}
-                className={`w-full text-xs font-medium transition-all whitespace-normal break-words py-1 ${
-                  isSelected
-                    ? "bg-blue-700 text-white border-2 border-blue-900"
-                    : "bg-white text-blue-900 border border-blue-200 hover:bg-blue-100"
-                }`}
-                style={{ wordBreak: "break-word" }}
-              >
-                {option}
-              </Button>
-            );
-          })}
         </div>
-        <div className="flex flex-row gap-2 mt-2">
-          <Button
-            onClick={handlePrevious}
-            disabled={currentQuestionIndex === 0}
-            className="bg-gray-200 text-gray-700 hover:bg-gray-300 flex-1 text-xs py-1"
-          >
-            Previous
-          </Button>
-          <Button
-            onClick={handleSkip}
-            className="bg-gray-200 text-gray-700 hover:bg-gray-300 flex-1 text-xs py-1"
-          >
-            Skip
-          </Button>
+        {/* Progress Bar & Step Indicator */}
+        <div className="absolute left-0 right-0 bottom-0 px-6 pb-4">
+          <div className="flex items-center justify-between text-sm text-blue-200 mb-1">
+            <span>{`Step ${currentQuestionIndex + 1} of ${questions.length}`}</span>
+          </div>
+          <div className="w-full h-1 bg-[#22305a] rounded-full overflow-hidden">
+            <div
+              className="h-1 bg-blue-500 rounded-full transition-all duration-300"
+              style={{ width: `${((currentQuestionIndex + 1) / questions.length) * 100}%` }}
+            />
+          </div>
         </div>
       </motion.div>
     </div>

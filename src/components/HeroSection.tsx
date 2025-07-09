@@ -96,29 +96,29 @@ const Hero = () => {
   };
 
   return (
-    <section className="relative min-h-screen flex items-start justify-center pt-[70px] pb-10 overflow-hidden">
+    <section className="relative min-h-screen flex items-start justify-center pt-16 sm:pt-20 lg:pt-[70px] pb-8 sm:pb-10 overflow-hidden">
       <div className="absolute inset-0">
         <div className="absolute inset-0 bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50 dark:from-gray-900 dark:via-blue-900/20 dark:to-purple-900/20"></div>
         <div className="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg%20width%3D%2260%22%20height%3D%2260%22%20viewBox%3D%220%200%2060%2060%22%20xmlns%3D%22http://www.w3.org/2000/svg%22%3E%3Cg%20fill%3D%22none%22%20fill-rule%3D%22evenodd%22%3E%3Cg%20fill%3D%22%236366f1%22%20fill-opacity%3D%220.05%22%3E%3Ccircle%20cx%3D%2230%22%20cy%3D%2230%22%20r%3D%222%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')] opacity-40"></div>
 
         {/* Floating orbs with parallax effect */}
-        <div className="absolute top-1/4 left-1/4 w-64 h-64 bg-gradient-to-r from-blue-400/20 to-purple-400/20 rounded-full blur-3xl animate-float"></div>
-        <div className="absolute bottom-1/4 right-1/4 w-48 h-48 bg-gradient-to-r from-purple-400/20 to-pink-400/20 rounded-full blur-3xl animate-float [animation-delay:2s]"></div>
+        <div className="absolute top-1/4 left-1/4 w-32 h-32 sm:w-48 sm:h-48 lg:w-64 lg:h-64 bg-gradient-to-r from-blue-400/20 to-purple-400/20 rounded-full blur-3xl animate-float"></div>
+        <div className="absolute bottom-1/4 right-1/4 w-24 h-24 sm:w-32 sm:h-32 lg:w-48 lg:h-48 bg-gradient-to-r from-purple-400/20 to-pink-400/20 rounded-full blur-3xl animate-float [animation-delay:2s]"></div>
       </div>
 
-      <div className="container mx-auto px-4 lg:px-8 relative z-10">
-        <div className="grid lg:grid-cols-2 gap-16 items-center">
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center">
           {/* Enhanced Content Section */}
-          <div className="max-w-2xl space-y-8">
+          <div className="max-w-2xl space-y-6 sm:space-y-8">
             {/* Advanced Animated Headline */}
-            <div className="space-y-4 pt-[60px]">
+            <div className="space-y-3 sm:space-y-4 pt-8 sm:pt-12 lg:pt-[60px]">
               <FadeInText delay={0.2}>
-                <h1 className="font-extrabold text-5xl md:text-6xl lg:text-7xl leading-tight text-gray-900 dark:text-white">
+                <h1 className="font-extrabold text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-tight text-gray-900 dark:text-white">
                   Study Abroad &{" "}
                 </h1>
               </FadeInText>
               <SlideInUp delay={0.4}>
-                <h1 className="font-extrabold text-5xl md:text-6xl lg:text-7xl leading-tight">
+                <h1 className="font-extrabold text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-tight">
                   <span className="bg-gradient-to-r from-blue-600 via-purple-600 to-indigo-600 bg-clip-text text-transparent animate-gradient">
                     Transform Your Future
                   </span>
@@ -128,7 +128,7 @@ const Hero = () => {
 
             {/* Enhanced Subheadline */}
             <FadeInText delay={0.6}>
-              <p className="text-xl md:text-2xl text-gray-600 dark:text-gray-300 font-medium leading-relaxed">
+              <p className="text-lg sm:text-xl md:text-2xl text-gray-600 dark:text-gray-300 font-medium leading-relaxed">
                 Expert guidance to secure admissions in world's top
                 universities.
                 <span className="text-blue-600 dark:text-blue-400 font-semibold">
@@ -140,7 +140,7 @@ const Hero = () => {
 
             {/* Interactive Stats Grid */}
             <SlideInUp delay={0.8}>
-              <div className="grid grid-cols-3 gap-4 py-6">
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 py-4 sm:py-6">
                 <InteractiveStatsCard
                   icon={Users}
                   number="500+"
@@ -167,25 +167,25 @@ const Hero = () => {
 
             {/* Enhanced CTA Buttons */}
             <SlideInUp delay={1.0}>
-              <div className="flex flex-col sm:flex-row gap-4">
+              <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
                 <Button
                   size="lg"
-                  className="relative font-semibold text-lg px-8 py-4 bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 group"
+                  className="relative font-semibold text-base sm:text-lg px-6 sm:px-8 py-3 sm:py-4 bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 group"
                 >
                   <Link to="/contact"
                   className="inline-flex items-center">
                     Start Your Journey
-                    <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                    <ArrowRight className="ml-2 w-4 h-4 sm:w-5 sm:h-5 group-hover:translate-x-1 transition-transform" />
                   </Link>
                 </Button>
                 <Button
                   variant="outline"
                   size="lg"
-                  className="font-semibold text-lg px-8 py-4 border-2 border-blue-200 dark:border-blue-700 hover:bg-blue-50 dark:hover:bg-blue-900/20 transition-all duration-300 group"
+                  className="font-semibold text-base sm:text-lg px-6 sm:px-8 py-3 sm:py-4 border-2 border-blue-200 dark:border-blue-700 hover:bg-blue-50 dark:hover:bg-blue-900/20 transition-all duration-300 group"
                   asChild
                 >
                   <Link to="/success-stories">
-                    <Play className="mr-2 w-5 h-5 group-hover:scale-110 transition-transform" />
+                    <Play className="mr-2 w-4 h-4 sm:w-5 sm:h-5 group-hover:scale-110 transition-transform" />
                     Watch Success Stories
                   </Link>
                 </Button>
@@ -194,47 +194,64 @@ const Hero = () => {
 
             {/* Enhanced Trust Indicators */}
             <FadeInText delay={1.2}>
-              <div className="space-y-4">
-                <p className="text-sm text-gray-600 dark:text-gray-400 font-medium">
+              <div className="space-y-3 sm:space-y-4">
+                <p className="text-sm sm:text-base text-gray-600 dark:text-gray-400 font-medium">
                   🎓 Trusted by students for admissions to top universities
                   worldwide
                 </p>
-                <div className="flex flex-wrap items-center gap-3">
-                  {["Harvard", "MIT", "Oxford", "Stanford", "Cambridge"].map(
-                    (uni, index) => (
-                      <div
-                        key={uni}
-                        className="px-4 py-2 bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm rounded-lg border border-gray-200/50 dark:border-gray-700/50 text-sm text-gray-700 dark:text-gray-300 font-semibold shadow-sm hover:shadow-md transition-all duration-300 hover:scale-105 cursor-pointer"
-                        style={{ animationDelay: `${1.3 + index * 0.1}s` }}
-                      >
-                        {uni}
-                      </div>
-                    )
-                  )}
+                <div className="flex flex-wrap items-center gap-4 sm:gap-6 text-xs sm:text-sm text-gray-500 dark:text-gray-400">
+                  <span className="flex items-center gap-1">
+                    <span className="w-2 h-2 bg-green-500 rounded-full"></span>
+                    ISO Certified
+                  </span>
+                  <span className="flex items-center gap-1">
+                    <span className="w-2 h-2 bg-blue-500 rounded-full"></span>
+                    24/7 Support
+                  </span>
+                  <span className="flex items-center gap-1">
+                    <span className="w-2 h-2 bg-purple-500 rounded-full"></span>
+                    Free Consultation
+                  </span>
                 </div>
               </div>
             </FadeInText>
           </div>
 
-          {/* Study Abroad Image Section */}
-          <SlideInUp delay={0.7}>
-            <div className="relative mb-[100px]">
-              <div className="aspect-square rounded-2xl overflow-hidden shadow-2xl border border-gray-200/50 dark:border-gray-700/50 max-w-full">
-                <img
-                  src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2340&q=80"
-                  alt="Students graduating - celebrating their educational achievement"
-                  className="w-full h-full object-cover"
-                  loading="eager"
-                />
-                <div className="absolute inset-0 bg-gradient-to-tr from-blue-600/10 via-transparent to-purple-600/10"></div>
+          {/* Enhanced Visual Section */}
+          <div className="relative lg:flex lg:justify-end">
+            <div className="relative w-full max-w-lg mx-auto lg:mx-0">
+              {/* Main Hero Image */}
+              <div className="relative z-10">
+                <div className="relative w-full h-64 sm:h-80 lg:h-96 rounded-2xl overflow-hidden shadow-2xl">
+                  <img
+                    src="/src/assets/founder_photo.jpg"
+                    alt="Study Abroad Success"
+                    className="w-full h-full object-cover"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
+                </div>
               </div>
 
-              {/* Floating elements */}
-              <div className="absolute -top-4 -left-4 w-12 h-12 rounded-full bg-gradient-to-r from-blue-400 to-blue-600 opacity-60 hidden sm:block animate-float"></div>
-              <div className="absolute -bottom-4 -right-4 w-8 h-8 rounded-full bg-gradient-to-r from-gray-400 to-gray-600 opacity-60 hidden sm:block animate-float [animation-delay:1s]"></div>
-              <div className="absolute top-1/2 -right-6 w-6 h-6 rounded-full bg-gradient-to-r from-purple-400 to-purple-600 opacity-60 hidden sm:block animate-float [animation-delay:1.5s]"></div>
+              {/* Floating Elements */}
+              <div className="absolute -top-4 -right-4 w-20 h-20 sm:w-24 sm:h-24 bg-gradient-to-br from-blue-500 to-purple-600 rounded-2xl shadow-xl flex items-center justify-center transform rotate-12 animate-float">
+                <div className="text-white text-center">
+                  <div className="text-lg sm:text-xl font-bold">500+</div>
+                  <div className="text-xs">Students</div>
+                </div>
+              </div>
+
+              <div className="absolute -bottom-4 -left-4 w-16 h-16 sm:w-20 sm:h-20 bg-gradient-to-br from-green-500 to-emerald-600 rounded-2xl shadow-xl flex items-center justify-center transform -rotate-12 animate-float [animation-delay:1s]">
+                <div className="text-white text-center">
+                  <div className="text-sm sm:text-base font-bold">98%</div>
+                  <div className="text-xs">Success</div>
+                </div>
+              </div>
+
+              {/* Background Decorative Elements */}
+              <div className="absolute -top-8 -left-8 w-32 h-32 bg-gradient-to-br from-blue-400/20 to-purple-400/20 rounded-full blur-2xl"></div>
+              <div className="absolute -bottom-8 -right-8 w-24 h-24 bg-gradient-to-br from-purple-400/20 to-pink-400/20 rounded-full blur-2xl"></div>
             </div>
-          </SlideInUp>
+          </div>
         </div>
       </div>
 
