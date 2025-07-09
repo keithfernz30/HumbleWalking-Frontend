@@ -169,23 +169,18 @@ function FAQ() {
 
     return (
 
-        <div className="container px-4 mx-auto mb-16 max-w-4xl bg-white dark:bg-gray-900 py-16">
+        <div className="container px-4 sm:px-6 mx-auto mb-12 sm:mb-16 max-w-4xl bg-white dark:bg-gray-900 py-12 sm:py-16">
             <motion.div
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5 }}
-                className="max-w-2xl mx-auto text-center mb-16"
+                className="max-w-2xl mx-auto text-center mb-12 sm:mb-16"
             >
 
-                <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
+                <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4 sm:mb-6">
                     Frequently Asked Questions
                 </h2>
-                <p className="text-lg text-gray-600 "></p>
-
-                <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 dark:text-white mb-6">
-                    Frequently Asked Questions
-                </h2>
-                <p className="text-lg text-gray-600 dark:text-gray-400">
+                <p className="text-base sm:text-lg text-gray-600 dark:text-gray-400">
                     Everything you need to know about learning with HumbleWalking
                 </p>
             </motion.div>
@@ -199,30 +194,27 @@ function FAQ() {
             <motion.div
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5, delay: 0.3 }}
-                className="max-w-md mx-auto mt-16 p-8 rounded-xl text-center bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700"
+                transition={{ duration: 0.5, delay: 0.2 }}
+                className="text-center mt-12 sm:mt-16"
             >
-                <div className="inline-flex items-center justify-center p-3 rounded-full bg-gray-100 dark:bg-gray-700 mb-6">
-                    <Mail className="h-6 w-6 text-gray-600 dark:text-gray-300" />
-                </div>
-                <h3 className="text-xl font-semibold text-gray-900 dark:text-white mb-2">
-                    Still have questions?
-                </h3>
-                <p className="text-sm text-gray-600 dark:text-gray-400 mb-6">
-                    Our support team is here to help you succeed in your learning journey
+                <p className="text-gray-600 dark:text-gray-400 mb-6 sm:mb-8">
+                    Still have questions? We're here to help!
                 </p>
-                <button
-                    type="button"
-                    className={cn(
-                        "px-6 py-3 text-sm rounded-lg w-full",
-                        "bg-black dark:bg-white text-white dark:text-black",
-                        "hover:bg-gray-800 dark:hover:bg-gray-100",
-                        "transition-colors duration-200",
-                        "font-medium"
-                    )}
-                >
-                    Contact Support
-                </button>
+                <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center items-center">
+                    <a
+                        href="mailto:info@humblewalking.com"
+                        className="inline-flex items-center gap-2 px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white rounded-lg transition-colors duration-300 text-sm sm:text-base font-medium"
+                    >
+                        <Mail className="w-4 h-4 sm:w-5 sm:h-5" />
+                        Contact Us
+                    </a>
+                    <a
+                        href="/contact"
+                        className="inline-flex items-center gap-2 px-6 py-3 border border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800 rounded-lg transition-colors duration-300 text-sm sm:text-base font-medium"
+                    >
+                        Book Consultation
+                    </a>
+                </div>
             </motion.div>
         </div>
     );
