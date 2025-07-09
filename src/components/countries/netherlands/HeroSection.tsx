@@ -173,7 +173,7 @@ const HeroSection: React.FC = () => {
   };
 
   return (
-    <div className="relative min-h-screen bg-white dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300 overflow-hidden">
+    <div className="relative bg-white dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300 overflow-hidden">
       <div className="absolute inset-0">
         <div className="absolute top-20 left-10 w-72 h-72 bg-blue-100/60 dark:bg-blue-900/20 rounded-full blur-3xl animate-pulse"></div>
         <div className="absolute bottom-32 right-16 w-96 h-96 bg-indigo-100/40 dark:bg-indigo-900/20 rounded-full blur-3xl animate-pulse delay-1000"></div>
@@ -182,9 +182,10 @@ const HeroSection: React.FC = () => {
 
       <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-red-600 via-white to-blue-600 shadow-sm"></div>
 
-      <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 pt-24 pb-20">
-        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center min-h-screen">
-          <div className="space-y-8 order-2 lg:order-1">
+      <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8  pb-20 mb-10">
+        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center ">
+          {/* Left Content */}
+          <div className="space-y-8 order-2 lg:order-1 xl:mt-[-60px] lg:mt-0">
             <div className="space-y-6">
               <div className="flex items-center space-x-3">
                 <div className="flex items-center space-x-2 bg-orange-50 dark:bg-orange-900/20 px-4 py-2 rounded-full">
@@ -277,7 +278,8 @@ const HeroSection: React.FC = () => {
             </div>
           </div>
 
-          <div className="space-y-8 order-1 lg:order-2">
+{/* Right Content - Slider & Stats */}
+<div className="space-y-7 order-1 lg:order-2 pt-20">
             <div className="relative rounded-3xl overflow-hidden shadow-2xl group bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700">
               <div className="relative h-80 lg:h-96">
                 {slides.map((slide, index) => (
