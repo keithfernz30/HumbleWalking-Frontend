@@ -168,7 +168,7 @@ const HeroSection: React.FC = () => {
   };
 
   return (
-    <div className="relative min-h-screen bg-white overflow-hidden">
+    <div className="relative bg-white overflow-hidden">
       {/* Decorative Background Elements */}
       <div className="absolute inset-0">
         <div className="absolute top-20 left-10 w-72 h-72 bg-blue-100/60 rounded-full blur-3xl animate-pulse"></div>
@@ -179,10 +179,10 @@ const HeroSection: React.FC = () => {
       {/* France Flag Accent */}
       <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-blue-600 via-white to-red-600 shadow-sm"></div>
 
-      <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-20">
-        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center min-h-screen">
+      <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8  pb-20 mb-10">
+        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center ">
           {/* Left Content */}
-          <div className="space-y-8 order-2 lg:order-1">
+          <div className="space-y-8 order-2 lg:order-1 xl:mt-[-60px] lg:mt-0">
             {/* Header */}
             <div className="space-y-6">
               <div className="flex items-center space-x-3">
@@ -281,8 +281,8 @@ const HeroSection: React.FC = () => {
             </div>
           </div>
 
-          {/* Right Content - Slider & Stats */}
-          <div className="space-y-8 order-1 lg:order-2">
+{/* Right Content - Slider & Stats */}
+<div className="space-y-7 order-1 lg:order-2 pt-20">
             {/* University Slider */}
             <div className="relative rounded-3xl overflow-hidden shadow-2xl group bg-white border border-gray-200">
               <div className="relative h-80 lg:h-96">

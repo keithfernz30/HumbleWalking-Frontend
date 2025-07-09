@@ -1,6 +1,5 @@
 import React, { useState } from "react";
 
-// Responsive ContactPage for QuizPopup dialog/modal
 const ContactPage: React.FC<{
   onSubmit: (details: {
     firstName: string;
@@ -43,87 +42,88 @@ const ContactPage: React.FC<{
         firstName: formData.firstName,
         lastName: formData.lastName,
         email: formData.email,
-      }); // Pass contact details to parent
+      });
     } catch (error) {
       setIsSending(false);
     }
   };
 
   return (
-    <div className="w-full max-w-md mx-auto p-4 bg-white dark:bg-gray-900 rounded-lg shadow-lg border border-gray-200">
-      <h2 className="text-2xl font-bold text-center mb-2 text-blue-700">
-        Contact Details
-      </h2>
-      <p className="text-center text-gray-600 dark:text-gray-300 mb-4 text-sm">
-        Please fill your details to get personalized recommendations.
-      </p>
-      {!submitted ? (
-        <form onSubmit={handleSubmit} className="space-y-3">
-          <div className="flex gap-2">
-            <input
-              className="flex-1 p-2 rounded border border-gray-300 bg-white dark:bg-gray-800 dark:text-white"
-              name="firstName"
-              placeholder="First Name"
-              value={formData.firstName}
-              onChange={handleChange}
-              required
-            />
-            <input
-              className="flex-1 p-2 rounded border border-gray-300 bg-white dark:bg-gray-800 dark:text-white"
-              name="lastName"
-              placeholder="Last Name"
-              value={formData.lastName}
-              onChange={handleChange}
-              required
-            />
-          </div>
-          <input
-            className="w-full p-2 rounded border border-gray-300 bg-white dark:bg-gray-800 dark:text-white"
-            type="email"
-            name="email"
-            placeholder="Email"
-            value={formData.email}
-            onChange={handleChange}
-            required
-          />
-          <input
-            className="w-full p-2 rounded border border-gray-300 bg-white dark:bg-gray-800 dark:text-white"
-            name="phone"
-            placeholder="Phone"
-            value={formData.phone}
-            onChange={handleChange}
-            required
-          />
-          <p className="text-xs text-gray-500 mt-1 mb-2">
-            Please add number with country code in the following format (e.g.,
-            (+91) for India)
+    <div className="min-h-screen flex items-center justify-center bg-gradient-to-b from-blue-700 to-purple-600">
+      <div className="w-full max-w-md mx-auto p-0">
+        <div className="bg-[#101c3a]/90 rounded-3xl shadow-2xl p-8 w-full">
+          <h2 className="text-3xl font-extrabold text-center mb-2 text-blue-400">Contact Details</h2>
+          <p className="text-center text-blue-100 mb-6 text-base font-medium">
+            Please fill your details to get personalized recommendations.
           </p>
-          <input
-            className="w-full p-2 rounded border border-gray-300 bg-white dark:bg-gray-800 dark:text-white"
-            name="country"
-            placeholder="Country"
-            value={formData.country}
-            onChange={handleChange}
-            required
-          />
-          <button
-            type="submit"
-            disabled={isSending}
-            className="w-full py-2 bg-blue-600 text-white font-semibold rounded hover:bg-blue-700 transition"
-          >
-            {isSending ? "Sending..." : "Submit"}
-          </button>
-        </form>
-      ) : (
-        <div className="text-center py-6">
-          <p className="text-lg font-semibold text-green-700 mb-2">
-            Thank you! Your details have been submitted.
-          </p>
-          <p className="text-gray-700 dark:text-gray-200">
-            Redirecting to recommendations...
-          </p>
+          {!submitted ? (
+            <form onSubmit={handleSubmit} className="space-y-4">
+              <div className="w-full">
+                <input
+                  className="w-full mb-4 p-3 rounded-lg border border-blue-400 bg-[#101c3a] text-white placeholder:text-blue-200 focus:ring-2 focus:ring-blue-500 outline-none"
+                  name="firstName"
+                  placeholder="First Name"
+                  value={formData.firstName}
+                  onChange={handleChange}
+                  required
+                />
+                <input
+                  className="w-full p-3 rounded-lg border border-blue-400 bg-[#101c3a] text-white placeholder:text-blue-200 focus:ring-2 focus:ring-blue-500 outline-none"
+                  name="lastName"
+                  placeholder="Last Name"
+                  value={formData.lastName}
+                  onChange={handleChange}
+                  required
+                />
+              </div>
+              <input
+                className="w-full p-3 rounded-lg border border-blue-400 bg-[#101c3a] text-white placeholder:text-blue-200 focus:ring-2 focus:ring-blue-500 outline-none"
+                type="email"
+                name="email"
+                placeholder="Email"
+                value={formData.email}
+                onChange={handleChange}
+                required
+              />
+              <input
+                className="w-full p-3 rounded-lg border border-blue-400 bg-[#101c3a] text-white placeholder:text-blue-200 focus:ring-2 focus:ring-blue-500 outline-none"
+                name="phone"
+                placeholder="Phone"
+                value={formData.phone}
+                onChange={handleChange}
+                required
+              />
+              <p className="text-xs text-blue-200 mt-1 mb-2">
+                Please add number with country code in the following format (e.g., (+91) for India)
+              </p>
+              <input
+                className="w-full p-3 rounded-lg border border-blue-400 bg-white text-blue-900 font-bold placeholder:text-blue-400 focus:ring-2 focus:ring-blue-500 outline-none"
+                name="country"
+                placeholder="Country"
+                value={formData.country}
+                onChange={handleChange}
+                required
+              />
+              <button
+                type="submit"
+                disabled={isSending}
+                className="w-full py-3 bg-gradient-to-r from-blue-500 to-blue-600 text-white font-bold rounded-lg text-lg hover:from-blue-600 hover:to-blue-700 transition"
+              >
+                {isSending ? "Sending..." : "Submit"}
+              </button>
+            </form>
+          ) : (
+            <div className="text-center py-6">
+              <p className="text-lg font-semibold text-green-400 mb-2">
+                Thank you! Your details have been submitted.
+              </p>
+              <p className="text-blue-100">
+                Redirecting to recommendations...
+              </p>
+            </div>
+          )}
         </div>
-      )}
+      </div>
     </div>
   );
 };

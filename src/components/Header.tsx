@@ -56,29 +56,31 @@ const Header = () => {
         : "bg-white/60 dark:bg-gray-900/60 backdrop-blur-md border-b border-transparent"
     }`}>
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-20">
+        <div className="flex items-center justify-between h-16 sm:h-20">
           {/* Logo with enhanced styling */}
-          <Link to="/" className="flex items-center space-x-3 group">
+          <Link to="/" className="flex items-center space-x-2 sm:space-x-3 group">
             <div className="relative">
-              <div className="absolute inset-0 bg-gradient-to-br from-blue-400 via-purple-500 to-pink-500 rounded-2xl opacity-75 group-hover:opacity-100 transition-opacity duration-300 animate-pulse"></div>
+              <div className="absolute inset-0 bg-gradient-to-br from-blue-400 via-purple-500 to-pink-500 rounded-xl sm:rounded-2xl opacity-75 group-hover:opacity-100 transition-opacity duration-300 animate-pulse"></div>
               <img
                 src="/logo-mascot.png"
                 alt="HumbleWalking Logo"
-                className="relative w-12 h-12 rounded-2xl object-cover ring-2 ring-white/20 shadow-lg"
+                className="relative w-10 h-10 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl object-cover ring-2 ring-white/20 shadow-lg"
               />
             </div>
             <div className="flex flex-col">
-              <span className="font-heading text-xl md:text-2xl font-bold bg-gradient-to-r from-gray-900 via-blue-800 to-purple-800 dark:from-white dark:via-blue-200 dark:to-purple-200 bg-clip-text text-transparent">
+              <span className="font-heading text-lg sm:text-xl md:text-2xl font-bold bg-gradient-to-r from-gray-900 via-blue-800 to-purple-800 dark:from-white dark:via-blue-200 dark:to-purple-200 bg-clip-text text-transparent">
                 HumbleWalking
               </span>
-              <span className="text-xs text-gray-500 dark:text-gray-400 font-medium">
+              <span className="text-xs text-gray-500 dark:text-gray-400 font-medium hidden sm:block">
                 Study Abroad Experts
               </span>
             </div>
           </Link>
 
           {/* Desktop Navigation with enhanced styling */}
-          <nav className="hidden lg:flex items-center space-x-8 xl:space-x-10">
+
+          <nav className="hidden lg:flex items-center space-x-4 xl:space-x-10">
+
             {renderNavLinks()}
 
             {/* Enhanced Join Community Dropdown */}
@@ -89,7 +91,8 @@ const Header = () => {
                 onBlur={() => setTimeout(() => setIsDropdownOpen(false), 200)}
               >
                 <Sparkles className="h-4 w-4 text-yellow-500" />
-                Join Community
+                <span className="hidden xl:inline">Join Community</span>
+                <span className="xl:hidden">Community</span>
                 <ChevronDown
                   className={`h-4 w-4 transition-transform duration-300 group-hover:text-blue-500 ${
                     isDropdownOpen ? "rotate-180" : ""
@@ -134,24 +137,24 @@ const Header = () => {
           {/* Enhanced Desktop Right Side */}
           <div className="hidden lg:flex items-center space-x-4">
             <DarkModeToggle />
-            <Button className="relative overflow-hidden bg-gradient-to-r from-blue-600 via-purple-600 to-blue-800 hover:from-blue-700 hover:via-purple-700 hover:to-blue-900 text-white font-medium px-6 py-2.5 rounded-xl shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 group">
-              <span className="relative z-10">Sign Up</span>
+            <Button className="relative overflow-hidden bg-gradient-to-r from-blue-600 via-purple-600 to-blue-800 hover:from-blue-700 hover:via-purple-700 hover:to-blue-900 text-white font-medium px-4 sm:px-6 py-2 sm:py-2.5 rounded-xl shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 group">
+              <span className="relative z-10 text-sm sm:text-base">Sign Up</span>
               <div className="absolute inset-0 bg-gradient-to-r from-white/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
             </Button>
           </div>
 
           {/* Enhanced Mobile Right Side */}
-          <div className="lg:hidden flex items-center space-x-3">
+          <div className="lg:hidden flex items-center space-x-2 sm:space-x-3">
             <DarkModeToggle />
             <button
               aria-label={isMenuOpen ? "Close menu" : "Open menu"}
               onClick={() => setIsMenuOpen((prev) => !prev)}
-              className="p-2 rounded-xl bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 transition-all duration-300 transform hover:scale-105"
+              className="p-2 sm:p-2.5 rounded-xl bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 transition-all duration-300 transform hover:scale-105"
             >
               {isMenuOpen ? (
-                <X className="h-6 w-6 text-gray-700 dark:text-gray-300" />
+                <X className="h-5 w-5 sm:h-6 sm:w-6 text-gray-700 dark:text-gray-300" />
               ) : (
-                <Menu className="h-6 w-6 text-gray-700 dark:text-gray-300" />
+                <Menu className="h-5 w-5 sm:h-6 sm:w-6 text-gray-700 dark:text-gray-300" />
               )}
             </button>
           </div>
@@ -160,7 +163,7 @@ const Header = () => {
         {/* Enhanced Mobile Navigation */}
         {isMenuOpen && (
           <div className="lg:hidden absolute top-full left-0 right-0 bg-white/95 dark:bg-gray-900/95 backdrop-blur-xl border-t border-gray-200/50 dark:border-gray-700/50 shadow-2xl">
-            <div className="container mx-auto px-6 py-6 space-y-1">
+            <div className="container mx-auto px-4 sm:px-6 py-4 sm:py-6 space-y-2">
               {renderNavLinks(
                 () => setIsMenuOpen(false),
                 "block px-4 py-3 text-base rounded-xl hover:bg-gray-100 dark:hover:bg-gray-800 transition-all duration-200"
