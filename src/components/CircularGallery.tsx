@@ -350,7 +350,7 @@ class App {
     this.createMedias(items, bend, textColor, borderRadius, font); this.update(); this.addEventListeners();
   }
   createRenderer() { this.renderer = new Renderer({ alpha: true }); this.gl = this.renderer.gl; this.gl.clearColor(0, 0, 0, 0); this.container.appendChild(this.renderer.gl.canvas as HTMLCanvasElement); }
-  createCamera() { this.camera = new Camera(this.gl); this.camera.fov = 45; this.camera.position.z = 20; }
+  createCamera() { this.camera = new Camera(this.gl); this.camera.fov = 45; this.camera.position.z = 10; } // Adjusted camera Z position
   createScene() { this.scene = new Transform(); }
   createGeometry() { this.planeGeometry = new Plane(this.gl, { heightSegments: 50, widthSegments: 100, }); }
   createMedias(items: { image: string; text: string }[] | undefined, bend: number = 1, textColor: string, borderRadius: number, font: string) {
@@ -427,12 +427,12 @@ interface CircularGalleryProps {
 
 export default function CircularGallery({
   items,
-  bend = 0.05, // Very subtle bend
+  bend = 0.01, // Very subtle bend
   textColor = "#ffffff",
   borderRadius = 0.05,
   font = "bold 30px Figtree",
-  scrollSpeed = 2,
-  scrollEase = 0.05,
+  scrollSpeed = 0.2, // Reduced scroll speed
+  scrollEase = 0.1,  // Remains at 0.1 for smooth stopping
 }: CircularGalleryProps) {
   const containerRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
