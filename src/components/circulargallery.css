@@ -1,0 +1,75 @@
+@import url("https://fonts.googleapis.com/css2?family=Figtree:wght@300..900&display=swap");
+
+.circular-gallery {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  cursor: grab;
+  font-family: "Figtree", sans-serif; 
+  display: flex; 
+  justify-content: center; 
+  align-items: flex-start; 
+}
+
+.circular-gallery-carousel {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transform: rotateY(0deg); 
+}
+
+.circular-gallery-item {
+  position: absolute;
+  width: 250px; 
+  height: 450px; 
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px; 
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  background-color: hsl(var(--card));
+  color: hsl(var(--foreground));
+  text-align: center;
+  backface-visibility: hidden;
+}
+
+.circular-gallery-item img {
+  width: 100%;
+  height: 80%; 
+  object-fit: cover;
+  border-radius: 12px 12px 0 0;
+  background-color: white;
+}
+
+.circular-gallery-item-info {
+  padding: 15px;
+  width: 100%;
+  height: 20%; 
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  background-color: hsl(var(--card-foreground) / 0.1); 
+}
+
+.circular-gallery-item-info h3 {
+  font-size: 1em; /* Smaller title */
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.circular-gallery-item-info p {
+  font-size: 0.8em; /* Smaller description */
+  margin-bottom: 10px;
+}
+
+
+.circular-gallery:active {
+  cursor: grabbing;
+}

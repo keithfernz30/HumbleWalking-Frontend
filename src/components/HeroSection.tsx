@@ -1,9 +1,12 @@
+import React, { useState } from 'react'; 
 import { Button } from "./ui/button";
-import { ArrowRight, Play, Globe, Users, TrendingUp } from "lucide-react";
+import { ArrowRight, Play, Globe, Users, TrendingUp } from "lucide-react"; 
 import { Link } from "react-router-dom";
-import { useState } from "react";
 
-// React Bits inspired animated components
+
+// Import CircularGallery again
+import CircularGallery from './CircularGallery'; 
+
 const FadeInText = ({
   children,
   delay = 0,
@@ -44,7 +47,6 @@ const SlideInUp = ({
   );
 };
 
-// Interactive Stats Card Component
 const InteractiveStatsCard = ({
   icon: Icon,
   number,
@@ -81,7 +83,9 @@ const InteractiveStatsCard = ({
       >
         {number}
       </div>
-      <div className="text-sm font-medium text-gray-600 dark:text-gray-400">
+      <div
+        className="text-sm font-medium text-gray-600 dark:text-gray-400"
+      >
         {label}
       </div>
       <div className="absolute inset-0 bg-gradient-to-r from-blue-500/5 to-purple-500/5 rounded-2xl opacity-0 transition-opacity duration-300 hover:opacity-100"></div>
@@ -89,11 +93,107 @@ const InteractiveStatsCard = ({
   );
 };
 
-const Hero = () => {
+
+const Hero = () => { 
   const handleStatsClick = (type: string) => {
-    // Add your stats modal or navigation logic here
+   
     console.log(`Showing ${type} stats`);
   };
+
+  const heroGalleryItems = [
+    { 
+      image: '/harvard.jpg', 
+      text: 'Harvard University',
+      link: '/universities/harvard',
+      title: 'Harvard University',
+      description: 'Prestigious education in the US.'
+    },
+    { 
+      image: '/grads.webp', 
+      text: 'MIT',
+      link: '/universities/mit',
+      title: 'MIT',
+      description: 'Leading innovation and technology.'
+    },
+    { 
+      image: '/hull.jpg', 
+      text: 'Oxford University',
+      link: '/universities/oxford',
+      title: 'Oxford University',
+      description: 'Ancient and esteemed UK institution.'
+    },
+    { 
+      image: '/japan.webp', 
+      text: 'Stanford University',
+      link: '/universities/stanford',
+      title: 'Stanford University',
+      description: 'Innovation hub in Silicon Valley.'
+    },
+    { 
+      image: '/MIT.jpg', 
+      text: 'University of Toronto',
+      link: '/universities/uoft',
+      title: 'University of Toronto',
+      description: 'Top research university in Canada.'
+    },
+    { 
+      image: '/paris.jpg', 
+      text: 'Sorbonne University',
+      link: '/universities/sorbonne',
+      title: 'Sorbonne University',
+      description: 'Historic institution in Paris.'
+    },
+    { 
+      image: '/spain.jpg', 
+      text: 'TU Munich',
+      link: '/universities/tum',
+      title: 'TU Munich',
+      description: 'Excellence in engineering and tech.'
+    },
+    { 
+      image: '/uk.jpg', 
+      text: 'NUS Singapore',
+      link: '/universities/nus',
+      title: 'NUS Singapore',
+      description: 'Leading university in Asia.'
+    },
+    { 
+      image: '/tokyo.jpg', 
+      text: 'Global Campus',
+      link: '/universities/generic',
+      title: 'Global Campus',
+      description: 'A place for everyone.'
+    },
+    {
+      image: '/grad.jpg', 
+      text: 'Madrid University',
+      link: '/universities/madrid',
+      title: 'Madrid University',
+      description: 'Study in sunny Spain.'
+    },
+    {
+      image: '/nijmegen.webp', 
+      text: 'Tokyo University',
+      link: '/universities/tokyo',
+      title: 'Tokyo University',
+      description: 'Explore Japanese academics.'
+    },
+    {
+      image: '/stanford.jpg', 
+      text: 'My Alma Mater',
+      link: '/universities/original',
+      title: 'My Alma Mater',
+      description: 'Where my journey began.'
+    },
+    {
+      image: '/j.jpg', 
+      text: 'My Alma Mater',
+      link: '/universities/original',
+      title: 'My Alma Mater',
+      description: 'Where my journey began.'
+    },
+  ];
+
 
   return (
     <section className="relative min-h-screen flex items-start justify-center pt-[70px] pb-10 overflow-hidden">
@@ -101,7 +201,6 @@ const Hero = () => {
         <div className="absolute inset-0 bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50 dark:from-gray-900 dark:via-blue-900/20 dark:to-purple-900/20"></div>
         <div className="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg%20width%3D%2260%22%20height%3D%2260%22%20viewBox%3D%220%200%2060%2060%22%20xmlns%3D%22http://www.w3.org/2000/svg%22%3E%3Cg%20fill%3D%22none%22%20fill-rule%3D%22evenodd%22%3E%3Cg%20fill%3D%22%236366f1%22%20fill-opacity%3D%220.05%22%3E%3Ccircle%20cx%3D%2230%22%20cy%3D%2230%22%20r%3D%222%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')] opacity-40"></div>
 
-        {/* Floating orbs with parallax effect */}
         <div className="absolute top-1/4 left-1/4 w-64 h-64 bg-gradient-to-r from-blue-400/20 to-purple-400/20 rounded-full blur-3xl animate-float"></div>
         <div className="absolute bottom-1/4 right-1/4 w-48 h-48 bg-gradient-to-r from-purple-400/20 to-pink-400/20 rounded-full blur-3xl animate-float [animation-delay:2s]"></div>
       </div>
@@ -214,19 +313,20 @@ const Hero = () => {
                 </div>
               </div>
             </FadeInText>
-          </div>
+          </div> {/* Closing div for content section */}
 
-          {/* Study Abroad Image Section */}
+          {/* Study Abroad Image Section - Now using CircularGallery */}
           <SlideInUp delay={0.7}>
             <div className="relative mb-[100px]">
-              <div className="aspect-square rounded-2xl overflow-hidden shadow-2xl border border-gray-200/50 dark:border-gray-700/50 max-w-full">
-                <img
-                  src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2340&q=80"
-                  alt="Students graduating - celebrating their educational achievement"
-                  className="w-full h-full object-cover"
-                  loading="eager"
+              {/* Adjusted container height slightly for CircularGallery */}
+              <div className="h-[600px] lg:h-[700px] w-full overflow-hidden rounded-2xl shadow-2xl border border-gray-200/50 dark:border-gray-700/50 max-w-full">
+                {/* Replaced Masonry with CircularGallery */}
+                <CircularGallery 
+                  items={heroGalleryItems} 
+                  bend={0.01} // Very subtle bend
+                  scrollSpeed={0.4} 
+                  scrollEase={0.1}  
                 />
-                <div className="absolute inset-0 bg-gradient-to-tr from-blue-600/10 via-transparent to-purple-600/10"></div>
               </div>
 
               {/* Floating elements */}
