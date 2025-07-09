@@ -202,7 +202,7 @@ const goToSlide = (index: number) => {
 
 
  return (
-    <div className="relative min-h-screen bg-white dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300 overflow-hidden">
+    <div className="relative  bg-white dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300 overflow-hidden">
       {/* Decorative Background Elements */}
       <div className="absolute inset-0">
         <div className="absolute top-20 left-10 w-72 h-72 bg-blue-200/60 dark:bg-blue-900/20 rounded-full blur-3xl animate-pulse"></div>
@@ -213,10 +213,10 @@ const goToSlide = (index: number) => {
       {/* Australia Flag Accent */}
       <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-blue-600 via-white-600 to-red-600 shadow-sm"></div>
 
-      <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-20">
-        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center min-h-screen">
+      <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8  pb-20 mb-10">
+        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center ">
           {/* Left Content */}
-          <div className="space-y-8 order-2 lg:order-1">
+          <div className="space-y-8 order-2 lg:order-1 xl:mt-[20px] lg:mt-20 lg:pt-10">
             {/* Header */}
             <div className="space-y-6">
               <div className="flex items-center space-x-3">
@@ -314,8 +314,8 @@ const goToSlide = (index: number) => {
             </div>
           </div>
 
-          {/* Right Content - Slider & Stats */}
-          <div className="space-y-8 order-1 lg:order-2">
+{/* Right Content - Slider & Stats */}
+<div className="space-y-7 order-1 lg:order-2 pt-20">
             {/* University Slider */}
             <div className="relative rounded-3xl overflow-hidden shadow-2xl group bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700">
               <div className="relative h-80 lg:h-96">
@@ -394,23 +394,7 @@ const goToSlide = (index: number) => {
             </div>
 
             {/* Additional CTA Card */}
-            <div className="bg-gradient-to-r from-blue-900 to-red-600 text-white rounded-2xl p-6 shadow-xl">
-              <div className="flex items-start space-x-4">
-                <div className="p-3 bg-white/20 rounded-xl">
-                  <Globe className="w-6 h-6" />
-                </div>
-                <div className="flex-1">
-                  <h3 className="text-xl font-bold mb-2">Ready to Transform Your Future?</h3>
-                  <p className="text-sm opacity-90 mb-4">
-                    Join thousands of successful graduates from Australia's world-renowned
-                    institutions. Your journey to academic excellence starts here.
-                  </p>
-                  <button className="bg-white text-blue-900 px-6 py-2 rounded-xl font-bold text-sm hover:bg-gray-100 transition-duration-300">
-                    Get Started Today
-                  </button>
-                </div>
-              </div>
-            </div>
+
           </div>
         </div>
       </div>
