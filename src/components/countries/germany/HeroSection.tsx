@@ -196,7 +196,7 @@ const HeroSection: React.FC = () => {
   }
 
   return (
-    <div className="relative min-h-screen bg-white dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300 overflow-hidden">
+    <div className="relative  bg-white dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300 overflow-hidden">
       {/* Decorative Background Elements */}
       <div className="absolute inset-0">
         <div className="absolute top-20 left-10 w-72 h-72 bg-blue-100/60 dark:bg-blue-900/20 rounded-full blur-3xl animate-pulse"></div>
@@ -211,10 +211,10 @@ const HeroSection: React.FC = () => {
         <div className="h-1 bg-yellow-400"></div>
       </div>
 
-      <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-20">
-        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center min-h-screen">
+      <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8  pb-20 mb-10">
+        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center ">
           {/* Left Content */}
-          <div className="space-y-8 order-2 lg:order-1">
+          <div className="space-y-8 order-2 lg:order-1 xl:mt-[-60px] lg:mt-10">
             {/* Header */}
             <div className="space-y-6">
               <div className="flex items-center space-x-3">
@@ -303,8 +303,8 @@ const HeroSection: React.FC = () => {
             </div>
           </div>
 
-          {/* Right Content - Slider & Stats */}
-          <div className="space-y-8 order-1 lg:order-2">
+{/* Right Content - Slider & Stats */}
+<div className="space-y-7 order-1 lg:order-2 pt-20">
             {/* University Slider */}
             <div
               className="relative rounded-3xl overflow-hidden shadow-2xl group bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700"
