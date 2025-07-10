@@ -1,9 +1,12 @@
+import React, { useState, useMemo } from 'react'; // Import useMemo
 import { Button } from "./ui/button";
-import { ArrowRight, Play, Globe, Users, TrendingUp } from "lucide-react";
+import { ArrowRight, Play, Globe, Users, TrendingUp } from "lucide-react"; 
 import { Link } from "react-router-dom";
-import { useState } from "react";
 
-// React Bits inspired animated components
+
+// Import CircularGallery
+import CircularGallery from './CircularGallery'; 
+
 const FadeInText = ({
   children,
   delay = 0,
@@ -44,7 +47,6 @@ const SlideInUp = ({
   );
 };
 
-// Interactive Stats Card Component
 const InteractiveStatsCard = ({
   icon: Icon,
   number,
@@ -81,7 +83,9 @@ const InteractiveStatsCard = ({
       >
         {number}
       </div>
-      <div className="text-sm font-medium text-gray-600 dark:text-gray-400">
+      <div
+        className="text-sm font-medium text-gray-600 dark:text-gray-400"
+      >
         {label}
       </div>
       <div className="absolute inset-0 bg-gradient-to-r from-blue-500/5 to-purple-500/5 rounded-2xl opacity-0 transition-opacity duration-300 hover:opacity-100"></div>
@@ -89,11 +93,117 @@ const InteractiveStatsCard = ({
   );
 };
 
-const Hero = () => {
+
+const Hero = () => { 
   const handleStatsClick = (type: string) => {
-    // Add your stats modal or navigation logic here
+   
     console.log(`Showing ${type} stats`);
   };
+
+  // Original list of gallery items - using your local paths and assuming 600x800px
+  const originalHeroGalleryItems = useMemo(() => [ // Wrapped in useMemo
+    { 
+      image: '/harvard.jpg', 
+      text: 'Harvard University',
+      link: '/universities/harvard',
+      title: 'Harvard University',
+      description: 'Prestigious education in the US.'
+    },
+    { 
+      image: '/grads.webp', 
+      text: 'MIT',
+      link: '/universities/mit',
+      title: 'MIT',
+      description: 'Leading innovation and technology.'
+    },
+    { 
+      image: '/hull.jpg', 
+      text: 'Oxford University',
+      link: '/universities/oxford',
+      title: 'Oxford University',
+      description: 'Ancient and esteemed UK institution.'
+    },
+    { 
+      image: '/japan.webp', 
+      text: 'Stanford University',
+      link: '/universities/stanford',
+      title: 'Stanford University',
+      description: 'Innovation hub in Silicon Valley.'
+    },
+    { 
+      image: '/MIT.jpg', 
+      text: 'University of Toronto',
+      link: '/universities/uoft',
+      title: 'University of Toronto',
+      description: 'Top research university in Canada.'
+    },
+    { 
+      image: '/paris.jpg', 
+      text: 'Sorbonne University',
+      link: '/universities/sorbonne',
+      title: 'Sorbonne University',
+      description: 'Historic institution in Paris.'
+    },
+    { 
+      image: '/spain.jpg', 
+      text: 'TU Munich',
+      link: '/universities/tum',
+      title: 'TU Munich',
+      description: 'Excellence in engineering and tech.'
+    },
+    { 
+      image: '/uk.jpg', 
+      text: 'NUS Singapore',
+      link: '/universities/nus',
+      title: 'NUS Singapore',
+      description: 'Leading university in Asia.'
+    },
+    { 
+      image: '/tokyo.jpg', 
+      text: 'Global Campus',
+      link: '/universities/generic',
+      title: 'Global Campus',
+      description: 'A place for everyone.'
+    },
+    {
+      image: '/grad.jpg', 
+      text: 'Madrid University',
+      link: '/universities/madrid',
+      title: 'Madrid University',
+      description: 'Study in sunny Spain.'
+    },
+    {
+      image: '/nijmegen.webp', 
+      text: 'Tokyo University',
+      link: '/universities/tokyo',
+      title: 'Tokyo University',
+      description: 'Explore Japanese academics.'
+    },
+    {
+      image: '/stanford.jpg', 
+      text: 'My Alma Mater',
+      link: '/universities/original',
+      title: 'My Alma Mater',
+      description: 'Where my journey began.'
+    },
+    {
+      image: '/j.jpg', 
+      text: 'International Study', 
+      link: '/universities/international',
+      title: 'International Study',
+      description: 'Broaden your horizons.'
+    },
+  ], []); 
+
+  // Duplicate the items multiple times to ensure a continuous carousel feel
+  const heroGalleryItems = useMemo(() => [ 
+    ...originalHeroGalleryItems,
+    ...originalHeroGalleryItems,
+    ...originalHeroGalleryItems,
+    ...originalHeroGalleryItems, 
+    ...originalHeroGalleryItems, // Duplicated 5 times now for very smooth loop
+  ], [originalHeroGalleryItems]); 
+
 
   return (
     <section className="relative min-h-screen flex items-start justify-center pt-16 sm:pt-20 lg:pt-[70px] pb-8 sm:pb-10 overflow-hidden">
@@ -101,7 +211,7 @@ const Hero = () => {
         <div className="absolute inset-0 bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50 dark:from-gray-900 dark:via-blue-900/20 dark:to-purple-900/20"></div>
         <div className="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg%20width%3D%2260%22%20height%3D%2260%22%20viewBox%3D%220%200%2060%2060%22%20xmlns%3D%22http://www.w3.org/2000/svg%22%3E%3Cg%20fill%3D%22none%22%20fill-rule%3D%22evenodd%22%3E%3Cg%20fill%3D%22%236366f1%22%20fill-opacity%3D%220.05%22%3E%3Ccircle%20cx%3D%2230%22%20cy%3D%2230%22%20r%3D%222%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')] opacity-40"></div>
 
-        {/* Floating orbs with parallax effect */}
+        {/* Floating orbs with parallax effect - THESE ARE THE BACKGROUND BUBBLES TO KEEP */}
         <div className="absolute top-1/4 left-1/4 w-32 h-32 sm:w-48 sm:h-48 lg:w-64 lg:h-64 bg-gradient-to-r from-blue-400/20 to-purple-400/20 rounded-full blur-3xl animate-float"></div>
         <div className="absolute bottom-1/4 right-1/4 w-24 h-24 sm:w-32 sm:h-32 lg:w-48 lg:h-48 bg-gradient-to-r from-purple-400/20 to-pink-400/20 rounded-full blur-3xl animate-float [animation-delay:2s]"></div>
       </div>
@@ -192,7 +302,7 @@ const Hero = () => {
               </div>
             </SlideInUp>
 
-            {/* Enhanced Trust Indicators */}
+            {/* Enhanced Trust Indicators (kept as is, these are static text) */}
             <FadeInText delay={1.2}>
               <div className="space-y-3 sm:space-y-4">
                 <p className="text-sm sm:text-base text-gray-600 dark:text-gray-400 font-medium">
@@ -215,39 +325,22 @@ const Hero = () => {
                 </div>
               </div>
             </FadeInText>
-          </div>
+          </div> {/* Closing div for content section */}
 
-          {/* Enhanced Visual Section */}
+          {/* Enhanced Visual Section (now containing CircularGallery) */}
           <div className="relative lg:flex lg:justify-end">
             <div className="relative w-full max-w-lg mx-auto lg:mx-0">
-              {/* Main Hero Image */}
-              <div className="relative z-10">
-                <div className="relative w-full h-64 sm:h-80 lg:h-96 rounded-2xl overflow-hidden shadow-2xl">
-                  <img
-                    src="/src/assets/founder_photo.jpg"
-                    alt="Study Abroad Success"
-                    className="w-full h-full object-cover"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
-                </div>
+              {/* CircularGallery now in the main hero image spot */}
+              <div className="relative z-10 w-full h-[600px] lg:h-[700px] rounded-2xl overflow-hidden shadow-2xl border border-gray-200/50 dark:border-gray-700/50">
+                <CircularGallery 
+                  items={heroGalleryItems} 
+                  bend={0.01} // Very subtle bend
+                  scrollSpeed={0.2} // Reduced scroll speed
+                  scrollEase={0.1}  
+                />
               </div>
 
-              {/* Floating Elements */}
-              <div className="absolute -top-4 -right-4 w-20 h-20 sm:w-24 sm:h-24 bg-gradient-to-br from-blue-500 to-purple-600 rounded-2xl shadow-xl flex items-center justify-center transform rotate-12 animate-float">
-                <div className="text-white text-center">
-                  <div className="text-lg sm:text-xl font-bold">500+</div>
-                  <div className="text-xs">Students</div>
-                </div>
-              </div>
-
-              <div className="absolute -bottom-4 -left-4 w-16 h-16 sm:w-20 sm:h-20 bg-gradient-to-br from-green-500 to-emerald-600 rounded-2xl shadow-xl flex items-center justify-center transform -rotate-12 animate-float [animation-delay:1s]">
-                <div className="text-white text-center">
-                  <div className="text-sm sm:text-base font-bold">98%</div>
-                  <div className="text-xs">Success</div>
-                </div>
-              </div>
-
-              {/* Background Decorative Elements */}
+              {/* Background Decorative Elements (these are the bubbles from original design) */}
               <div className="absolute -top-8 -left-8 w-32 h-32 bg-gradient-to-br from-blue-400/20 to-purple-400/20 rounded-full blur-2xl"></div>
               <div className="absolute -bottom-8 -right-8 w-24 h-24 bg-gradient-to-br from-purple-400/20 to-pink-400/20 rounded-full blur-2xl"></div>
             </div>
