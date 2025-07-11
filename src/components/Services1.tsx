@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from "react";
+import { Link } from "react-router-dom";
 import {
   ArrowRight,
   Check,
@@ -594,13 +595,16 @@ const Services1 = () => {
           >
             <button className="group relative overflow-hidden bg-white text-blue-600 px-8 py-4 rounded-2xl font-bold transition-all duration-500 hover:shadow-2xl hover:scale-105 active:scale-95"></button>
 
-            <button className="group relative overflow-hidden bg-white text-blue-600 dark:text-gray-800 px-8 py-4 rounded-2xl font-bold transition-all duration-500 hover:shadow-2xl hover:scale-105 active:scale-95">
+            <Link
+              to="/Contact" 
+              className="group relative overflow-hidden bg-white text-blue-600 dark:text-gray-800 px-8 py-4 rounded-2xl font-bold transition-all duration-500 hover:shadow-2xl hover:scale-105 active:scale-95 inline-flex items-center justify-center" // <-- Added inline-flex, items-center, justify-center for proper styling
+            >
               <span className="relative z-10 flex items-center justify-center">
                 Schedule a Consultation
                 <ArrowRight className="ml-2 h-5 w-5 transition-transform duration-300 group-hover:translate-x-2" />
               </span>
               <div className="absolute inset-0 bg-gradient-to-r from-black to-blue-800 opacity-0 group-hover:opacity-10 transition-opacity duration-300"></div>
-            </button>
+            </Link>
           </div>
 
           <div className="mt-8 text-blue-100">
