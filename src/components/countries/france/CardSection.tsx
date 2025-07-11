@@ -18,11 +18,11 @@ const FranceStudyGuide = () => {
       icon: <Globe className="w-5 h-5" />,
       content: (
         <div className="space-y-6">
-          <div className="bg-gray-50 p-4 rounded-lg">
-            <h4 className="font-semibold text-gray-800 mb-3">
+          <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg">
+            <h4 className="font-semibold text-gray-800 dark:text-white mb-3">
               IELTS Requirements
             </h4>
-            <div className="space-y-2">
+            <div className="space-y-2 text-gray-700 dark:text-gray-300">
               <p>
                 <span className="font-medium">General:</span> Minimum overall
                 IELTS band score of 6.5 is common, with some universities
@@ -40,11 +40,11 @@ const FranceStudyGuide = () => {
             </div>
           </div>
 
-          <div className="bg-gray-50 p-4 rounded-lg">
-            <h4 className="font-semibold text-gray-800 mb-3">
+          <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg">
+            <h4 className="font-semibold text-gray-800 dark:text-white mb-3">
               TOEFL Requirements
             </h4>
-            <div className="space-y-2">
+            <div className="space-y-2 text-gray-700 dark:text-gray-300">
               <p>
                 <span className="font-medium">General:</span> Minimum TOEFL
                 score of 80, but scores in the 90-100 range are more typical for
@@ -57,11 +57,11 @@ const FranceStudyGuide = () => {
             </div>
           </div>
 
-          <div className="bg-blue-50 p-4 rounded-lg border-l-4 border-blue-400">
-            <h4 className="font-semibold text-blue-800 mb-2">
+          <div className="bg-blue-50 dark:bg-blue-900/20 p-4 rounded-lg border-l-4 border-blue-400 dark:border-blue-600">
+            <h4 className="font-semibold text-blue-800 dark:text-blue-200 mb-2">
               Alternative Proof of English Proficiency
             </h4>
-            <ul className="list-disc list-inside space-y-1 text-blue-700">
+            <ul className="list-disc list-inside space-y-1 text-blue-700 dark:text-blue-300">
               <li>
                 Medium of Instruction (MOI) Certificate from previous
                 institution
@@ -80,11 +80,11 @@ const FranceStudyGuide = () => {
       content: (
         <div className="space-y-6">
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <div className="bg-gray-50 p-4 rounded-lg">
-              <h4 className="font-semibold text-gray-800 mb-3">
+            <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg">
+              <h4 className="font-semibold text-gray-800 dark:text-white mb-3">
                 Short-stay Visa (Schengen)
               </h4>
-              <ul className="space-y-2 text-sm">
+              <ul className="space-y-2 text-sm text-gray-700 dark:text-gray-300">
                 <li>
                   <span className="font-medium">Duration:</span> Under 90 days
                 </li>
@@ -101,11 +101,11 @@ const FranceStudyGuide = () => {
               </ul>
             </div>
 
-            <div className="bg-gray-50 p-4 rounded-lg">
-              <h4 className="font-semibold text-gray-800 mb-3">
+            <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg">
+              <h4 className="font-semibold text-gray-800 dark:text-white mb-3">
                 Long-stay Visa (VLS-TS)
               </h4>
-              <ul className="space-y-2 text-sm">
+              <ul className="space-y-2 text-sm text-gray-700 dark:text-gray-300">
                 <li>
                   <span className="font-medium">Duration:</span> 6+ months
                 </li>
@@ -124,11 +124,11 @@ const FranceStudyGuide = () => {
             </div>
           </div>
 
-          <div className="bg-yellow-50 p-4 rounded-lg border-l-4 border-yellow-400">
-            <h4 className="font-semibold text-yellow-800 mb-2">
+          <div className="bg-yellow-50 dark:bg-yellow-900/20 p-4 rounded-lg border-l-4 border-yellow-400 dark:border-yellow-600">
+            <h4 className="font-semibold text-yellow-800 dark:text-yellow-200 mb-2">
               Processing Information
             </h4>
-            <div className="space-y-2 text-yellow-700">
+            <div className="space-y-2 text-yellow-700 dark:text-yellow-300">
               <p>
                 <span className="font-medium">Processing Time:</span> 10-12
                 weeks on average
@@ -153,11 +153,11 @@ const FranceStudyGuide = () => {
       content: (
         <div className="space-y-6">
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <div className="bg-gray-50 p-4 rounded-lg">
-              <h4 className="font-semibold text-gray-800 mb-3">
+            <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg">
+              <h4 className="font-semibold text-gray-800 dark:text-white mb-3">
                 On-Campus (CROUS)
               </h4>
-              <ul className="space-y-2 text-sm">
+              <ul className="space-y-2 text-sm text-gray-700 dark:text-gray-300">
                 <li>
                   <span className="font-medium">Cost:</span> Subsidized rates,
                   may be more expensive than shared flats
@@ -177,9 +177,9 @@ const FranceStudyGuide = () => {
               </ul>
             </div>
 
-            <div className="bg-gray-50 p-4 rounded-lg">
-              <h4 className="font-semibold text-gray-800 mb-3">Off-Campus</h4>
-              <ul className="space-y-2 text-sm">
+            <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg">
+              <h4 className="font-semibold text-gray-800 dark:text-white mb-3">Off-Campus</h4>
+              <ul className="space-y-2 text-sm text-gray-700 dark:text-gray-300">
                 <li>
                   <span className="font-medium">Shared Flats:</span> Cheaper
                   option, shared utilities
@@ -200,11 +200,11 @@ const FranceStudyGuide = () => {
             </div>
           </div>
 
-          <div className="bg-green-50 p-4 rounded-lg border-l-4 border-green-400">
-            <h4 className="font-semibold text-green-800 mb-2">
+          <div className="bg-green-50 dark:bg-green-900/20 p-4 rounded-lg border-l-4 border-green-400 dark:border-green-600">
+            <h4 className="font-semibold text-green-800 dark:text-green-200 mb-2">
               Key Considerations
             </h4>
-            <ul className="list-disc list-inside space-y-1 text-green-700">
+            <ul className="list-disc list-inside space-y-1 text-green-700 dark:text-green-300">
               <li>
                 Budget carefully - on-campus may include amenities, off-campus
                 requires separate budgeting
@@ -225,31 +225,31 @@ const FranceStudyGuide = () => {
       icon: <Users className="w-5 h-5" />,
       content: (
         <div className="space-y-6">
-          <div className="bg-gray-50 p-4 rounded-lg">
-            <h4 className="font-semibold text-gray-800 mb-3">
+          <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg">
+            <h4 className="font-semibold text-gray-800 dark:text-white mb-3">
               Post-Study Work Visa Options
             </h4>
             <div className="space-y-3">
-              <div className="border-l-4 border-blue-400 pl-3">
-                <h5 className="font-medium text-blue-800">
+              <div className="border-l-4 border-blue-400 dark:border-blue-600 pl-3">
+                <h5 className="font-medium text-blue-800 dark:text-blue-200">
                   Autorisation Provisoire de Séjour (APS)
                 </h5>
-                <p className="text-sm text-blue-700">
+                <p className="text-sm text-blue-700 dark:text-blue-300">
                   12-month visa allowing international students to seek
                   employment after graduation
                 </p>
               </div>
-              <div className="border-l-4 border-purple-400 pl-3">
-                <h5 className="font-medium text-purple-800">Talent Passport</h5>
-                <p className="text-sm text-purple-700">
+              <div className="border-l-4 border-purple-400 dark:border-purple-600 pl-3">
+                <h5 className="font-medium text-purple-800 dark:text-purple-200">Talent Passport</h5>
+                <p className="text-sm text-purple-700  dark:text-purple-300">
                   Designed for high-skilled individuals and graduates
                 </p>
               </div>
-              <div className="border-l-4 border-green-400 pl-3">
-                <h5 className="font-medium text-green-800">
+              <div className="border-l-4 border-green-400 dark:border-green-600 pl-3">
+                <h5 className="font-medium text-green-800 dark:text-green-200">
                   European Blue Card
                 </h5>
-                <p className="text-sm text-green-700">
+                <p className="text-sm text-green-700 dark:text-green-300">
                   Pathway for highly skilled workers, including international
                   graduates
                 </p>
@@ -257,11 +257,11 @@ const FranceStudyGuide = () => {
             </div>
           </div>
 
-          <div className="bg-blue-50 p-4 rounded-lg">
-            <h4 className="font-semibold text-blue-800 mb-3">
+          <div className="bg-blue-50 dark:bg-blue-900/20 p-4 rounded-lg">
+            <h4 className="font-semibold text-blue-800 dark:text-blue-200 mb-3">
               Permanent Residency (PR) Requirements
             </h4>
-            <ul className="space-y-2 text-blue-700">
+            <ul className="space-y-2 text-blue-700 dark:text-blue-300">
               <li>
                 <span className="font-medium">Residency:</span> Continuous
                 5-year residence in France
@@ -281,11 +281,11 @@ const FranceStudyGuide = () => {
             </ul>
           </div>
 
-          <div className="bg-red-50 p-4 rounded-lg border-l-4 border-red-400">
-            <h4 className="font-semibold text-red-800 mb-2">
+          <div className="bg-red-50 dark:bg-red-900/20 p-4 rounded-lg border-l-4 border-red-400 dark:border-red-600">
+            <h4 className="font-semibold text-red-800 dark:text-red-200 mb-2">
               Work Hour Restrictions
             </h4>
-            <p className="text-red-700">
+            <p className="text-red-700 dark:text-red-300">
               Maximum 10 hours per day and 48 hours per week according to French
               labor law
             </p>
@@ -299,11 +299,11 @@ const FranceStudyGuide = () => {
       icon: <BookOpen className="w-5 h-5" />,
       content: (
         <div className="space-y-6">
-          <div className="bg-green-50 p-4 rounded-lg border-l-4 border-green-400">
-            <h4 className="font-semibold text-green-800 mb-3">
+          <div className="bg-green-50 dark:bg-green-900/20 p-4 rounded-lg border-l-4 border-green-400 dark:border-green-600">
+            <h4 className="font-semibold text-green-800 dark:text-green-200  mb-3">
               Convention de Stage Process
             </h4>
-            <p className="text-green-700 mb-3">
+            <p className="text-green-700 dark:text-green-300 mb-3">
               Once you've been offered an internship, you'll need to finalize
               your Convention de Stage. The agreement must be signed by you,
               your school, and the company before you can start working.
@@ -316,10 +316,10 @@ const FranceStudyGuide = () => {
                 1
               </div>
               <div>
-                <h5 className="font-semibold text-gray-800">
+                <h5 className="font-semibold text-gray-800 dark:text-white">
                   Confirm the Details
                 </h5>
-                <p className="text-gray-600 text-sm">
+                <p className="text-gray-600 dark:text-white text-sm">
                   Make sure the start date, duration, and payment terms are all
                   clear
                 </p>
@@ -331,10 +331,10 @@ const FranceStudyGuide = () => {
                 2
               </div>
               <div>
-                <h5 className="font-semibold text-gray-800">
+                <h5 className="font-semibold text-gray-800 dark:text-white">
                   Talk to Your School
                 </h5>
-                <p className="text-gray-600 text-sm">
+                <p className="text-gray-600  dark:text-white text-sm">
                   They'll provide the Convention de Stage and help you fill it
                   out
                 </p>
@@ -346,10 +346,10 @@ const FranceStudyGuide = () => {
                 3
               </div>
               <div>
-                <h5 className="font-semibold text-gray-800">
+                <h5 className="font-semibold text-gray-800 dark:text-white">
                   Follow French Law
                 </h5>
-                <p className="text-gray-600 text-sm">
+                <p className="text-gray-600 dark:text-white text-sm">
                   If your internship is longer than two months, you should get
                   paid
                 </p>
@@ -361,10 +361,10 @@ const FranceStudyGuide = () => {
                 4
               </div>
               <div>
-                <h5 className="font-semibold text-gray-800">
+                <h5 className="font-semibold text-gray-800 dark:text-white">
                   Get the Signatures
                 </h5>
-                <p className="text-gray-600 text-sm">
+                <p className="text-gray-600 dark:text-white text-sm">
                   You, your school, and the company all need to sign the
                   Convention de Stage
                 </p>
@@ -380,30 +380,30 @@ const FranceStudyGuide = () => {
       icon: <Calendar className="w-5 h-5" />,
       content: (
         <div className="space-y-4">
-          <div className="bg-blue-50 p-4 rounded-lg">
-            <h4 className="font-semibold text-blue-800 mb-3">
+          <div className="bg-blue-50 dark:bg-blue-900/20 p-4 rounded-lg">
+            <h4 className="font-semibold text-blue-800 dark:text-blue-200 mb-3">
               Public Holidays in France
             </h4>
-            <p className="text-blue-700 text-sm mb-4">
+            <p className="text-blue-700 dark:text-blue-300 text-sm mb-4">
               Understanding national holidays helps with planning your studies
               and work schedule.
             </p>
           </div>
 
           <div className="overflow-x-auto">
-            <table className="w-full border-collapse border border-gray-300">
+            <table className="w-full border-collapse border border-gray-300 dark:border-gray-700">
               <thead>
-                <tr className="bg-gray-100">
-                  <th className="border border-gray-300 px-4 py-2 text-left">
+                <tr className="bg-gray-100 dark:bg-gray-800">
+                  <th className="border border-gray-300 dark:border-gray-700 px-4 py-2 text-left">
                     Date
                   </th>
-                  <th className="border border-gray-300 px-4 py-2 text-left">
+                  <th className="border border-gray-300 dark:border-gray-700 px-4 py-2 text-left">
                     English Name
                   </th>
-                  <th className="border border-gray-300 px-4 py-2 text-left">
+                  <th className="border border-gray-300 dark:border-gray-700 px-4 py-2 text-left">
                     Local Name
                   </th>
-                  <th className="border border-gray-300 px-4 py-2 text-left">
+                  <th className="border border-gray-300 dark:border-gray-700 px-4 py-2 text-left">
                     Remarks
                   </th>
                 </tr>
@@ -491,18 +491,18 @@ const FranceStudyGuide = () => {
                 ].map((holiday, index) => (
                   <tr
                     key={index}
-                    className={index % 2 === 0 ? "bg-gray-50" : "bg-white"}
+                    className={index % 2 === 0 ? "bg-gray-50 dark:bg-gray-800/50" : "bg-white dark:bg-gray-800"}
                   >
-                    <td className="border border-gray-300 px-4 py-2 text-sm">
+                    <td className="border border-gray-300 dark:border-gray-700 px-4 py-2 text-sm">
                       {holiday.date}
                     </td>
-                    <td className="border border-gray-300 px-4 py-2 text-sm font-medium">
+                    <td className="border border-gray-300 dark:border-gray-700 px-4 py-2 text-sm font-medium">
                       {holiday.english}
                     </td>
-                    <td className="border border-gray-300 px-4 py-2 text-sm font-italic">
+                    <td className="border border-gray-300 dark:border-gray-700 px-4 py-2 text-sm font-italic">
                       {holiday.local}
                     </td>
-                    <td className="border border-gray-300 px-4 py-2 text-sm text-gray-600">
+                    <td className="border border-gray-300 dark:border-gray-700 px-4 py-2 text-sm text-gray-600">
                       {holiday.remarks}
                     </td>
                   </tr>
@@ -516,12 +516,12 @@ const FranceStudyGuide = () => {
   ];
 
   return (
-    <div className="max-w-6xl mx-auto p-6 bg-white">
+    <div className="max-w-6xl mx-auto p-6 bg-white dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300">
       <div className="text-center mb-8">
-        <h1 className="text-3xl font-bold text-gray-800 mb-2">
+        <h1 className="text-3xl font-bold text-gray-800 dark:text-white mb-2">
           Complete Guide to Studying & Working in France
         </h1>
-        <p className="text-gray-600">
+        <p className="text-gray-600 dark:text-gray-300">
           Everything you need to know about language requirements, visas,
           accommodation, and more
         </p>
@@ -530,8 +530,8 @@ const FranceStudyGuide = () => {
       <div className="flex flex-col lg:flex-row gap-6">
         {/* Navigation Sidebar */}
         <div className="w-full lg:w-1/4">
-          <div className="bg-gray-50 rounded-lg p-4 lg:sticky lg:top-6">
-            <h3 className="font-semibold text-gray-800 mb-4">
+          <div className="bg-gray-50 dark:bg-gray-800 rounded-lg p-4 lg:sticky lg:top-6">
+            <h3 className="font-semibold text-gray-800 dark:text-white mb-4">
               Quick Navigation
             </h3>
             <nav className="space-y-2">
@@ -542,7 +542,7 @@ const FranceStudyGuide = () => {
                   className={`w-full flex items-center space-x-3 px-3 py-2 rounded-lg text-left transition-colors ${
                     activeSection === section.id
                       ? "bg-blue-500 text-white"
-                      : "text-gray-700 hover:bg-gray-200"
+                      : "text-gray-700 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-700"
                   }`}
                 >
                   {section.icon}
@@ -555,16 +555,16 @@ const FranceStudyGuide = () => {
 
         {/* Main Content */}
         <div className="w-full lg:w-3/4">
-          <div className="bg-white border border-gray-200 rounded-lg shadow-sm">
+          <div className="bg-white  dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg shadow-sm">
             {sections.map((section) => (
               <div
                 key={section.id}
                 className={activeSection === section.id ? "block" : "hidden"}
               >
-                <div className="border-b border-gray-200 px-6 py-4">
+                <div className="border-b border-gray-200 dark:border-gray-700 px-6 py-4">
                   <div className="flex items-center space-x-3">
-                    <div className="text-blue-500">{section.icon}</div>
-                    <h2 className="text-2xl font-bold text-gray-800">
+                    <div className="text-blue-500 dark:text-blue-400">{section.icon}</div>
+                    <h2 className="text-2xl font-bold text-gray-800 dark:text-white">
                       {section.title}
                     </h2>
                   </div>
@@ -577,9 +577,9 @@ const FranceStudyGuide = () => {
       </div>
 
       <div className="mt-8 text-center">
-        <div className="bg-gray-50 rounded-lg p-6">
-          <h3 className="font-semibold text-gray-800 mb-2">Important Note</h3>
-          <p className="text-gray-600 text-sm">
+        <div className="bg-gray-50 dark:bg-gray-800 rounded-lg p-6">
+          <h3 className="font-semibold text-gray-800 dark:text-white mb-2">Important Note</h3>
+          <p className="text-gray-600 dark:text-gray-300 text-sm">
             Always verify requirements with official university websites and
             French government sources, as policies and requirements can change.
             This guide provides general information based on current data.
