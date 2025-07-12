@@ -5,7 +5,6 @@ import { useState, useEffect } from "react"
 import {
   ChevronLeft,
   ChevronRight,
-  MapPin,
   Users,
   Building2,
   GraduationCap,
@@ -101,8 +100,8 @@ const HeroSection: React.FC = () => {
       value: "41M+",
       detail: "Diverse & welcoming",
       color: "from-red-600 to-rose-600",
-      bgColor: "bg-red-50",
-      textColor: "text-red-700",
+      bgColor: "bg-red-50 dark:bg-red-900/20",
+      textColor: "text-white",
     },
     {
       icon: <GraduationCap className="w-6 h-6" />,
@@ -110,8 +109,8 @@ const HeroSection: React.FC = () => {
       value: "100+",
       detail: "World-class institutions",
       color: "from-indigo-600 to-purple-600",
-      bgColor: "bg-indigo-50",
-      textColor: "text-indigo-700",
+      bgColor: "bg-indigo-50 dark:bg-indigo-900/20",
+      textColor: "text-white",
     },
     {
       icon: <DollarSign className="w-6 h-6" />,
@@ -119,8 +118,8 @@ const HeroSection: React.FC = () => {
       value: "~CA$20K-30K", // Updated to reflect Canadian dollar
       detail: "Per year for int. students",
       color: "from-green-600 to-emerald-600",
-      bgColor: "bg-green-50",
-      textColor: "text-green-700",
+      bgColor: "bg-green-50 dark:bg-green-900/20",
+      textColor: "text-white",
     },
     {
       icon: <Building2 className="w-6 h-6" />,
@@ -128,8 +127,8 @@ const HeroSection: React.FC = () => {
       value: "Growing",
       detail: "Post-graduation work permits",
       color: "from-orange-600 to-amber-600",
-      bgColor: "bg-orange-50",
-      textColor: "text-orange-700",
+      bgColor: "bg-orange-50 dark:bg-orange-900/20",
+      textColor: "text-white",
     },
   ]
 
@@ -187,21 +186,14 @@ const HeroSection: React.FC = () => {
   }
 
   // Handler for direct slide navigation via dots
-  const goToSlide = (index: number): void => {
-    if (!isAnimating && index !== currentSlide) {
-      setIsAnimating(true)
-      setCurrentSlide(index)
-      setTimeout(() => setIsAnimating(false), 600) // Match CSS transition duration
-    }
-  }
 
   return (
-    <div className="relative min-h-screen bg-white overflow-hidden">
+    <div className="relative min-h-screen bg-white dark:bg-gray-900 overflow-hidden">
       {/* Decorative Background Elements */}
       <div className="absolute inset-0">
-        <div className="absolute top-20 left-10 w-72 h-72 bg-red-100/60 rounded-full blur-3xl animate-pulse"></div>
-        <div className="absolute bottom-32 right-16 w-96 h-96 bg-white-100/40 rounded-full blur-3xl animate-pulse delay-1000"></div>
-        <div className="absolute top-1/2 left-1/3 w-64 h-64 bg-red-100/30 rounded-full blur-3xl animate-pulse delay-500"></div>
+        <div className="absolute top-20 left-10 w-72 h-72 bg-red-100/60 dark:bg-red-900/40 rounded-full blur-3xl animate-pulse"></div>
+        <div className="absolute bottom-32 right-16 w-96 h-96 bg-white-100/40 dark:bg-gray-700/40 rounded-full blur-3xl animate-pulse delay-1000"></div>
+        <div className="absolute top-1/2 left-1/3 w-64 h-64 bg-red-100/30 dark:bg-red-900/30 rounded-full blur-3xl animate-pulse delay-500"></div>
       </div>
 
       {/* Canadian Flag Accent (Red, White, Red) */}
@@ -217,19 +209,19 @@ const HeroSection: React.FC = () => {
             {/* Left Content */}
             <div className="lg:pr-8 space-y-6 sm:space-y-8">
               <div className="space-y-4 sm:space-y-6">
-                <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black text-gray-900 leading-tight">
+                <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black text-gray-900 dark:text-white leading-tight">
                   Study in{" "}
                   <span className="bg-gradient-to-r from-red-600 to-pink-700 bg-clip-text text-transparent">
                     Canada
                   </span>
                 </h1>
-                <h2 className="text-lg sm:text-xl md:text-2xl text-gray-700 font-semibold">
+                <h2 className="text-lg sm:text-xl md:text-2xl text-gray-700 dark:text-white font-semibold">
                   Your gateway to <span className="text-red-600">world-class education</span> and endless opportunities
                 </h2>
               </div>
 
               <div className="space-y-4 sm:space-y-6">
-                <p className="text-base sm:text-lg text-gray-700 leading-relaxed font-medium">
+                <p className="text-base sm:text-lg text-gray-700 dark:text-white leading-relaxed font-medium">
                   Embark on an enriching academic journey in Canada, home to{" "}
                   <span className="font-bold text-red-600">over 100 globally recognized universities</span>. Immerse
                   yourself in a vibrant multicultural environment, benefit from a high quality of life, and explore
@@ -263,7 +255,7 @@ const HeroSection: React.FC = () => {
                     >
                       {feature.icon}
                     </div>
-                    <span className="text-xs sm:text-sm font-semibold text-gray-700 group-hover:text-gray-900">
+                    <span className="text-xs sm:text-sm font-semibold text-gray-700 dark:text-white group-hover:text-gray-900">
                       {feature.text}
                     </span>
                   </div>
@@ -358,9 +350,9 @@ const HeroSection: React.FC = () => {
                       </div>
                     </div>
                     <div className="space-y-1">
-                      <p className={`text-xs sm:text-sm font-bold ${stat.textColor}`}>{stat.label}</p>
-                      <p className="text-xl sm:text-2xl lg:text-3xl font-black text-gray-900">{stat.value}</p>
-                      <p className="text-xs text-gray-600 font-medium">{stat.detail}</p>
+                      <p className={`text-xs sm:text-sm font-bold text-gray-900 dark:text-white`}>{stat.label}</p>
+                      <p className="text-xl sm:text-2xl lg:text-3xl font-black text-gray-900 dark:text-white">{stat.value}</p>
+                      <p className="text-xs text-gray-600 dark:text-white font-medium">{stat.detail}</p>
                     </div>
                   </div>
                 ))}

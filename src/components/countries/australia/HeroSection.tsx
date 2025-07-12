@@ -202,12 +202,12 @@ const goToSlide = (index: number) => {
 
 
  return (
-    <div className="relative  bg-white dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300 overflow-hidden">
+    <div className="relative min-h-screen bg-white dark:bg-gray-900 overflow-hidden">
       {/* Decorative Background Elements */}
       <div className="absolute inset-0">
-        <div className="absolute top-20 left-10 w-72 h-72 bg-blue-200/60 dark:bg-blue-900/20 rounded-full blur-3xl animate-pulse"></div>
-        <div className="absolute bottom-32 right-16 w-96 h-96 bg-red-100/40 dark:bg-red-900/20 rounded-full blur-3xl animate-pulse delay-1000"></div>
-        <div className="absolute top-1/2 left-1/3 w-64 h-64 bg-yellow-100/30 dark:bg-yellow-900/20 rounded-full blur-3xl animate-pulse delay-500"></div>
+        <div className="absolute top-20 left-10 w-72 h-72 bg-blue-100/60 dark:bg-blue-900/40 rounded-full blur-3xl animate-pulse"></div>
+        <div className="absolute bottom-32 right-16 w-96 h-96 bg-indigo-100/40 dark:bg-indigo-900/40 rounded-full blur-3xl animate-pulse delay-1000"></div>
+        <div className="absolute top-1/2 left-1/3 w-64 h-64 bg-purple-100/30 dark:bg-purple-900/30 rounded-full blur-3xl animate-pulse delay-500"></div>
       </div>
 
       {/* Australia Flag Accent */}

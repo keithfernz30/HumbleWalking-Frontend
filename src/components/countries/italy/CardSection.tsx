@@ -376,35 +376,33 @@ const ItalyStudyGuide = () => {
   const [activeSection, setActiveSection] = React.useState(sections[0].id);
 
   return (
-    <div style={{ background: ITALY_WHITE }} className="max-w-6xl mx-auto py-8 px-4">
+    <div style={{ background: ITALY_WHITE }} className="max-w-6xl mx-auto py-8 px-4 bg-white dark:bg-gray-900">
       <h1 className="text-3xl font-bold mb-8 text-center" style={{ color: ITALY_GREEN }}>
-        Study in Italy: 2024 Guide
+        <span className="text-gray-900 dark:text-white">Study in Italy: 2024 Guide</span>
       </h1>
       <div className="flex gap-8">
         {/* Sidebar Navigation */}
-        <nav style={{ background: ITALY_GREEN }} className="w-64 flex-shrink-0 rounded-2xl py-6 px-2 flex flex-col gap-2">
-          {sections.map((section) => (
-            <button
-              key={section.id}
-              className={`flex items-center gap-3 px-4 py-3 rounded-lg font-semibold transition text-left ${
-                activeSection === section.id
-                  ? "shadow"
-                  : "hover:bg-green-700 hover:text-white"
-              }`}
-              style={{
-                background: activeSection === section.id ? ITALY_RED : "transparent",
-                color: activeSection === section.id ? "#fff" : "#fff",
-                border: activeSection === section.id ? `2px solid ${ITALY_WHITE}` : "none",
-              }}
-              onClick={() => setActiveSection(section.id)}
-            >
-              {section.icon}
-              <span>{section.title}</span>
-            </button>
-          ))}
-        </nav>
+        <div className="bg-gray-50 dark:bg-gray-900 rounded-lg p-4 sticky top-6">
+          <h3 className="font-semibold text-gray-800 dark:text-white mb-4">Quick Navigation</h3>
+          <nav className="space-y-2">
+            {sections.map((section) => (
+              <button
+                key={section.id}
+                onClick={() => setActiveSection(section.id)}
+                className={`w-full flex items-center space-x-3 px-3 py-2 rounded-lg text-left transition-colors ${
+                  activeSection === section.id
+                    ? "bg-blue-600 text-white dark:bg-blue-500"
+                    : "text-gray-800 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-800"
+                }`}
+              >
+                {section.icon}
+                <span className="text-sm font-medium">{section.title}</span>
+              </button>
+            ))}
+          </nav>
+        </div>
         {/* Content Area */}
-        <main className="flex-1 bg-white rounded-2xl shadow-lg p-8 min-h-[500px]">
+        <main className="flex-1 bg-white dark:bg-gray-900 rounded-2xl shadow-lg p-8 min-h-[500px]">
           {sections.find((section) => section.id === activeSection)?.content}
         </main>
       </div>

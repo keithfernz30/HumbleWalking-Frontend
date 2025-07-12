@@ -280,16 +280,14 @@ const SingaporeStudyGuide = () => {
   ];
 
   return (
-    <div className="max-w-6xl mx-auto p-6 bg-white">
-      <div className="text-center mb-8">
-        <h1 className="text-3xl font-bold text-gray-800 mb-2">
-          Complete Guide to Studying & Working in Singapore
-        </h1>
-        <p className="text-gray-600">
-          Everything you need to know about language requirements, visas,
-          internships, and more
-        </p>
-      </div>
+    <div className="container mx-auto px-4 py-8 sm:py-12 bg-white dark:bg-gray-900">
+      <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-center text-gray-900 dark:text-white mb-8 sm:mb-12 leading-tight">
+        Your Comprehensive <span className="text-red-600">Singapore</span> Study Guide
+      </h1>
+      <p className="text-gray-600 text-center text-lg dark:text-gray-400">
+        Everything you need to know about language requirements, visas,
+        internships, and more
+      </p>
 
       <div className="grid lg:grid-cols-4 gap-6">
         {/* Navigation Sidebar */}
@@ -319,16 +317,16 @@ const SingaporeStudyGuide = () => {
 
         {/* Main Content */}
         <div className="lg:col-span-3">
-          <div className="bg-white border border-gray-200 rounded-lg shadow-sm">
+          <div className="bg-white border border-gray-200 rounded-lg shadow-sm dark:bg-gray-800 dark:border-gray-700 dark:shadow-sm-dark">
             {sections.map((section) => (
               <div
                 key={section.id}
                 className={activeSection === section.id ? "block" : "hidden"}
               >
-                <div className="border-b border-gray-200 px-6 py-4">
+                <div className="border-b border-gray-200 px-6 py-4 dark:border-gray-700">
                   <div className="flex items-center space-x-3">
                     <div className="text-blue-500">{section.icon}</div>
-                    <h2 className="text-2xl font-bold text-gray-800">
+                    <h2 className="text-2xl font-bold text-gray-800 dark:text-white">
                       {section.title}
                     </h2>
                   </div>
@@ -341,9 +339,9 @@ const SingaporeStudyGuide = () => {
       </div>
 
       <div className="mt-8 text-center">
-        <div className="bg-gray-50 rounded-lg p-6">
-          <h3 className="font-semibold text-gray-800 mb-2">Important Note</h3>
-          <p className="text-gray-600 text-sm">
+        <div className="bg-gray-50 rounded-lg p-6 dark:bg-gray-800">
+          <h3 className="font-semibold text-gray-800 mb-2 dark:text-white">Important Note</h3>
+          <p className="text-gray-600 text-sm dark:text-gray-400">
             Always verify requirements with official university websites and
             Singaporian government sources, as policies and requirements can change.
             This guide provides general information based on current data.

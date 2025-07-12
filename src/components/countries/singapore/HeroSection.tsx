@@ -79,8 +79,7 @@ const HeroSection: React.FC = () => {
       value: "6.04M",
       detail: "Multicultural & globally connected",
       color: "from-blue-600 to-blue-800",
-      bgColor: "bg-blue-50",
-      textColor: "text-blue-700",
+      bgColor: "bg-white dark:bg-gray-800",
     },
     {
       icon: <GraduationCap className="w-6 h-6" />,
@@ -88,8 +87,7 @@ const HeroSection: React.FC = () => {
       value: "30+",
       detail: "World-class public & private institutions",
       color: "from-indigo-600 to-purple-600",
-      bgColor: "bg-indigo-50",
-      textColor: "text-indigo-700",
+      bgColor: "bg-white dark:bg-gray-800",
     },
     {
       icon: <Heart className="w-6 h-6" />,
@@ -97,8 +95,7 @@ const HeroSection: React.FC = () => {
       value: "2,800+ facilities",
       detail: "Advanced & globally accredited",
       color: "from-red-500 to-pink-600",
-      bgColor: "bg-red-50",
-      textColor: "text-red-700",
+      bgColor: "bg-white dark:bg-gray-800",
     },
     {
       icon: <Building2 className="w-6 h-6" />,
@@ -106,8 +103,7 @@ const HeroSection: React.FC = () => {
       value: "SGD 30,000-SGD 55,000",
       detail: "Annual tuition (Bachelor's)",
       color: "from-emerald-600 to-teal-600",
-      bgColor: "bg-emerald-50",
-      textColor: "text-emerald-700",
+      bgColor: "bg-white dark:bg-gray-800",
     },
   ];
 
@@ -168,12 +164,12 @@ const HeroSection: React.FC = () => {
   };
 
   return (
-    <div className="relative  bg-white overflow-hidden">
+    <div className="relative bg-white dark:bg-gray-900 overflow-hidden">
       {/* Decorative Background Elements */}
       <div className="absolute inset-0">
-        <div className="absolute top-20 left-10 w-72 h-72 bg-blue-100/60 rounded-full blur-3xl animate-pulse"></div>
-        <div className="absolute bottom-32 right-16 w-96 h-96 bg-indigo-100/40 rounded-full blur-3xl animate-pulse delay-1000"></div>
-        <div className="absolute top-1/2 left-1/3 w-64 h-64 bg-purple-100/30 rounded-full blur-3xl animate-pulse delay-500"></div>
+        <div className="absolute top-20 left-10 w-72 h-72 bg-blue-100/60 dark:bg-blue-900/40 rounded-full blur-3xl animate-pulse"></div>
+        <div className="absolute bottom-32 right-16 w-96 h-96 bg-indigo-100/40 dark:bg-indigo-900/40 rounded-full blur-3xl animate-pulse delay-1000"></div>
+        <div className="absolute top-1/2 left-1/3 w-64 h-64 bg-purple-100/30 dark:bg-purple-900/30 rounded-full blur-3xl animate-pulse delay-500"></div>
       </div>
 
       {/* Singapore Flag Accent */}
@@ -196,31 +192,20 @@ const HeroSection: React.FC = () => {
               </div>
 
               <div className="space-y-4">
-                <h1 className="text-5xl sm:text-6xl lg:text-7xl font-black leading-tight">
-                  <span className="bg-gradient-to-r from-blue-600 via-indigo-700 to-purple-700 bg-clip-text text-transparent">
-                    Singapore
-                  </span>
+                <h1 className="text-5xl sm:text-6xl lg:text-7xl font-black leading-tight text-gray-900 dark:text-white">
+                  <span className="bg-gradient-to-r from-red-600 via-white to-blue-600 bg-clip-text text-transparent">Singapore</span>
                 </h1>
-                <p className="text-2xl lg:text-3xl font-bold text-gray-800 leading-tight">
-                  Where Excellence Meets
-                  <span className="text-transparent bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text">
-                    {" "}
-                    Opportunity
-                  </span>
+                <p className="text-2xl lg:text-3xl font-bold text-gray-800 dark:text-white leading-tight">
+                  Where Opportunity Meets
+                  <span className="text-transparent bg-gradient-to-r from-red-600 to-blue-600 bg-clip-text">{' '}Excellence</span>
                 </p>
               </div>
             </div>
 
             {/* Description */}
             <div className="space-y-6">
-              <p className="text-lg text-gray-700 leading-relaxed font-medium">
-                Join{" "}
-                <span className="font-bold text-blue-600">
-                  70,000+ international students
-                </span>{" "}
-                in Singapore's globally ranked universities. Discover world-class education, 
-                cutting-edge research, and a vibrant, multicultural environment 
-                in one of Asia's most innovative and safe countries.
+              <p className="text-lg text-gray-700 dark:text-white leading-relaxed font-medium">
+                Join <span className="font-bold text-red-700 dark:text-red-300">50,000+ international students</span> in Singapore's top universities. Experience a world-class education, vibrant city life, and a gateway to Asia's booming economy.
               </p>
 
               {/* Action Buttons */}
@@ -380,15 +365,9 @@ const HeroSection: React.FC = () => {
                     </div>
                   </div>
                   <div className="space-y-1">
-                    <p className={`text-sm font-bold ${stat.textColor}`}>
-                      {stat.label}
-                    </p>
-                    <p className="text-2xl lg:text-3xl font-black text-gray-900">
-                      {stat.value}
-                    </p>
-                    <p className="text-xs text-gray-600 font-medium">
-                      {stat.detail}
-                    </p>
+                    <p className="text-sm font-bold text-gray-900 dark:text-white">{stat.label}</p>
+                    <p className="text-2xl lg:text-3xl font-black text-gray-900 dark:text-white">{stat.value}</p>
+                    <p className="text-xs font-medium text-gray-600 dark:text-gray-300">{stat.detail}</p>
                   </div>
                 </div>
               ))}

@@ -97,8 +97,8 @@ const HeroSection: React.FC = () => {
       value: "67.5M",
       detail: "Diverse multicultural society",
       color: "from-blue-600 to-blue-800",
-      bgColor: "bg-blue-50",
-      textColor: "text-blue-700",
+      bgColor: "bg-blue-50 dark:bg-blue-900/20",
+      textColor: "text-blue-700 dark:text-blue-300",
     },
     {
       icon: <GraduationCap className="w-6 h-6" />,
@@ -106,8 +106,8 @@ const HeroSection: React.FC = () => {
       value: "160+",
       detail: "Top global higher education",
       color: "from-indigo-600 to-purple-600",
-      bgColor: "bg-indigo-50",
-      textColor: "text-indigo-700",
+      bgColor: "bg-indigo-50 dark:bg-indigo-900/20",
+      textColor: "text-indigo-700 dark:text-indigo-300",
     },
     {
       icon: <Heart className="w-6 h-6" />,
@@ -115,8 +115,8 @@ const HeroSection: React.FC = () => {
       value: "NHS",
       detail: "Free healthcare system",
       color: "from-red-500 to-pink-600",
-      bgColor: "bg-red-50",
-      textColor: "text-red-700",
+      bgColor: "bg-red-50 dark:bg-red-900/20",
+      textColor: "text-red-700 dark:text-red-300",
     },
     {
       icon: <Building2 className="w-6 h-6" />,
@@ -124,8 +124,8 @@ const HeroSection: React.FC = () => {
       value: "£9,535",
       detail: "Annual tuition (Home students)",
       color: "from-emerald-600 to-teal-600",
-      bgColor: "bg-emerald-50",
-      textColor: "text-emerald-700",
+      bgColor: "bg-emerald-50 dark:bg-emerald-900/20",
+      textColor: "text-emerald-700 dark:text-emerald-300",
     },
   ];
 
@@ -186,18 +186,18 @@ const HeroSection: React.FC = () => {
   };
 
   return (
-    <div className="relative  bg-white overflow-hidden">
+    <div className="relative bg-white dark:bg-gray-900 overflow-hidden">
       {/* Decorative Background Elements */}
       <div className="absolute inset-0">
-        <div className="absolute top-20 left-10 w-72 h-72 bg-red-100/60 rounded-full blur-3xl animate-pulse"></div>
-        <div className="absolute bottom-32 right-16 w-96 h-96 bg-blue-100/40 rounded-full blur-3xl animate-pulse delay-1000"></div>
-        <div className="absolute top-1/2 left-1/3 w-64 h-64 bg-red-100/30 rounded-full blur-3xl animate-pulse delay-500"></div>
+        <div className="absolute top-20 left-10 w-72 h-72 bg-red-100/60 dark:bg-red-900/40 rounded-full blur-3xl animate-pulse"></div>
+        <div className="absolute bottom-32 right-16 w-96 h-96 bg-blue-100/40 dark:bg-blue-900/40 rounded-full blur-3xl animate-pulse delay-1000"></div>
+        <div className="absolute top-1/2 left-1/3 w-64 h-64 bg-red-100/30 dark:bg-red-900/30 rounded-full blur-3xl animate-pulse delay-500"></div>
       </div>
 
       {/* UK Flag Accent */}
       <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-blue-600 via-red-600 to-blue-600 shadow-sm"></div>
 
-      <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8  pb-20 mb-10">
+      <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 pb-20 mb-10">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center ">
           {/* Left Content */}
           <div className="space-y-8 order-2 lg:order-1 xl:mt-[-60px] lg:mt-10">
@@ -219,7 +219,7 @@ const HeroSection: React.FC = () => {
                     United Kingdom
                   </span>
                 </h1>
-                <p className="text-2xl lg:text-3xl font-bold text-gray-800 leading-tight">
+                <p className="text-2xl lg:text-3xl font-bold text-gray-800 dark:text-white leading-tight">
                   Where Tradition Meets
                   <span className="text-transparent bg-gradient-to-r from-blue-600 to-red-600 bg-clip-text">
                     {" "}
@@ -231,9 +231,9 @@ const HeroSection: React.FC = () => {
 
             {/* Description */}
             <div className="space-y-6">
-              <p className="text-lg text-gray-700 leading-relaxed font-medium">
+              <p className="text-lg text-gray-700 dark:text-white leading-relaxed font-medium">
                 Join{" "}
-                <span className="font-bold text-blue-600">
+                <span className="font-bold text-blue-600 dark:text-blue-300">
                   679,970+ international students
                 </span>{" "}
                 in the UK's prestigious universities. Experience world-class
@@ -402,7 +402,7 @@ const HeroSection: React.FC = () => {
                     <p className={`text-sm font-bold ${stat.textColor}`}>
                       {stat.label}
                     </p>
-                    <p className="text-2xl lg:text-3xl font-black text-gray-900">
+                    <p className="text-2xl lg:text-3xl font-black text-gray-900 dark:text-white">
                       {stat.value}
                     </p>
                     <p className="text-xs text-gray-600 font-medium">

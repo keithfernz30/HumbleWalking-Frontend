@@ -18,55 +18,55 @@ const UKStudyGuide = () => {
       icon: <Globe className="w-5 h-5" />,
       content: (
         <div className="space-y-6">
-          <div className="bg-gray-50 p-4 rounded-lg">
-            <h4 className="font-semibold text-gray-800 mb-3">
+          <div className="bg-gray-50 dark:bg-blue-900 p-4 rounded-lg">
+            <h4 className="font-semibold text-gray-800 dark:text-white mb-3">
               IELTS Requirements
             </h4>
             <div className="space-y-2">
-              <p>
+              <p className="text-gray-700 dark:text-white">
                 <span className="font-medium">Undergraduate:</span> Generally
                 IELTS 6.0-6.5 overall with minimum 5.5 in each component
               </p>
-              <p>
+              <p className="text-gray-700 dark:text-white">
                 <span className="font-medium">Postgraduate:</span> Usually IELTS
                 6.5-7.0 overall with minimum 6.0 in each component
               </p>
-              <p>
+              <p className="text-gray-700 dark:text-white">
                 <span className="font-medium">Top Universities:</span> Oxford,
                 Cambridge, Imperial may require IELTS 7.0-7.5 overall
               </p>
-              <p>
+              <p className="text-gray-700 dark:text-white">
                 <span className="font-medium">UKVI IELTS:</span> Required for
                 Student visa applications
               </p>
             </div>
           </div>
 
-          <div className="bg-gray-50 p-4 rounded-lg">
-            <h4 className="font-semibold text-gray-800 mb-3">
+          <div className="bg-gray-50 dark:bg-blue-900 p-4 rounded-lg">
+            <h4 className="font-semibold text-gray-800 dark:text-white mb-3">
               Alternative English Tests
             </h4>
             <div className="space-y-2">
-              <p>
+              <p className="text-gray-700 dark:text-white">
                 <span className="font-medium">TOEFL iBT:</span> 80-100 depending
                 on university and course level
               </p>
-              <p>
+              <p className="text-gray-700 dark:text-white">
                 <span className="font-medium">PTE Academic:</span> 59-69 overall
                 score typically required
               </p>
-              <p>
+              <p className="text-gray-700 dark:text-white">
                 <span className="font-medium">Cambridge English:</span> C1
                 Advanced or C2 Proficiency certificates
               </p>
             </div>
           </div>
 
-          <div className="bg-blue-50 p-4 rounded-lg border-l-4 border-blue-400">
-            <h4 className="font-semibold text-blue-800 mb-2">
+          <div className="bg-blue-50 dark:bg-blue-900 p-4 rounded-lg border-l-4 border-blue-400 dark:border-blue-600">
+            <h4 className="font-semibold text-blue-800 dark:text-blue-200 mb-2">
               CEFR Level Requirements
             </h4>
-            <ul className="list-disc list-inside space-y-1 text-blue-700">
+            <ul className="list-disc list-inside space-y-1 text-blue-700 dark:text-blue-300">
               <li>
                 <span className="font-medium">Degree level or above:</span> CEFR
                 Level B2 equivalent
@@ -555,10 +555,8 @@ const UKStudyGuide = () => {
       <div className="grid lg:grid-cols-4 gap-6">
         {/* Navigation Sidebar */}
         <div className="lg:col-span-1">
-          <div className="bg-gray-50 rounded-lg p-4 sticky top-6">
-            <h3 className="font-semibold text-gray-800 mb-4">
-              Quick Navigation
-            </h3>
+          <div className="bg-gray-50 dark:bg-gray-900 rounded-lg p-4 sticky top-6">
+            <h3 className="font-semibold text-gray-800 dark:text-white mb-4">Quick Navigation</h3>
             <nav className="space-y-2">
               {sections.map((section) => (
                 <button
@@ -566,8 +564,8 @@ const UKStudyGuide = () => {
                   onClick={() => setActiveSection(section.id)}
                   className={`w-full flex items-center space-x-3 px-3 py-2 rounded-lg text-left transition-colors ${
                     activeSection === section.id
-                      ? "bg-blue-500 text-white"
-                      : "text-gray-700 hover:bg-gray-200"
+                      ? "bg-blue-600 text-white dark:bg-blue-500"
+                      : "text-gray-800 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-800"
                   }`}
                 >
                   {section.icon}
@@ -602,9 +600,9 @@ const UKStudyGuide = () => {
       </div>
 
       <div className="mt-8 text-center">
-        <div className="bg-gray-50 rounded-lg p-6">
-          <h3 className="font-semibold text-gray-800 mb-2">Important Note</h3>
-          <p className="text-gray-600 text-sm">
+        <div className="bg-gray-50 dark:bg-gray-800 rounded-2xl p-6">
+          <h3 className="font-semibold text-gray-800 dark:text-white mb-2">Important Note</h3>
+          <p className="text-gray-600 dark:text-gray-300 text-sm">
             Always verify requirements with official university websites and UK
             government sources, as policies and requirements can change. This
             guide provides general information based on current data.

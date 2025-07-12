@@ -74,8 +74,7 @@ const HeroSection: React.FC = () => {
       value: "59M",
       detail: "23rd largest globally",
       color: "from-yellow-600 to-red-800",
-      bgColor: "bg-yellow-50",
-      textColor: "text-yellow-700",
+      bgColor: "bg-white dark:bg-gray-800",
     },
     {
       icon: <GraduationCap className="w-6 h-6" />,
@@ -83,8 +82,7 @@ const HeroSection: React.FC = () => {
       value: "90+",
       detail: "Historic & modern institutions",
       color: "from-red-600 to-orange-600",
-      bgColor: "bg-red-50",
-      textColor: "text-red-700",
+      bgColor: "bg-white dark:bg-gray-800",
     },
     {
       icon: <Heart className="w-6 h-6" />,
@@ -92,8 +90,7 @@ const HeroSection: React.FC = () => {
       value: "Ranked #2",
       detail: "WHO global ranking",
       color: "from-green-500 to-teal-600",
-      bgColor: "bg-green-50",
-      textColor: "text-green-700",
+      bgColor: "bg-white dark:bg-gray-800",
     },
     {
       icon: <Building2 className="w-6 h-6" />,
@@ -101,8 +98,7 @@ const HeroSection: React.FC = () => {
       value: "€900–4,000",
       detail: "Annual tuition (Bachelor's)",
       color: "from-emerald-600 to-teal-600",
-      bgColor: "bg-emerald-50",
-      textColor: "text-emerald-700",
+      bgColor: "bg-white dark:bg-gray-800",
     },
   ];
 
@@ -164,12 +160,12 @@ const HeroSection: React.FC = () => {
   };
 
   return (
-    <div className="relative min-h-screen bg-white overflow-hidden">
+    <div className="relative min-h-screen bg-white dark:bg-gray-900 overflow-hidden">
       {/* Decorative Background Elements */}
       <div className="absolute inset-0">
-        <div className="absolute top-20 left-10 w-72 h-72 bg-yellow-100/60 rounded-full blur-3xl animate-pulse"></div>
-        <div className="absolute bottom-32 right-16 w-96 h-96 bg-green-100/40 rounded-full blur-3xl animate-pulse delay-1000"></div>
-        <div className="absolute top-1/2 left-1/3 w-64 h-64 bg-red-100/30 rounded-full blur-3xl animate-pulse delay-500"></div>
+        <div className="absolute top-20 left-10 w-72 h-72 bg-yellow-100/60 dark:bg-yellow-900/40 rounded-full blur-3xl animate-pulse"></div>
+        <div className="absolute bottom-32 right-16 w-96 h-96 bg-green-100/40 dark:bg-green-900/40 rounded-full blur-3xl animate-pulse delay-1000"></div>
+        <div className="absolute top-1/2 left-1/3 w-64 h-64 bg-red-100/30 dark:bg-red-900/30 rounded-full blur-3xl animate-pulse delay-500"></div>
       </div>
 
       {/* Italy Flag Accent */}
@@ -192,12 +188,12 @@ const HeroSection: React.FC = () => {
               </div>
 
               <div className="space-y-4">
-                <h1 className="text-5xl sm:text-6xl lg:text-7xl font-black leading-tight">
+                <h1 className="text-5xl sm:text-6xl lg:text-7xl font-black leading-tight text-gray-900 dark:text-white">
                   <span className="bg-gradient-to-r from-green-600 via-white to-red-600 bg-clip-text text-transparent">
                     Italy
                   </span>
                 </h1>
-                <p className="text-2xl lg:text-3xl font-bold text-gray-800 leading-tight">
+                <p className="text-2xl lg:text-3xl font-bold text-gray-800 dark:text-white leading-tight">
                   Where History Inspires
                   <span className="text-transparent bg-gradient-to-r from-green-600 to-red-600 bg-clip-text">
                     {" "}
@@ -208,12 +204,8 @@ const HeroSection: React.FC = () => {
             </div>
             {/* Description */}
             <div className="space-y-6">
-              <p className="text-lg text-gray-700 leading-relaxed font-medium">
-                Join{" "}
-                <span className="font-bold text-green-600">
-                  30,000+ international students
-                </span>{" "}
-                at Italy’s prestigious universities. Experience affordable tuition, world-class research, and immerse yourself in a country celebrated for its art, culture, and Mediterranean lifestyle.
+              <p className="mt-6 text-lg text-gray-600 dark:text-white max-w-2xl">
+                Join <span className="font-bold text-green-700 dark:text-green-400">30,000+ international students</span> at Italy's prestigious universities. Experience affordable tuition, world-class research, and immerse yourself in a country celebrated for its art, culture, and Mediterranean lifestyle.
               </p>
 
               {/* Action Buttons */}
@@ -362,16 +354,16 @@ const HeroSection: React.FC = () => {
               {stats.map((stat, index) => (
                 <div
                   key={index}
-                  className={`group ${stat.bgColor} border border-gray-200 hover:border-gray-300 rounded-2xl p-6 transition-all duration-500 transform hover:scale-105 hover:shadow-xl cursor-pointer`}
+                  className={`group ${stat.bgColor} border border-gray-800 hover:border-gray-700 rounded-2xl p-6 transition-all duration-500 transform hover:scale-105 hover:shadow-xl cursor-pointer`}
                 >
                   <div className="flex items-center space-x-3 mb-2">
-                    <span className={`rounded-full p-2 ${stat.textColor}`}>
+                    <span className={`rounded-full p-2 text-white`}>
                       {stat.icon}
                     </span>
-                    <span className="text-2xl font-black">{stat.value}</span>
+                    <span className="text-2xl font-black text-gray-900 dark:text-white">{stat.value}</span>
                   </div>
-                  <p className="text-sm font-semibold">{stat.label}</p>
-                  <p className="text-xs text-gray-500 font-medium">{stat.detail}</p>
+                  <p className="text-sm font-semibold text-gray-900 dark:text-white">{stat.label}</p>
+                  <p className="text-xs font-medium text-gray-600 dark:text-gray-300">{stat.detail}</p>
                 </div>
               ))}
             </div>

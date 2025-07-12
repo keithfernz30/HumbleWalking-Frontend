@@ -18,22 +18,22 @@ const USAStudyGuide = () => {
       icon: <Globe className="w-5 h-5" />,
       content: (
         <div className="space-y-6">
-          <div className="bg-gray-50 p-4 rounded-lg">
-            <h4 className="font-semibold text-gray-800 mb-3">
+          <div className="bg-blue-900 p-4 rounded-lg">
+            <h4 className="font-semibold text-white mb-3">
                 IELTS Requirements
             </h4>
             <div className="space-y-2">
-                <p>
+                <p className="text-white">
                 <span className="font-medium">General:</span> Minimum overall IELTS
                  band score of 6.5 is commonly accepted, though some universities may 
                  require 7.0 or higher, especially for graduate programs.
                 </p>
-                <p>
+                <p className="text-white">
                 <span className="font-medium">Section-wise:</span> Minimum scores
                  of around 6.0 in each section (Listening, Reading, Writing, Speaking)
                   are typical, but some institutions may require 6.5 or higher per section.
                 </p>
-                <p>
+                <p className="text-white">
                 <span className="font-medium">Top Universities:</span> Institutions 
                 like Harvard, Stanford, and MIT often expect IELTS scores of 
                 7.0 or above, with strong section scores.
@@ -42,18 +42,18 @@ const USAStudyGuide = () => {
             </div>
 
 
-            <div className="bg-gray-50 p-4 rounded-lg">
-                <h4 className="font-semibold text-gray-800 mb-3">
+            <div className="bg-blue-900 p-4 rounded-lg">
+                <h4 className="font-semibold text-white mb-3">
                     TOEFL Requirements
                 </h4>
                 <div className="space-y-2">
-                    <p>
+                    <p className="text-white">
                     <span className="font-medium">General:</span> Minimum TOEFL iBT 
                     score of 80 is commonly accepted for undergraduate programs, 
                     while top universities and graduate programs typically require 
                     scores in the 100–110 range.
                     </p>
-                    <p>
+                    <p className="text-white">
                     <span className="font-medium">Section Requirements:</span> 
                     Many U.S. universities expect a minimum of 20–25 in each section 
                     (Reading, Listening, Speaking, Writing), depending on the program.
@@ -62,11 +62,11 @@ const USAStudyGuide = () => {
             </div>
 
 
-            <div className="bg-blue-50 p-4 rounded-lg border-l-4 border-blue-400">
-                <h4 className="font-semibold text-blue-800 mb-2">
+            <div className="bg-white dark:bg-gray-900 p-4 rounded-lg border border-gray-200">
+                <h4 className="font-semibold text-gray-800 dark:text-white mb-2">
                     Alternative Proof of English Proficiency
                 </h4>
-                <ul className="list-disc list-inside space-y-1 text-blue-700">
+                <ul className="list-disc list-inside space-y-1 text-gray-600 dark:text-gray-300">
                     <li>
                     Medium of Instruction (MOI) letter accepted by a limited number
                      of U.S. institutions (usually case-by-case)
@@ -565,12 +565,12 @@ const USAStudyGuide = () => {
   ];
 
   return (
-    <div className="max-w-6xl mx-auto p-6 bg-white">
+    <div className="max-w-6xl mx-auto p-6 bg-white dark:bg-gray-900">
       <div className="text-center mb-8">
-        <h1 className="text-3xl font-bold text-gray-800 mb-2">
+        <h1 className="text-3xl font-bold text-gray-800 dark:text-white mb-2">
           Complete Guide to Studying & Working in USA
         </h1>
-        <p className="text-gray-600">
+        <p className="text-gray-600 dark:text-gray-300">
           Everything you need to know about language requirements, visas,
           accommodation, and more
         </p>
@@ -579,10 +579,8 @@ const USAStudyGuide = () => {
       <div className="grid lg:grid-cols-4 gap-6">
         {/* Navigation Sidebar */}
         <div className="lg:col-span-1">
-          <div className="bg-gray-50 rounded-lg p-4 sticky top-6">
-            <h3 className="font-semibold text-gray-800 mb-4">
-              Quick Navigation
-            </h3>
+          <div className="bg-gray-50 dark:bg-gray-900 rounded-lg p-4 sticky top-6">
+            <h3 className="font-semibold text-gray-800 dark:text-white mb-4">Quick Navigation</h3>
             <nav className="space-y-2">
               {sections.map((section) => (
                 <button
@@ -590,8 +588,8 @@ const USAStudyGuide = () => {
                   onClick={() => setActiveSection(section.id)}
                   className={`w-full flex items-center space-x-3 px-3 py-2 rounded-lg text-left transition-colors ${
                     activeSection === section.id
-                      ? "bg-blue-500 text-white"
-                      : "text-gray-700 hover:bg-gray-200"
+                      ? "bg-blue-600 text-white dark:bg-blue-500"
+                      : "text-gray-800 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-800"
                   }`}
                 >
                   {section.icon}
@@ -604,7 +602,7 @@ const USAStudyGuide = () => {
 
         {/* Main Content */}
         <div className="lg:col-span-3">
-          <div className="bg-white border border-gray-200 rounded-lg shadow-sm">
+          <div className="bg-white dark:bg-gray-900 border border-gray-200 rounded-lg shadow-sm">
             {sections.map((section) => (
               <div
                 key={section.id}
@@ -613,7 +611,7 @@ const USAStudyGuide = () => {
                 <div className="border-b border-gray-200 px-6 py-4">
                   <div className="flex items-center space-x-3">
                     <div className="text-blue-500">{section.icon}</div>
-                    <h2 className="text-2xl font-bold text-gray-800">
+                    <h2 className="text-2xl font-bold text-gray-800 dark:text-white">
                       {section.title}
                     </h2>
                   </div>
@@ -626,9 +624,9 @@ const USAStudyGuide = () => {
       </div>
 
       <div className="mt-8 text-center">
-        <div className="bg-gray-50 rounded-lg p-6">
-          <h3 className="font-semibold text-gray-800 mb-2">Important Note</h3>
-          <p className="text-gray-600 text-sm">
+        <div className="bg-gray-50 dark:bg-gray-800 rounded-2xl p-6">
+          <h3 className="font-semibold text-gray-800 dark:text-white mb-2">Important Note</h3>
+          <p className="text-gray-600 dark:text-gray-300 text-sm">
             Always verify requirements with official university websites and
             Irish government sources, as policies and requirements can change.
             This guide provides general information based on current data.

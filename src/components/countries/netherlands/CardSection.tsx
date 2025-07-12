@@ -5,7 +5,6 @@ import {
   FileText,
   Globe,
   Users,
-  BookOpen,
 } from "lucide-react";
 
 interface Section {
@@ -356,16 +355,14 @@ const NetherlandsStudyGuide = () => {
   ];
 
   return (
-    <div className="max-w-6xl mx-auto p-6 bg-white dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300">
-      <div className="text-center mb-8">
-        <h1 className="text-3xl font-bold text-gray-800 dark:text-white mb-2">
-          Complete Guide to Studying & Working in Netherlands
-        </h1>
-        <p className="text-gray-600 dark:text-gray-300">
-          Everything you need to know about language requirements, visas,
-          accommodation, and more in the Netherlands
-        </p>
-      </div>
+    <div className="container mx-auto px-4 py-8 sm:py-12 bg-white dark:bg-gray-900">
+      <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-center text-gray-900 dark:text-white mb-8 sm:mb-12 leading-tight">
+        Your Comprehensive <span className="text-orange-600">Netherlands</span> Study Guide
+      </h1>
+      <p className="text-gray-600 dark:text-gray-300 text-center mb-8">
+        Everything you need to know about language requirements, visas,
+        accommodation, and more in the Netherlands
+      </p>
 
       <div className="grid lg:grid-cols-4 gap-6">
         <div className="lg:col-span-1">

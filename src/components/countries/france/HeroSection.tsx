@@ -97,17 +97,26 @@ const HeroSection: React.FC = () => {
       value: "66.6M",
       detail: "23rd largest globally",
       color: "from-blue-600 to-blue-800",
+ jai_dev
+      bgColor: "bg-white dark:bg-gray-800",
+
       bgColor: "bg-blue-50 dark:bg-blue-900/20",
       textColor: "text-blue-700 dark:text-blue-300",
+ master
     },
     {
       icon: <GraduationCap className="w-6 h-6" />,
       label: "Universities",
       value: "3,500+",
       detail: "4th most popular globally",
+ jai_dev
+      color: "from-indigo-600 to-purple-600",
+      bgColor: "bg-white dark:bg-gray-800",
+
       color: "from-indigo-600 to-purple-800",
       bgColor: "bg-indigo-50 dark:bg-indigo-900/20",
       textColor: "text-indigo-700 dark:text-indigo-300",
+ master
     },
     {
       icon: <Heart className="w-6 h-6" />,
@@ -115,8 +124,12 @@ const HeroSection: React.FC = () => {
       value: "2,989",
       detail: "World-class facilities",
       color: "from-red-500 to-pink-600",
+ jai_dev
+      bgColor: "bg-white dark:bg-gray-800",
+
       bgColor: "bg-red-50 dark:bg-red-900/20",
       textColor: "text-red-700 dark:text-red-300",
+ master
     },
     {
       icon: <Building2 className="w-6 h-6" />,
@@ -124,8 +137,12 @@ const HeroSection: React.FC = () => {
       value: "€1,500",
       detail: "Annual tuition (Bachelor's)",
       color: "from-emerald-600 to-teal-600",
+ jai_dev
+      bgColor: "bg-white dark:bg-gray-800",
+
       bgColor: "bg-emerald-50 dark:bg-emerald-900/20",
       textColor: "text-emerald-700 dark:text-emerald-300",
+ master
     },
   ];
 
@@ -186,6 +203,15 @@ const HeroSection: React.FC = () => {
   };
 
   return (
+jai_dev
+    <div className="relative bg-white dark:bg-gray-900 overflow-hidden">
+      {/* Decorative Background Elements */}
+      <div className="absolute inset-0">
+        <div className="absolute top-20 left-10 w-72 h-72 bg-blue-100/60 dark:bg-blue-900/40 rounded-full blur-3xl animate-pulse"></div>
+        <div className="absolute bottom-32 right-16 w-96 h-96 bg-indigo-100/40 dark:bg-indigo-900/40 rounded-full blur-3xl animate-pulse delay-1000"></div>
+        <div className="absolute top-1/2 left-1/3 w-64 h-64 bg-purple-100/30 dark:bg-purple-900/30 rounded-full blur-3xl animate-pulse delay-500"></div>
+      </div>
+
 <div className="relative min-h-screen bg-white dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300 overflow-hidden">
   {/* Decorative Background Elements */}
   <div className="absolute inset-0">
@@ -193,9 +219,42 @@ const HeroSection: React.FC = () => {
     <div className="absolute bottom-32 right-16 w-96 h-96 bg-indigo-100/40 dark:bg-indigo-900/20 rounded-full blur-3xl animate-pulse delay-1000"></div>
     <div className="absolute top-1/2 left-1/3 w-64 h-64 bg-purple-100/30 dark:bg-purple-900/20 rounded-full blur-3xl animate-pulse delay-500"></div>
   </div>
+ master
 
   {/* France Flag Accent */}
   <div className="absolute top-0 left-0 w-full h-0.5 bg-gradient-to-r from-blue-600 via-white to-red-600 shadow-sm"></div>
+
+ jai_dev
+      <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8  pb-20 mb-10">
+        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center ">
+          {/* Left Content */}
+          <div className="space-y-8 order-2 lg:order-1 xl:mt-[-60px] lg:mt-10">
+            {/* Header */}
+            <div className="space-y-6">
+              <div className="flex items-center space-x-3">
+                <div className="flex items-center space-x-2 bg-blue-50 px-4 py-2 rounded-full">
+                  <MapPin className="w-5 h-5 text-blue-600 animate-bounce" />
+                  <span className="text-sm font-bold text-blue-700 tracking-wide uppercase">
+                    Study Abroad
+                  </span>
+                </div>
+                <div className="text-3xl animate-bounce">🇫🇷</div>
+              </div>
+
+              <div className="space-y-4">
+                <h1 className="text-5xl sm:text-6xl lg:text-7xl font-black leading-tight">
+                  <span className="bg-gradient-to-r from-blue-600 via-indigo-700 to-purple-700 bg-clip-text text-transparent">
+                    France
+                  </span>
+                </h1>
+                <p className="text-2xl lg:text-3xl font-bold text-gray-800 dark:text-white leading-tight">
+                  Where Excellence Meets
+                  <span className="text-transparent bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text">
+                    {" "}
+                    Opportunity
+                  </span>
+                </p>
+              </div>
 
   <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8  pb-20 mb-10">
     <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center ">
@@ -209,9 +268,21 @@ const HeroSection: React.FC = () => {
               <span className="text-sm font-bold text-blue-700 dark:text-blue-300 tracking-wide uppercase">
                 Study Abroad
               </span>
+ master
             </div>
             <div className="text-3xl animate-bounce">🇫🇷</div>
           </div>
+
+jai_dev
+            {/* Description */}
+            <div className="space-y-6">
+              <p className="text-lg text-gray-700 dark:text-white leading-relaxed font-medium">
+                Join{" "}
+                <span className="font-bold text-blue-600 dark:text-blue-300">
+                  370,000+ international students
+                </span>{" "}
+                in France's world-renowned universities. Experience a blend of academic excellence, rich culture, and vibrant student life in the heart of Europe.
+              </p>
 
           <div className="space-y-4">
             <h1 className="text-5xl sm:text-6xl lg:text-7xl font-black leading-tight">
@@ -228,6 +299,7 @@ const HeroSection: React.FC = () => {
             </p>
           </div>
         </div>
+ master
 
         {/* Description */}
         <div className="space-y-6">
@@ -397,7 +469,28 @@ const HeroSection: React.FC = () => {
                 <div
                   className={`p-3 bg-gradient-to-r ${stat.color} rounded-xl text-white group-hover:scale-110 transition-transform duration-300`}
                 >
+ jai_dev
+                  <div className="flex items-center space-x-3 mb-4">
+                    <div
+                      className={`p-3 bg-gradient-to-r ${stat.color} rounded-xl text-white group-hover:scale-110 transition-transform duration-300`}
+                    >
+                      {stat.icon}
+                    </div>
+                  </div>
+                  <div className="space-y-1">
+                    <p className="text-sm font-bold text-gray-900 dark:text-white">
+                      {stat.label}
+                    </p>
+                    <p className="text-2xl lg:text-3xl font-black text-gray-900 dark:text-white">
+                      {stat.value}
+                    </p>
+                    <p className="text-xs font-medium text-gray-600 dark:text-gray-300">
+                      {stat.detail}
+                    </p>
+                  </div>
+
                   {stat.icon}
+ master
                 </div>
               </div>
               <div className="space-y-1">
