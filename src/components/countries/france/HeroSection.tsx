@@ -97,8 +97,7 @@ const HeroSection: React.FC = () => {
       value: "66.6M",
       detail: "23rd largest globally",
       color: "from-blue-600 to-blue-800",
-      bgColor: "bg-blue-50",
-      textColor: "text-blue-700",
+      bgColor: "bg-white dark:bg-gray-800",
     },
     {
       icon: <GraduationCap className="w-6 h-6" />,
@@ -106,8 +105,7 @@ const HeroSection: React.FC = () => {
       value: "3,500+",
       detail: "4th most popular globally",
       color: "from-indigo-600 to-purple-600",
-      bgColor: "bg-indigo-50",
-      textColor: "text-indigo-700",
+      bgColor: "bg-white dark:bg-gray-800",
     },
     {
       icon: <Heart className="w-6 h-6" />,
@@ -115,8 +113,7 @@ const HeroSection: React.FC = () => {
       value: "2,989",
       detail: "World-class facilities",
       color: "from-red-500 to-pink-600",
-      bgColor: "bg-red-50",
-      textColor: "text-red-700",
+      bgColor: "bg-white dark:bg-gray-800",
     },
     {
       icon: <Building2 className="w-6 h-6" />,
@@ -124,8 +121,7 @@ const HeroSection: React.FC = () => {
       value: "€1,500",
       detail: "Annual tuition (Bachelor's)",
       color: "from-emerald-600 to-teal-600",
-      bgColor: "bg-emerald-50",
-      textColor: "text-emerald-700",
+      bgColor: "bg-white dark:bg-gray-800",
     },
   ];
 
@@ -186,12 +182,12 @@ const HeroSection: React.FC = () => {
   };
 
   return (
-    <div className="relative bg-white overflow-hidden">
+    <div className="relative bg-white dark:bg-gray-900 overflow-hidden">
       {/* Decorative Background Elements */}
       <div className="absolute inset-0">
-        <div className="absolute top-20 left-10 w-72 h-72 bg-blue-100/60 rounded-full blur-3xl animate-pulse"></div>
-        <div className="absolute bottom-32 right-16 w-96 h-96 bg-indigo-100/40 rounded-full blur-3xl animate-pulse delay-1000"></div>
-        <div className="absolute top-1/2 left-1/3 w-64 h-64 bg-purple-100/30 rounded-full blur-3xl animate-pulse delay-500"></div>
+        <div className="absolute top-20 left-10 w-72 h-72 bg-blue-100/60 dark:bg-blue-900/40 rounded-full blur-3xl animate-pulse"></div>
+        <div className="absolute bottom-32 right-16 w-96 h-96 bg-indigo-100/40 dark:bg-indigo-900/40 rounded-full blur-3xl animate-pulse delay-1000"></div>
+        <div className="absolute top-1/2 left-1/3 w-64 h-64 bg-purple-100/30 dark:bg-purple-900/30 rounded-full blur-3xl animate-pulse delay-500"></div>
       </div>
 
       {/* France Flag Accent */}
@@ -219,7 +215,7 @@ const HeroSection: React.FC = () => {
                     France
                   </span>
                 </h1>
-                <p className="text-2xl lg:text-3xl font-bold text-gray-800 leading-tight">
+                <p className="text-2xl lg:text-3xl font-bold text-gray-800 dark:text-white leading-tight">
                   Where Excellence Meets
                   <span className="text-transparent bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text">
                     {" "}
@@ -231,15 +227,12 @@ const HeroSection: React.FC = () => {
 
             {/* Description */}
             <div className="space-y-6">
-              <p className="text-lg text-gray-700 leading-relaxed font-medium">
+              <p className="text-lg text-gray-700 dark:text-white leading-relaxed font-medium">
                 Join{" "}
-                <span className="font-bold text-blue-600">
-                  40,000+ international students
+                <span className="font-bold text-blue-600 dark:text-blue-300">
+                  370,000+ international students
                 </span>{" "}
-                in France's world-renowned universities. Experience premium
-                education with government-subsidized costs, cutting-edge
-                research facilities, and unparalleled cultural immersion in the
-                heart of Europe.
+                in France's world-renowned universities. Experience a blend of academic excellence, rich culture, and vibrant student life in the heart of Europe.
               </p>
 
               {/* Action Buttons */}
@@ -399,13 +392,13 @@ const HeroSection: React.FC = () => {
                     </div>
                   </div>
                   <div className="space-y-1">
-                    <p className={`text-sm font-bold ${stat.textColor}`}>
+                    <p className="text-sm font-bold text-gray-900 dark:text-white">
                       {stat.label}
                     </p>
-                    <p className="text-2xl lg:text-3xl font-black text-gray-900">
+                    <p className="text-2xl lg:text-3xl font-black text-gray-900 dark:text-white">
                       {stat.value}
                     </p>
-                    <p className="text-xs text-gray-600 font-medium">
+                    <p className="text-xs font-medium text-gray-600 dark:text-gray-300">
                       {stat.detail}
                     </p>
                   </div>

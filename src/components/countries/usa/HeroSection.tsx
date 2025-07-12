@@ -99,8 +99,8 @@ const HeroSection: React.FC = () => {
     value: "333M+",
     detail: "3rd most populous country globally",
     color: "from-blue-600 to-blue-800",
-    bgColor: "bg-blue-50",
-    textColor: "text-blue-700",
+    bgColor: "bg-blue-50 dark:bg-blue-900/20",
+    textColor: "text-blue-700 dark:text-blue-300",
   },
   {
     icon: <GraduationCap className="w-6 h-6" />,
@@ -108,8 +108,8 @@ const HeroSection: React.FC = () => {
     value: "4,000+",
     detail: "Includes Ivy League and top-ranked institutions",
     color: "from-indigo-600 to-purple-600",
-    bgColor: "bg-indigo-50",
-    textColor: "text-indigo-700",
+    bgColor: "bg-indigo-50 dark:bg-indigo-900/20",
+    textColor: "text-indigo-700 dark:text-indigo-300",
   },
 
   {
@@ -118,8 +118,8 @@ const HeroSection: React.FC = () => {
     value: "$15,000–$50,000",
     detail: "Annual tuition range for international students",
     color: "from-emerald-600 to-teal-600",
-    bgColor: "bg-emerald-50",
-    textColor: "text-emerald-700",
+    bgColor: "bg-emerald-50 dark:bg-emerald-900/20",
+    textColor: "text-emerald-700 dark:text-emerald-300",
   },
 
   {
@@ -128,8 +128,8 @@ const HeroSection: React.FC = () => {
     value: "1M+",
     detail: "Largest host country for global learners",
     color: "from-green-500 to-teal-500",
-    bgColor: "bg-green-50",
-    textColor: "text-green-700",
+    bgColor: "bg-green-50 dark:bg-green-900/20",
+    textColor: "text-green-700 dark:text-green-300",
   },
   
 ];
@@ -196,12 +196,12 @@ const HeroSection: React.FC = () => {
   };
   
  return (
-  <div className="relative  bg-white overflow-hidden">
+  <div className="relative bg-white dark:bg-gray-900 overflow-hidden">
     {/* Decorative Background Elements */}
     <div className="absolute inset-0">
-      <div className="absolute top-20 left-10 w-72 h-72 bg-red-100/60 rounded-full blur-3xl animate-pulse"></div>
-      <div className="absolute bottom-32 right-16 w-96 h-96 bg-blue-100/40 rounded-full blur-3xl animate-pulse delay-1000"></div>
-      <div className="absolute top-1/2 left-1/3 w-64 h-64 bg-white/30 rounded-full blur-3xl animate-pulse delay-500"></div>
+      <div className="absolute top-20 left-10 w-72 h-72 bg-red-100/60 dark:bg-red-900/40 rounded-full blur-3xl animate-pulse"></div>
+      <div className="absolute bottom-32 right-16 w-96 h-96 bg-blue-100/40 dark:bg-blue-900/40 rounded-full blur-3xl animate-pulse delay-1000"></div>
+      <div className="absolute top-1/2 left-1/3 w-64 h-64 bg-white/30 dark:bg-gray-700/30 rounded-full blur-3xl animate-pulse delay-500"></div>
     </div>
 
     {/* USA Flag Accent */}
@@ -229,9 +229,9 @@ const HeroSection: React.FC = () => {
                   USA
                 </span>
               </h1>
-              <p className="text-2xl lg:text-3xl font-bold text-gray-800 leading-tight">
+              <p className="text-2xl lg:text-3xl font-bold text-gray-800 dark:text-white leading-tight">
                 Where Excellence Meets
-                <span className="text-transparent bg-gradient-to-r from-blue-800 to-red-600 bg-clip-text">
+                <span className="text-transparent bg-gradient-to-r from-blue-600 to-red-600 bg-clip-text">
                   {" "}
                   Opportunity
                 </span>
@@ -241,7 +241,7 @@ const HeroSection: React.FC = () => {
 
           {/* Description */}
           <div className="space-y-6">
-            <p className="text-lg text-gray-700 leading-relaxed font-medium">
+            <p className="text-lg text-gray-700 dark:text-white leading-relaxed font-medium">
               Join{" "}
               <span className="font-bold text-blue-600">
                 40,000+ international students
@@ -408,15 +408,9 @@ const HeroSection: React.FC = () => {
                   </div>
                 </div>
                 <div className="space-y-1">
-                  <p className={`text-sm font-bold ${stat.textColor}`}>
-                    {stat.label}
-                  </p>
-                  <p className="text-2xl lg:text-3xl font-black text-gray-900">
-                    {stat.value}
-                  </p>
-                  <p className="text-xs text-gray-600 font-medium">
-                    {stat.detail}
-                  </p>
+                  <p className={`text-sm font-bold ${stat.textColor}`}>{stat.label}</p>
+                  <p className="text-2xl lg:text-3xl font-black text-gray-900 dark:text-white">{stat.value}</p>
+                  <p className="text-xs text-gray-600 dark:text-gray-300 font-medium">{stat.detail}</p>
                 </div>
               </div>
             ))}

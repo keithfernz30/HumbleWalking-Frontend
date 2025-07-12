@@ -74,40 +74,40 @@ const HeroSection: React.FC = () => {
 
   const stats: Stat[] = [
     {
-      icon: <Users className="w-6 h-6" />,
-      label: "Population",
-      value: "125.7M",
-      detail: "11th largest globally",
-      color: "from-red-600 to-red-800",
-      bgColor: "bg-red-50",
-      textColor: "text-red-700",
+        icon: <Users className="w-6 h-6" />,
+        label: "Population",
+        value: "125.7M",
+        detail: "11th largest globally",
+        color: "from-red-600 to-red-800",
+        bgColor: "bg-red-50 dark:bg-red-900/20",
+        textColor: "text-red-700 dark:text-red-300"
     },
     {
-      icon: <GraduationCap className="w-6 h-6" />,
-      label: "Universities",
-      value: "800+",
-      detail: "World-class institutions",
-      color: "from-pink-600 to-pink-800",
-      bgColor: "bg-pink-50",
-      textColor: "text-pink-700",
+        icon: <GraduationCap className="w-6 h-6" />,
+        label: "Universities",
+        value: "800+",
+        detail: "World-class institutions",
+        color: "from-pink-600 to-pink-800",
+        bgColor: "bg-pink-50 dark:bg-pink-900/20",
+        textColor: "text-pink-700 dark:text-pink-300"
     },
     {
-      icon: <Heart className="w-6 h-6" />,
-      label: "Healthcare",
-      value: "70% Covered",
-      detail: "Via National Insurance",
-      color: "from-green-600 to-green-800",
-      bgColor: "bg-green-50",
-      textColor: "text-green-700",
+        icon: <Heart className="w-6 h-6" />,
+        label: "Healthcare",
+        value: "70% Covered",
+        detail: "Via National Insurance",
+        color: "from-green-600 to-green-800",
+        bgColor: "bg-white dark:bg-gray-800",
+        textColor: ""
     },
     {
-      icon: <Building2 className="w-6 h-6" />,
-      label: "Study Cost",
-      value: "$5,400",
-      detail: "Avg tuition (National Univ.)",
-      color: "from-yellow-600 to-orange-600",
-      bgColor: "bg-yellow-50",
-      textColor: "text-yellow-700",
+        icon: <Building2 className="w-6 h-6" />,
+        label: "Study Cost",
+        value: "$5,400",
+        detail: "Avg tuition (National Univ.)",
+        color: "from-yellow-600 to-orange-600",
+        bgColor: "bg-white dark:bg-gray-800",
+        textColor: ""
     },
   ];
 
@@ -168,12 +168,12 @@ const HeroSection: React.FC = () => {
   };
 
   return (
-    <div className="relative bg-white overflow-hidden">
+    <div className="relative bg-white dark:bg-gray-900 overflow-hidden">
       {/* Decorative Background Elements */}
       <div className="absolute inset-0">
-        <div className="absolute top-20 left-10 w-72 h-72 bg-blue-100/60 rounded-full blur-3xl animate-pulse"></div>
-        <div className="absolute bottom-32 right-16 w-96 h-96 bg-indigo-100/40 rounded-full blur-3xl animate-pulse delay-1000"></div>
-        <div className="absolute top-1/2 left-1/3 w-64 h-64 bg-purple-100/30 rounded-full blur-3xl animate-pulse delay-500"></div>
+        <div className="absolute top-20 left-10 w-72 h-72 bg-blue-100/60 dark:bg-blue-900/40 rounded-full blur-3xl animate-pulse"></div>
+        <div className="absolute bottom-32 right-16 w-96 h-96 bg-indigo-100/40 dark:bg-indigo-900/40 rounded-full blur-3xl animate-pulse delay-1000"></div>
+        <div className="absolute top-1/2 left-1/3 w-64 h-64 bg-purple-100/30 dark:bg-purple-900/30 rounded-full blur-3xl animate-pulse delay-500"></div>
       </div>
 
       {/* France Flag Accent */}
@@ -186,7 +186,7 @@ const HeroSection: React.FC = () => {
             {/* Header */}
             <div className="space-y-6">
               <div className="flex items-center space-x-3">
-                <div className="flex items-center space-x-2 bg-blue-50 px-4 py-2 rounded-full">
+                <div className="flex items-center space-x-2 bg-blue-50 dark:bg-blue-900 px-4 py-2 rounded-full">
                   <MapPin className="w-5 h-5 text-blue-600 animate-bounce" />
                   <span className="text-sm font-bold text-blue-700 tracking-wide uppercase">
                     Study Abroad
@@ -196,12 +196,12 @@ const HeroSection: React.FC = () => {
               </div>
 
               <div className="space-y-4">
-                <h1 className="text-5xl sm:text-6xl lg:text-7xl font-black leading-tight">
+                <h1 className="text-5xl sm:text-6xl lg:text-7xl font-black leading-tight text-gray-900 dark:text-white">
                   <span className="bg-gradient-to-r from-blue-600 via-indigo-700 to-purple-700 bg-clip-text text-transparent">
                     Japan
                   </span>
                 </h1>
-                <p className="text-2xl lg:text-3xl font-bold text-gray-800 leading-tight">
+                <p className="text-2xl lg:text-3xl font-bold text-gray-800 dark:text-white leading-tight">
                   Where Innovation Meets
                   <span className="text-transparent bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text">
                     {" "}
@@ -213,15 +213,12 @@ const HeroSection: React.FC = () => {
 
             {/* Description */}
             <div className="space-y-6">
-              <p className="text-lg text-gray-700 leading-relaxed font-medium">
+              <p className="text-lg text-gray-700 dark:text-white leading-relaxed font-medium">
                 Join{" "}
-                <span className="font-bold text-blue-600">
-                  280,000+ international students
+                <span className="font-bold text-indigo-700 dark:text-indigo-300">
+                  200,000+ international students
                 </span>{" "}
-                in Japan’s world-renowned universities. Experience world-class
-                education, cutting-edge technology programs, and a rich cultural
-                journey where ancient tradition meets modern innovation — all in
-                the heart of Asia.
+                in Japan's top universities. Experience a unique blend of advanced technology, rich culture, and academic excellence in the Land of the Rising Sun.
               </p>
 
               {/* Action Buttons */}
@@ -381,15 +378,9 @@ const HeroSection: React.FC = () => {
                     </div>
                   </div>
                   <div className="space-y-1">
-                    <p className={`text-sm font-bold ${stat.textColor}`}>
-                      {stat.label}
-                    </p>
-                    <p className="text-2xl lg:text-3xl font-black text-gray-900">
-                      {stat.value}
-                    </p>
-                    <p className="text-xs text-gray-600 font-medium">
-                      {stat.detail}
-                    </p>
+                    <p className="text-sm font-bold text-gray-900 dark:text-white">{stat.label}</p>
+                    <p className="text-2xl lg:text-3xl font-black text-gray-900 dark:text-white">{stat.value}</p>
+                    <p className="text-xs font-medium text-gray-600 dark:text-gray-300">{stat.detail}</p>
                   </div>
                 </div>
               ))}

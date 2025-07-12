@@ -534,41 +534,35 @@ const SwedenStudyGuide = () => {
   ];
 
   return (
-    <div className="max-w-6xl mx-auto p-6 bg-white">
-      <div className="text-center mb-8">
-        <h1 className="text-3xl font-bold text-gray-800 mb-2">
-          Complete Guide to Studying & Working in Sweden
-        </h1>
-        <p className="text-gray-600">
-          Everything you need to know about language requirements, visas,
-          accommodation, and more
-        </p>
-      </div>
+    <div className="container mx-auto px-4 py-8 sm:py-12 bg-white dark:bg-gray-900">
+      <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-center text-gray-900 dark:text-white mb-8 sm:mb-12 leading-tight">
+        Your Comprehensive <span className="text-yellow-600">Sweden</span> Study Guide
+      </h1>
+      <p className="text-gray-600 text-center">
+        Everything you need to know about language requirements, visas,
+        accommodation, and more
+      </p>
 
       <div className="grid lg:grid-cols-4 gap-6">
         {/* Navigation Sidebar */}
-        <div className="lg:col-span-1">
-          <div className="bg-gray-50 rounded-lg p-4 sticky top-6">
-            <h3 className="font-semibold text-gray-800 mb-4">
-              Quick Navigation
-            </h3>
-            <nav className="space-y-2">
-              {sections.map((section) => (
-                <button
-                  key={section.id}
-                  onClick={() => setActiveSection(section.id)}
-                  className={`w-full flex items-center space-x-3 px-3 py-2 rounded-lg text-left transition-colors ${
-                    activeSection === section.id
-                      ? "bg-blue-500 text-white"
-                      : "text-gray-700 hover:bg-gray-200"
-                  }`}
-                >
-                  {section.icon}
-                  <span className="text-sm font-medium">{section.title}</span>
-                </button>
-              ))}
-            </nav>
-          </div>
+        <div className="bg-gray-50 dark:bg-gray-900 rounded-lg p-4 sticky top-6">
+          <h3 className="font-semibold text-gray-800 dark:text-white mb-4">Quick Navigation</h3>
+          <nav className="space-y-2">
+            {sections.map((section) => (
+              <button
+                key={section.id}
+                onClick={() => setActiveSection(section.id)}
+                className={`w-full flex items-center space-x-3 px-3 py-2 rounded-lg text-left transition-colors ${
+                  activeSection === section.id
+                    ? "bg-blue-600 text-white dark:bg-blue-500"
+                    : "text-gray-800 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-800"
+                }`}
+              >
+                {section.icon}
+                <span className="text-sm font-medium">{section.title}</span>
+              </button>
+            ))}
+          </nav>
         </div>
 
         {/* Main Content */}

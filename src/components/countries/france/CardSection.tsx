@@ -18,39 +18,39 @@ const FranceStudyGuide = () => {
       icon: <Globe className="w-5 h-5" />,
       content: (
         <div className="space-y-6">
-          <div className="bg-gray-50 p-4 rounded-lg">
-            <h4 className="font-semibold text-gray-800 mb-3">
+          <div className="bg-gray-50 dark:bg-gray-900 p-4 rounded-lg">
+            <h4 className="font-semibold text-gray-800 dark:text-white mb-3">
               IELTS Requirements
             </h4>
             <div className="space-y-2">
-              <p>
+              <p className="text-gray-700 dark:text-white">
                 <span className="font-medium">General:</span> Minimum overall
                 IELTS band score of 6.5 is common, with some universities
                 requiring 7.0 or higher
               </p>
-              <p>
+              <p className="text-gray-700 dark:text-white">
                 <span className="font-medium">Section-wise:</span> Minimums
                 around 6.0 in each section (Listening, Reading, Writing,
                 Speaking)
               </p>
-              <p>
+              <p className="text-gray-700 dark:text-white">
                 <span className="font-medium">Top Universities:</span> HEC Paris
                 and INSEAD require IELTS scores between 6.5 and 7.0
               </p>
             </div>
           </div>
 
-          <div className="bg-gray-50 p-4 rounded-lg">
-            <h4 className="font-semibold text-gray-800 mb-3">
+          <div className="bg-gray-50 dark:bg-gray-900 p-4 rounded-lg">
+            <h4 className="font-semibold text-gray-800 dark:text-white mb-3">
               TOEFL Requirements
             </h4>
             <div className="space-y-2">
-              <p>
+              <p className="text-gray-700 dark:text-white">
                 <span className="font-medium">General:</span> Minimum TOEFL
                 score of 80, but scores in the 90-100 range are more typical for
                 higher-ranked universities
               </p>
-              <p>
+              <p className="text-gray-700 dark:text-white">
                 <span className="font-medium">Section Requirements:</span> Some
                 universities specify minimum of 22 in each section of TOEFL iBT
               </p>
@@ -516,41 +516,35 @@ const FranceStudyGuide = () => {
   ];
 
   return (
-    <div className="max-w-6xl mx-auto p-6 bg-white">
-      <div className="text-center mb-8">
-        <h1 className="text-3xl font-bold text-gray-800 mb-2">
-          Complete Guide to Studying & Working in France
-        </h1>
-        <p className="text-gray-600">
-          Everything you need to know about language requirements, visas,
-          accommodation, and more
-        </p>
-      </div>
+    <div className="container mx-auto px-4 py-8 sm:py-12 bg-white dark:bg-gray-900">
+      <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-center text-gray-900 dark:text-white mb-8 sm:mb-12 leading-tight">
+        Your Comprehensive <span className="text-blue-600">France</span> Study Guide
+      </h1>
+      <p className="text-gray-600 text-center mb-8">
+        Everything you need to know about language requirements, visas,
+        accommodation, and more
+      </p>
 
       <div className="flex flex-col lg:flex-row gap-6">
         {/* Navigation Sidebar */}
-        <div className="w-full lg:w-1/4">
-          <div className="bg-gray-50 rounded-lg p-4 lg:sticky lg:top-6">
-            <h3 className="font-semibold text-gray-800 mb-4">
-              Quick Navigation
-            </h3>
-            <nav className="space-y-2">
-              {sections.map((section) => (
-                <button
-                  key={section.id}
-                  onClick={() => setActiveSection(section.id)}
-                  className={`w-full flex items-center space-x-3 px-3 py-2 rounded-lg text-left transition-colors ${
-                    activeSection === section.id
-                      ? "bg-blue-500 text-white"
-                      : "text-gray-700 hover:bg-gray-200"
-                  }`}
-                >
-                  {section.icon}
-                  <span className="text-sm font-medium">{section.title}</span>
-                </button>
-              ))}
-            </nav>
-          </div>
+        <div className="bg-gray-50 dark:bg-gray-900 rounded-lg p-4 sticky top-6">
+          <h3 className="font-semibold text-gray-800 dark:text-white mb-4">Quick Navigation</h3>
+          <nav className="space-y-2">
+            {sections.map((section) => (
+              <button
+                key={section.id}
+                onClick={() => setActiveSection(section.id)}
+                className={`w-full flex items-center space-x-3 px-3 py-2 rounded-lg text-left transition-colors ${
+                  activeSection === section.id
+                    ? "bg-blue-600 text-white dark:bg-blue-500"
+                    : "text-gray-800 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-800"
+                }`}
+              >
+                {section.icon}
+                <span className="text-sm font-medium">{section.title}</span>
+              </button>
+            ))}
+          </nav>
         </div>
 
         {/* Main Content */}
@@ -564,7 +558,7 @@ const FranceStudyGuide = () => {
                 <div className="border-b border-gray-200 px-6 py-4">
                   <div className="flex items-center space-x-3">
                     <div className="text-blue-500">{section.icon}</div>
-                    <h2 className="text-2xl font-bold text-gray-800">
+                    <h2 className="text-2xl font-bold text-gray-800 dark:text-white mb-4">
                       {section.title}
                     </h2>
                   </div>
@@ -577,9 +571,9 @@ const FranceStudyGuide = () => {
       </div>
 
       <div className="mt-8 text-center">
-        <div className="bg-gray-50 rounded-lg p-6">
-          <h3 className="font-semibold text-gray-800 mb-2">Important Note</h3>
-          <p className="text-gray-600 text-sm">
+        <div className="bg-gray-50 dark:bg-gray-800 rounded-2xl p-6">
+          <h3 className="font-semibold text-gray-800 dark:text-white mb-2">Important Note</h3>
+          <p className="text-gray-600 dark:text-gray-300 text-sm">
             Always verify requirements with official university websites and
             French government sources, as policies and requirements can change.
             This guide provides general information based on current data.

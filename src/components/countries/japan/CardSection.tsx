@@ -25,30 +25,30 @@ const JapanStudyGuide = () => {
       icon: <Globe className="w-5 h-5" />,
       content: (
         <div className="space-y-6">
-          <div className="bg-gray-50 p-4 rounded-lg">
-            <h4 className="font-semibold text-gray-800 mb-3">
+          <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg">
+            <h4 className="font-semibold text-gray-800 dark:text-white mb-3">
               Japanese-Taught Programs
             </h4>
-            <p className="text-sm text-gray-700">
+            <p className="text-sm text-gray-600 dark:text-gray-300">
               Programs taught in Japanese require applicants to clear the <span className="font-medium">JLPT</span> (Japanese Language Proficiency Test), typically N1 or N2 level.
             </p>
           </div>
 
-          <div className="bg-gray-50 p-4 rounded-lg">
-            <h4 className="font-semibold text-gray-800 mb-3">
+          <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg">
+            <h4 className="font-semibold text-gray-800 dark:text-white mb-3">
               English-Taught Programs
             </h4>
-            <ul className="space-y-2 text-sm text-gray-700">
+            <ul className="space-y-2 text-sm text-gray-600 dark:text-gray-300">
               <li><span className="font-medium">TOEFL iBT:</span> Minimum score of 80+</li>
               <li><span className="font-medium">IELTS:</span> Minimum band score of 6.0+</li>
             </ul>
           </div>
 
-          <div className="bg-blue-50 p-4 rounded-lg border-l-4 border-blue-400">
-            <h4 className="font-semibold text-blue-800 mb-2">
+          <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg">
+            <h4 className="font-semibold text-gray-800 dark:text-white mb-2">
               Language Support
             </h4>
-            <ul className="list-disc list-inside space-y-1 text-blue-700">
+            <ul className="list-disc list-inside space-y-1 text-gray-600 dark:text-gray-300">
               <li>Japanese language courses available for international students</li>
               <li>English-taught degree programs at many universities</li>
             </ul>
@@ -440,20 +440,18 @@ const JapanStudyGuide = () => {
   ];
 
   return (
-    <div className="max-w-6xl mx-auto p-6 bg-white">
-      <div className="text-center mb-8">
-        <h1 className="text-3xl font-bold text-gray-800 mb-2">
-          Complete Guide to Studying & Living in Japan
-        </h1>
-        <p className="text-gray-600">
-          Everything you need to know about language, visas, housing, health & more
-        </p>
-      </div>
+    <div className="container mx-auto px-4 py-8 sm:py-12 bg-white dark:bg-gray-900">
+      <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-center text-gray-900 dark:text-white mb-8 sm:mb-12 leading-tight">
+        Your Comprehensive <span className="text-indigo-600">Japan</span> Study Guide
+      </h1>
+      <p className="text-gray-600 text-center dark:text-gray-400">
+        Everything you need to know about language, visas, housing, health & more
+      </p>
 
       <div className="grid lg:grid-cols-4 gap-6">
         <div className="lg:col-span-1">
-          <div className="bg-gray-50 rounded-lg p-4 sticky top-6">
-            <h3 className="font-semibold text-gray-800 mb-4">Quick Navigation</h3>
+          <div className="bg-gray-50 dark:bg-gray-900 rounded-lg p-4 sticky top-6">
+            <h3 className="font-semibold text-gray-800 dark:text-white mb-4">Quick Navigation</h3>
             <nav className="space-y-2">
               {sections.map((section) => (
                 <button
@@ -461,8 +459,8 @@ const JapanStudyGuide = () => {
                   onClick={() => setActiveSection(section.id)}
                   className={`w-full flex items-center space-x-3 px-3 py-2 rounded-lg text-left transition-colors ${
                     activeSection === section.id
-                      ? "bg-blue-500 text-white"
-                      : "text-gray-700 hover:bg-gray-200"
+                      ? "bg-blue-600 text-white dark:bg-blue-500"
+                      : "text-gray-800 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-800"
                   }`}
                 >
                   {section.icon}
@@ -496,9 +494,9 @@ const JapanStudyGuide = () => {
       </div>
 
       <div className="mt-8 text-center">
-        <div className="bg-gray-50 rounded-lg p-6">
-          <h3 className="font-semibold text-gray-800 mb-2">Important Note</h3>
-          <p className="text-gray-600 text-sm">
+        <div className="bg-gray-50 dark:bg-gray-800 rounded-2xl p-6">
+          <h3 className="font-semibold text-gray-800 dark:text-white mb-2">Important Note</h3>
+          <p className="text-gray-600 dark:text-gray-300 text-sm">
             Always verify requirements with official university websites and the Japanese Embassy. This guide provides general information from current sources.
           </p>
         </div>
