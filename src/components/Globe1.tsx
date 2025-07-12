@@ -2,7 +2,7 @@ import React, { useRef, useEffect, Suspense, useState } from "react";
 import { Canvas, useThree, useFrame } from "@react-three/fiber";
 import { OrbitControls, useTexture, Text, Billboard } from "@react-three/drei";
 // import { OrbitControls as OrbitControlsImpl } from "three-stdlib";
-import { useNavigate } from "react-router-dom";
+import { useNavigate, Link, useLocation } from "react-router-dom";
 import * as THREE from "three";
 import { gsap } from "gsap";
 import {
@@ -249,6 +249,18 @@ export default function Globe() {
   const [cardUniversities, setCardUniversities] = useState<University[]>([]);
   const controlsRef = useRef<any>(null);
   const navigate = useNavigate();
+  const location = useLocation();
+
+  const globeSectionRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (location.hash === '#study-destinations-globe' && globeSectionRef.current) {
+     
+      setTimeout(() => {
+        globeSectionRef.current?.scrollIntoView({ behavior: 'smooth' });
+      }, 100); 
+    }
+  }, [location.hash]); 
 
   const handleCountryClick = (country: string) => {
     setIsCardVisible(false);
@@ -374,7 +386,11 @@ export default function Globe() {
           </div>
 
           {/* Globe Section */}
-          <div className="bg-white/40 dark:bg-gray-800/40 backdrop-blur-sm rounded-3xl border border-gray-200/50 dark:border-gray-700/50 p-8 mb-12">
+          
+          <div 
+          id="study-destinations-globe" 
+            ref={globeSectionRef} 
+            className="bg-white/40 dark:bg-gray-800/40 backdrop-blur-sm rounded-3xl border border-gray-200/50 dark:border-gray-700/50 p-8 mb-12">
             <div className="w-full h-[400px] md:h-[500px] relative cursor-grab active:cursor-grabbing rounded-2xl overflow-hidden">
               <Canvas camera={{ position: [0, 0, 3.5], fov: 60 }}>
                 <ambientLight color="#ffffff" intensity={0.6} />
@@ -450,9 +466,12 @@ export default function Globe() {
               Get personalized guidance for your study abroad dreams
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <button className="px-8 py-4 bg-white text-blue-600 rounded-xl font-semibold hover:bg-gray-50 transition-colors">
+              <Link
+          to="/contact" // This is the target path for your contact page
+          className="px-8 py-4 bg-white text-blue-600 rounded-xl font-semibold hover:bg-gray-50 transition-colors inline-flex items-center justify-center" // Added inline-flex, items-center, justify-center for consistent styling
+        >
                 Book Free Consultation
-              </button>
+              </Link>
               <button className="px-8 py-4 border-2 border-white text-white rounded-xl font-semibold hover:bg-white/10 transition-colors">
                 Download Brochure
               </button>

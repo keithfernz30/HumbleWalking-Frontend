@@ -19,6 +19,7 @@ import {
   Target,
   Lightbulb,
 } from "lucide-react";
+import { Link } from "react-router-dom";
 
 // Animation variants
 const fadeInUp = {
@@ -174,13 +175,16 @@ const AboutPage = () => {
               className="flex flex-wrap justify-center gap-4"
               variants={fadeInUp}
             >
-              <button className="group relative overflow-hidden bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold shadow-lg shadow-blue-500/25 transition-all duration-300 hover:shadow-xl hover:shadow-blue-500/40 hover:scale-105 text-sm sm:text-base">
+              <Link
+                to="/services"
+                className="group relative overflow-hidden bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold shadow-lg shadow-blue-500/25 transition-all duration-300 hover:shadow-xl hover:shadow-blue-500/40 hover:scale-105 text-sm sm:text-base inline-flex items-center justify-center" // Added inline-flex for Link consistency
+              >
                 <span className="relative z-10 flex items-center">
                   Learn More
                   <ArrowRight className="ml-2 w-4 h-4 sm:w-5 sm:h-5 transition-transform group-hover:translate-x-1" />
                 </span>
                 <div className="absolute inset-0 bg-gradient-to-r from-indigo-600 to-purple-600 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-              </button>
+              </Link>
             </motion.div>
           </motion.div>
         </div>
@@ -449,15 +453,21 @@ const AboutPage = () => {
               className="flex flex-col sm:flex-row gap-4 justify-center px-4 sm:px-0"
               variants={fadeInUp}
             >
-              <button className="group relative overflow-hidden bg-white text-blue-600 px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold shadow-lg transition-all duration-300 hover:shadow-xl hover:scale-105 text-sm sm:text-base">
+              <Link
+                to="/careers" 
+                className="group relative overflow-hidden bg-white text-blue-600 px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold shadow-lg transition-all duration-300 hover:shadow-xl hover:scale-105 text-sm sm:text-base inline-flex items-center justify-center" // Added inline-flex for Link consistency
+              >
                 <span className="relative z-10 flex items-center justify-center">
                   Start Your Application
                   <ArrowRight className="ml-2 w-4 h-4 sm:w-5 sm:h-5 transition-transform group-hover:translate-x-1" />
                 </span>
-              </button>
-              <button className="group border-2 border-white text-white px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold transition-all duration-300 hover:bg-white hover:text-blue-600 text-sm sm:text-base">
+              </Link>
+              <Link
+                to="/contact" 
+                className="group border-2 border-white text-white px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold transition-all duration-300 hover:bg-white hover:text-blue-600 text-sm sm:text-base inline-flex items-center justify-center" // Added inline-flex for Link consistency
+              >
                 Schedule Consultation
-              </button>
+              </Link>
             </motion.div>
           </motion.div>
         </div>
