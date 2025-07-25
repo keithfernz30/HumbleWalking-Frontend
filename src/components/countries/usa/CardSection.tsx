@@ -18,8 +18,8 @@ const USAStudyGuide = () => {
       icon: <Globe className="w-5 h-5" />,
       content: (
         <div className="space-y-6">
-          <div className="bg-gray-50 p-4 rounded-lg">
-            <h4 className="font-semibold text-gray-800 mb-3">
+          <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg border border-white">
+            <h4 className="font-semibold text-gray-800 dark:text-white mb-3">
                 IELTS Requirements
             </h4>
             <div className="space-y-2">
@@ -42,8 +42,8 @@ const USAStudyGuide = () => {
             </div>
 
 
-            <div className="bg-gray-50 p-4 rounded-lg">
-                <h4 className="font-semibold text-gray-800 mb-3">
+            <div className="bg-gray-50 p-4 rounded-lg dark:bg-gray-800 border border-white">
+                <h4 className="font-semibold text-gray-800 mb-3 dark:text-white">
                     TOEFL Requirements
                 </h4>
                 <div className="space-y-2">
@@ -89,8 +89,8 @@ const USAStudyGuide = () => {
       content: (
         <div className="space-y-6">
           <div className="grid md:grid-cols-2 gap-4">
-          <div className="bg-gray-50 p-4 rounded-lg">
-            <h4 className="font-semibold text-gray-800 mb-3">
+          <div className="bg-gray-50 p-4 rounded-lg dark:bg-gray-800 border border-white">
+            <h4 className="font-semibold text-gray-800 mb-3 dark:text-white">
                 Short-term Study (Visitor Visa - B-2)
             </h4>
             <ul className="space-y-2 text-sm">
@@ -111,8 +111,8 @@ const USAStudyGuide = () => {
 
 
 
-            <div className="bg-gray-50 p-4 rounded-lg">
-                <h4 className="font-semibold text-gray-800 mb-3">
+            <div className="bg-gray-50 p-4 rounded-lg dark:bg-gray-800 border border-white">
+                <h4 className="font-semibold text-gray-800 mb-3 dark:text-white">
                     Long-term Study (F-1 Student Visa)
                 </h4>
                 <ul className="space-y-2 text-sm">
@@ -134,7 +134,7 @@ const USAStudyGuide = () => {
 
           </div>
 
-          <div className="space-y-3 text-yellow-700">
+          <div className="space-y-3 text-yellow-700 bg-yellow-50 p-4 rounded-lg border-l-4 border-yellow-400">
             <p>
                 <span className="font-medium">Processing Time:</span> Typically 4–6 weeks, but timelines may vary by U.S. embassy or consulate. Apply as early as possible—up to 365 days before the program start date.
             </p>
@@ -157,8 +157,8 @@ const USAStudyGuide = () => {
       content: (
         <div className="space-y-6">
           <div className="grid md:grid-cols-2 gap-4">
-          <div className="bg-gray-50 p-4 rounded-lg">
-            <h4 className="font-semibold text-gray-800 mb-3">
+          <div className="bg-gray-50 p-4 dark:bg-gray-800 rounded-lg border border-white">
+            <h4 className="font-semibold text-gray-800 dark:text-white mb-3">
                 On-Campus Accommodation
             </h4>
             <ul className="space-y-2 text-sm">
@@ -182,8 +182,8 @@ const USAStudyGuide = () => {
             </div>
 
 
-            <div className="bg-gray-50 p-4 rounded-lg">
-                <h4 className="font-semibold text-gray-800 mb-3">Off-Campus</h4>
+            <div className="bg-gray-50 p-4 dark:bg-gray-800 rounded-lg border border-white">
+                <h4 className="font-semibold text-gray-800 dark:text-white mb-3">Off-Campus</h4>
                 <ul className="space-y-2 text-sm">
                     <li>
                     <span className="font-medium">Shared Apartments:</span> Common among students and more affordable than individual units
@@ -339,10 +339,10 @@ const USAStudyGuide = () => {
                 1
                 </div>
                 <div>
-                <h5 className="font-semibold text-gray-800">
+                <h5 className="font-semibold text-gray-800 dark:text-white">
                     Confirm the Eligibility
                 </h5>
-                <p className="text-gray-600 text-sm">
+                <p className="text-gray-600 dark:text-gray-300 text-sm">
                     Ensure the internship is directly related to your major and permitted under CPT or OPT regulations
                 </p>
                 </div>
@@ -353,10 +353,10 @@ const USAStudyGuide = () => {
                 2
                 </div>
                 <div>
-                <h5 className="font-semibold text-gray-800">
+                <h5 className="font-semibold text-gray-800 dark:text-white">
                     Coordinate with Your University
                 </h5>
-                <p className="text-gray-600 text-sm">
+                <p className="text-gray-600 dark:text-gray-300 text-sm">
                     Obtain CPT authorization through your university's designated school official (DSO) before starting the internship
                 </p>
                 </div>
@@ -367,10 +367,10 @@ const USAStudyGuide = () => {
                 3
                 </div>
                 <div>
-                <h5 className="font-semibold text-gray-800">
+                <h5 className="font-semibold text-gray-800 dark:text-white">
                     Understand Labor Rules
                 </h5>
-                <p className="text-gray-600 text-sm">
+                <p className="text-gray-600 dark:text-gray-300 text-sm">
                     Paid internships must comply with U.S. labor laws; unpaid roles should meet Department of Labor guidelines
                 </p>
                 </div>
@@ -381,10 +381,10 @@ const USAStudyGuide = () => {
                 4
                 </div>
                 <div>
-                <h5 className="font-semibold text-gray-800">
+                <h5 className="font-semibold text-gray-800 dark:text-white">
                     Secure Documentation
                 </h5>
-                <p className="text-gray-600 text-sm">
+                <p className="text-gray-600 dark:text-gray-300 text-sm">
                     Obtain a formal internship offer letter detailing job duties, duration, and compensation (if any)
                 </p>
                 </div>
@@ -395,10 +395,10 @@ const USAStudyGuide = () => {
                 5
                 </div>
                 <div>
-                <h5 className="font-semibold text-gray-800">
+                <h5 className="font-semibold text-gray-800 dark:text-white">
                     Submit Final Reports (If Required)
                 </h5>
-                <p className="text-gray-600 text-sm">
+                <p className="text-gray-600 dark:text-gray-300 text-sm">
                     Some universities may require you to submit a final report or evaluation to receive academic credit or maintain compliance with CPT terms
                 </p>
                 </div>
@@ -465,7 +465,7 @@ const USAStudyGuide = () => {
           <div className="overflow-x-auto">
   <table className="w-full border-collapse border border-gray-300">
     <thead>
-      <tr className="bg-gray-100">
+      <tr className="bg-gray-100 dark:bg-gray-800">
         <th className="border border-gray-300 px-4 py-2 text-left">Date</th>
         <th className="border border-gray-300 px-4 py-2 text-left">English Name</th>
         <th className="border border-gray-300 px-4 py-2 text-left">Local Name</th>
@@ -547,11 +547,11 @@ const USAStudyGuide = () => {
         },
       ].map((holiday, index) => (
         <tr key={index} className={index % 2 === 0 ? "bg-gray-50" : "bg-white"}>
-          <td className="border border-gray-300 px-4 py-2 text-sm">{holiday.date}</td>
-          <td className="border border-gray-300 px-4 py-2 text-sm font-medium">{holiday.english}</td>
-          <td className="border border-gray-300 px-4 py-2 text-sm font-italic">{holiday.local}</td>
-          <td className="border border-gray-300 px-4 py-2 text-sm text-gray-600">{holiday.remarks}</td>
-          <td className="border border-gray-300 px-4 py-2 text-sm text-gray-600">{holiday.state}</td>
+          <td className="border border-gray-300 px-4 py-2 text-sm dark:bg-gray-800">{holiday.date}</td>
+          <td className="border border-gray-300 px-4 py-2 text-sm font-medium dark:bg-gray-800">{holiday.english}</td>
+          <td className="border border-gray-300 px-4 py-2 text-sm font-italic dark:bg-gray-800">{holiday.local}</td>
+          <td className="border border-gray-300 px-4 py-2 text-sm text-black-600 dark:bg-gray-800 dark:text-white-300">{holiday.remarks}</td>
+          <td className="border border-gray-300 px-4 py-2 text-sm font-italic dark:bg-gray-800">{holiday.state}</td>
         </tr>
       ))}
     </tbody>
@@ -565,12 +565,12 @@ const USAStudyGuide = () => {
   ];
 
   return (
-    <div className="max-w-6xl mx-auto p-6 bg-white">
+    <div className="max-w-6xl mx-auto p-6 bg-white dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300">
       <div className="text-center mb-8">
-        <h1 className="text-3xl font-bold text-gray-800 mb-2">
+        <h1 className="text-3xl font-bold text-gray-800 dark:text-white mb-2">
           Complete Guide to Studying & Working in USA
         </h1>
-        <p className="text-gray-600">
+        <p className="text-gray-600 dark:text-gray-300">
           Everything you need to know about language requirements, visas,
           accommodation, and more
         </p>
@@ -579,8 +579,8 @@ const USAStudyGuide = () => {
       <div className="grid lg:grid-cols-4 gap-6">
         {/* Navigation Sidebar */}
         <div className="lg:col-span-1">
-          <div className="bg-gray-50 rounded-lg p-4 sticky top-6">
-            <h3 className="font-semibold text-gray-800 mb-4">
+          <div className="bg-gray-50 dark:bg-gray-800 rounded-lg p-4 sticky top-6">
+            <h3 className="font-semibold text-gray-800 dark:text-white mb-4">
               Quick Navigation
             </h3>
             <nav className="space-y-2">
@@ -591,7 +591,7 @@ const USAStudyGuide = () => {
                   className={`w-full flex items-center space-x-3 px-3 py-2 rounded-lg text-left transition-colors ${
                     activeSection === section.id
                       ? "bg-blue-500 text-white"
-                      : "text-gray-700 hover:bg-gray-200"
+                      : "text-gray-700 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-700"
                   }`}
                 >
                   {section.icon}
@@ -604,16 +604,16 @@ const USAStudyGuide = () => {
 
         {/* Main Content */}
         <div className="lg:col-span-3">
-          <div className="bg-white border border-gray-200 rounded-lg shadow-sm">
+          <div className="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg shadow-sm">
             {sections.map((section) => (
               <div
                 key={section.id}
                 className={activeSection === section.id ? "block" : "hidden"}
               >
-                <div className="border-b border-gray-200 px-6 py-4">
+                <div className="border-b border-gray-200 dark:border-gray-700 px-6 py-4">
                   <div className="flex items-center space-x-3">
                     <div className="text-blue-500">{section.icon}</div>
-                    <h2 className="text-2xl font-bold text-gray-800">
+                    <h2 className="text-2xl font-bold text-gray-800 dark:text-white">
                       {section.title}
                     </h2>
                   </div>
@@ -626,9 +626,9 @@ const USAStudyGuide = () => {
       </div>
 
       <div className="mt-8 text-center">
-        <div className="bg-gray-50 rounded-lg p-6">
-          <h3 className="font-semibold text-gray-800 mb-2">Important Note</h3>
-          <p className="text-gray-600 text-sm">
+        <div className="bg-gray-50 rounded-lg p-6 dark:bg-gray-800">
+          <h3 className="font-semibold text-gray-800 dark:text-white mb-2">Important Note</h3>
+          <p className="text-gray-600 dark:text-gray-300 text-sm">
             Always verify requirements with official university websites and
             Irish government sources, as policies and requirements can change.
             This guide provides general information based on current data.

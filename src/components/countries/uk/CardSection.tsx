@@ -18,8 +18,8 @@ const UKStudyGuide = () => {
       icon: <Globe className="w-5 h-5" />,
       content: (
         <div className="space-y-6">
-          <div className="bg-gray-50 p-4 rounded-lg">
-            <h4 className="font-semibold text-gray-800 mb-3">
+          <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg border border-white">
+            <h4 className="font-semibold text-gray-800 dark:text-white mb-3">
               IELTS Requirements
             </h4>
             <div className="space-y-2">
@@ -42,8 +42,8 @@ const UKStudyGuide = () => {
             </div>
           </div>
 
-          <div className="bg-gray-50 p-4 rounded-lg">
-            <h4 className="font-semibold text-gray-800 mb-3">
+            <div className="bg-gray-50 p-4 rounded-lg dark:bg-gray-800 border border-white">
+                <h4 className="font-semibold text-gray-800 mb-3 dark:text-white">
               Alternative English Tests
             </h4>
             <div className="space-y-2">
@@ -91,8 +91,8 @@ const UKStudyGuide = () => {
       content: (
         <div className="space-y-6">
           <div className="grid md:grid-cols-2 gap-4">
-            <div className="bg-gray-50 p-4 rounded-lg">
-              <h4 className="font-semibold text-gray-800 mb-3">
+          <div className="bg-gray-50 p-4 rounded-lg dark:bg-gray-800 border border-white">
+            <h4 className="font-semibold text-gray-800 mb-3 dark:text-white">
                 Student Visa (General)
               </h4>
               <ul className="space-y-2 text-sm">
@@ -114,8 +114,8 @@ const UKStudyGuide = () => {
               </ul>
             </div>
 
-            <div className="bg-gray-50 p-4 rounded-lg">
-              <h4 className="font-semibold text-gray-800 mb-3">
+            <div className="bg-gray-50 p-4 rounded-lg dark:bg-gray-800 border border-white">
+                <h4 className="font-semibold text-gray-800 mb-3 dark:text-white">
                 Standard Visitor Visa
               </h4>
               <ul className="space-y-2 text-sm">
@@ -170,8 +170,8 @@ const UKStudyGuide = () => {
       content: (
         <div className="space-y-6">
           <div className="grid md:grid-cols-2 gap-4">
-            <div className="bg-gray-50 p-4 rounded-lg">
-              <h4 className="font-semibold text-gray-800 mb-3">
+          <div className="bg-gray-50 p-4 dark:bg-gray-800 rounded-lg border border-white">
+            <h4 className="font-semibold text-gray-800 dark:text-white mb-3">
                 University Halls
               </h4>
               <ul className="space-y-2 text-sm">
@@ -193,8 +193,8 @@ const UKStudyGuide = () => {
               </ul>
             </div>
 
-            <div className="bg-gray-50 p-4 rounded-lg">
-              <h4 className="font-semibold text-gray-800 mb-3">
+            <div className="bg-gray-50 p-4 rounded-lg dark:bg-gray-800 border border-white">
+              <h4 className="font-semibold text-gray-800 mb-3 dark:text-white">
                 Private Housing
               </h4>
               <ul className="space-y-2 text-sm">
@@ -340,10 +340,10 @@ const UKStudyGuide = () => {
                 1
               </div>
               <div>
-                <h5 className="font-semibold text-gray-800">
+                <h5 className="font-semibold text-gray-800 dark:text-white">
                   Work Authorization
                 </h5>
-                <p className="text-gray-600 text-sm">
+                <p className="text-gray-600 text-sm dark:text-gray-400">
                   Student visa allows internships within 20-hour weekly limit
                   during studies
                 </p>
@@ -355,10 +355,10 @@ const UKStudyGuide = () => {
                 2
               </div>
               <div>
-                <h5 className="font-semibold text-gray-800">
+                <h5 className="font-semibold text-gray-800 dark:text-white">
                   University Support
                 </h5>
-                <p className="text-gray-600 text-sm">
+                <p className="text-gray-600 text-sm dark:text-gray-400">
                   Most UK universities have dedicated careers services and
                   industry partnerships
                 </p>
@@ -370,10 +370,8 @@ const UKStudyGuide = () => {
                 3
               </div>
               <div>
-                <h5 className="font-semibold text-gray-800">Popular Sectors</h5>
-
-                <h5 className="font-semibold text-gray-800">Popular Sectors</h5>
-                <p className="text-gray-600 text-sm">
+                <h5 className="font-semibold text-gray-800 dark:text-white">Popular Sectors</h5>
+                <p className="text-gray-600 text-sm dark:text-gray-400">
                   Finance (London), tech, consulting, media, engineering, and
                   research opportunities
                 </p>
@@ -385,10 +383,10 @@ const UKStudyGuide = () => {
                 4
               </div>
               <div>
-                <h5 className="font-semibold text-gray-800">
+                <h5 className="font-semibold text-gray-800 dark:text-white">
                   Application Process
                 </h5>
-                <p className="text-gray-600 text-sm">
+                <p className="text-gray-600 text-sm dark:text-gray-400">
                   Apply through university job boards, company websites, or
                   recruitment agencies
                 </p>
@@ -418,7 +416,7 @@ const UKStudyGuide = () => {
           <div className="overflow-x-auto">
             <table className="w-full border-collapse border border-gray-300">
               <thead>
-                <tr className="bg-gray-100">
+                <tr className="bg-gray-100 dark:bg-gray-800">
                   <th className="border border-gray-300 px-4 py-2 text-left">
                     Date
                   </th>
@@ -518,16 +516,16 @@ const UKStudyGuide = () => {
                     key={index}
                     className={index % 2 === 0 ? "bg-gray-50" : "bg-white"}
                   >
-                    <td className="border border-gray-300 px-4 py-2 text-sm">
+                    <td className="border border-gray-300 px-4 py-2 text-sm dark:bg-gray-800">
                       {holiday.date}
                     </td>
-                    <td className="border border-gray-300 px-4 py-2 text-sm font-medium">
+                    <td className="border border-gray-300 px-4 py-2 text-sm font-medium dark:bg-gray-800">
                       {holiday.name}
                     </td>
-                    <td className="border border-gray-300 px-4 py-2 text-sm">
+                    <td className="border border-gray-300 px-4 py-2 text-sm font-italic dark:bg-gray-800">
                       {holiday.countries}
                     </td>
-                    <td className="border border-gray-300 px-4 py-2 text-sm text-gray-600">
+                    <td className="border border-gray-300 px-4 py-2 text-sm text-black-600 dark:bg-gray-800 dark:text-white-300">
                       {holiday.remarks}
                     </td>
                   </tr>
@@ -541,12 +539,12 @@ const UKStudyGuide = () => {
   ];
 
   return (
-    <div className="max-w-6xl mx-auto p-6 bg-white">
+    <div className="max-w-6xl mx-auto p-6 bg-white dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300">
       <div className="text-center mb-8">
-        <h1 className="text-3xl font-bold text-gray-800 mb-2">
+        <h1 className="text-3xl font-bold text-gray-800 dark:text-white mb-2">
           Complete Guide to Studying & Working in the United Kingdom
         </h1>
-        <p className="text-gray-600">
+        <p className="text-gray-600 dark:text-gray-300">
           Everything you need to know about language requirements, visas,
           accommodation, and more
         </p>
@@ -555,8 +553,8 @@ const UKStudyGuide = () => {
       <div className="grid lg:grid-cols-4 gap-6">
         {/* Navigation Sidebar */}
         <div className="lg:col-span-1">
-          <div className="bg-gray-50 rounded-lg p-4 sticky top-6">
-            <h3 className="font-semibold text-gray-800 mb-4">
+          <div className="bg-gray-50 dark:bg-gray-800 rounded-lg p-4 sticky top-6">
+            <h3 className="font-semibold text-gray-800 dark:text-white mb-4">
               Quick Navigation
             </h3>
             <nav className="space-y-2">
@@ -567,7 +565,7 @@ const UKStudyGuide = () => {
                   className={`w-full flex items-center space-x-3 px-3 py-2 rounded-lg text-left transition-colors ${
                     activeSection === section.id
                       ? "bg-blue-500 text-white"
-                      : "text-gray-700 hover:bg-gray-200"
+                      : "text-gray-700 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-700"
                   }`}
                 >
                   {section.icon}
@@ -580,16 +578,16 @@ const UKStudyGuide = () => {
 
         {/* Main Content */}
         <div className="lg:col-span-3">
-          <div className="bg-white border border-gray-200 rounded-lg shadow-sm">
+          <div className="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg shadow-sm">
             {sections.map((section) => (
               <div
                 key={section.id}
                 className={activeSection === section.id ? "block" : "hidden"}
               >
-                <div className="border-b border-gray-200 px-6 py-4">
+                <div className="border-b border-gray-200 dark:border-gray-700 px-6 py-4">
                   <div className="flex items-center space-x-3">
                     <div className="text-blue-500">{section.icon}</div>
-                    <h2 className="text-2xl font-bold text-gray-800">
+                    <h2 className="text-2xl font-bold text-gray-800 dark:text-white">
                       {section.title}
                     </h2>
                   </div>
@@ -602,9 +600,9 @@ const UKStudyGuide = () => {
       </div>
 
       <div className="mt-8 text-center">
-        <div className="bg-gray-50 rounded-lg p-6">
-          <h3 className="font-semibold text-gray-800 mb-2">Important Note</h3>
-          <p className="text-gray-600 text-sm">
+        <div className="bg-gray-50 rounded-lg p-6 dark:bg-gray-800">
+          <h3 className="font-semibold text-gray-800 dark:text-white mb-2">Important Note</h3>
+          <p className="text-gray-600 dark:text-gray-300 text-sm">
             Always verify requirements with official university websites and UK
             government sources, as policies and requirements can change. This
             guide provides general information based on current data.
