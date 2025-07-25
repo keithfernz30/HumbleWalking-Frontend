@@ -97,7 +97,8 @@ const HeroSection: React.FC = () => {
       value: "10.5M",
       detail: "Innovative Nordic nation",
       color: "from-blue-600 to-blue-800",
-      bgColor: "bg-white dark:bg-gray-800",
+      bgColor: "bg-blue-50",
+      textColor: "text-blue-700",
     },
     {
       icon: <GraduationCap className="w-6 h-6" />,
@@ -105,7 +106,8 @@ const HeroSection: React.FC = () => {
       value: "50+",
       detail: "Quality education system",
       color: "from-indigo-600 to-purple-600",
-      bgColor: "bg-white dark:bg-gray-800",
+      bgColor: "bg-indigo-50",
+      textColor: "text-indigo-700",
     },
     {
       icon: <Heart className="w-6 h-6" />,
@@ -113,7 +115,8 @@ const HeroSection: React.FC = () => {
       value: "Free",
       detail: "Universal healthcare system",
       color: "from-red-500 to-pink-600",
-      bgColor: "bg-white dark:bg-gray-800",
+      bgColor: "bg-red-50",
+      textColor: "text-red-700",
     },
     {
       icon: <Building2 className="w-6 h-6" />,
@@ -121,7 +124,8 @@ const HeroSection: React.FC = () => {
       value: "Free",
       detail: "EU students (fees for non-EU)",
       color: "from-emerald-600 to-teal-600",
-      bgColor: "bg-white dark:bg-gray-800",
+      bgColor: "bg-emerald-50",
+      textColor: "text-emerald-700",
     },
   ];
 
@@ -182,12 +186,12 @@ const HeroSection: React.FC = () => {
   };
 
   return (
-    <div className="relative bg-white dark:bg-gray-900 overflow-hidden">
+  <div className="relative min-h-screen bg-white dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300 overflow-hidden">
       {/* Decorative Background Elements */}
       <div className="absolute inset-0">
-        <div className="absolute top-20 left-10 w-72 h-72 bg-blue-100/60 dark:bg-blue-900/40 rounded-full blur-3xl animate-pulse"></div>
-        <div className="absolute bottom-32 right-16 w-96 h-96 bg-yellow-100/40 dark:bg-yellow-900/40 rounded-full blur-3xl animate-pulse delay-1000"></div>
-        <div className="absolute top-1/2 left-1/3 w-64 h-64 bg-blue-100/30 dark:bg-blue-900/30 rounded-full blur-3xl animate-pulse delay-500"></div>
+        <div className="absolute top-20 left-10 w-72 h-72 bg-blue-100/60 dark:bg-blue-900/20 rounded-full blur-3xl animate-pulse"></div>
+        <div className="absolute bottom-32 right-16 w-96 h-96 bg-indigo-100/40 dark:bg-indigo-900/20 rounded-full blur-3xl animate-pulse delay-1000"></div>
+        <div className="absolute top-1/2 left-1/3 w-64 h-64 bg-purple-100/30 dark:bg-purple-900/20 rounded-full blur-3xl animate-pulse delay-500"></div>
       </div>
 
       {/* Sweden Flag Accent */}
@@ -215,7 +219,7 @@ const HeroSection: React.FC = () => {
                     Sweden
                   </span>
                 </h1>
-                <p className="text-2xl lg:text-3xl font-bold text-white leading-tight">
+              <p className="text-2xl lg:text-3xl font-bold text-gray-800 dark:text-gray-200 leading-tight">
                   Where Innovation Meets
                   <span className="text-transparent bg-gradient-to-r from-blue-600 to-yellow-600 bg-clip-text">
                     {" "}
@@ -227,9 +231,9 @@ const HeroSection: React.FC = () => {
 
             {/* Description */}
             <div className="space-y-6">
-              <p className="text-lg text-white leading-relaxed font-medium">
+            <p className="text-lg text-gray-700 dark:text-gray-400 leading-relaxed font-medium">
                 Join{" "}
-                <span className="font-bold text-blue-300">
+                <span className="font-bold text-blue-600">
                   39,000+ international students
                 </span>{" "}
                 in Sweden's world-class universities. Experience innovative
@@ -247,7 +251,7 @@ const HeroSection: React.FC = () => {
                   </span>
                   <div className="absolute inset-0 bg-white/20 transform -skew-x-12 -translate-x-full group-hover:translate-x-full transition-transform duration-700"></div>
                 </button>
-                <button className="border-2 border-gray-300 hover:border-blue-500 text-gray-800 hover:text-blue-600 px-8 py-4 rounded-2xl font-bold text-lg transition-all duration-300 hover:bg-blue-50 hover:shadow-lg transform hover:scale-105">
+                <button className="border-2 border-gray-300 hover:border-blue-500 text-gray-800 hover:text-blue-600 px-8 py-4 rounded-2xl font-bold text-lg transition-all duration-300 hover:bg-blue-50 hover:shadow-lg transform hover:scale-105 dark:text-white dark:hover:text-blue-400 dark:hover:bg-gray-800">
                   Download Brochure
                 </button>
               </div>
@@ -258,16 +262,14 @@ const HeroSection: React.FC = () => {
               {features.map((feature, index) => (
                 <div
                   key={index}
-                  className={`group flex items-center space-x-4 rounded-2xl p-4 hover:shadow-lg transition-all duration-300 transform hover:scale-105 
-                    ${index === 0 ? 'bg-blue-900' : index === 1 ? 'bg-indigo-900' : index === 2 ? 'bg-slate-900' : 'bg-gray-900'}
-                  `}
+                className="group flex items-center space-x-4 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 hover:border-blue-300 dark:hover:border-blue-400 rounded-2xl p-4 hover:shadow-lg transition-all duration-300 transform hover:scale-105"
                 >
                   <div
-                    className={`p-3 bg-blue-800 rounded-xl text-white group-hover:scale-110 transition-transform duration-300`}
+                    className={`p-3 bg-gradient-to-br from-blue-50 to-indigo-50 dark:from-blue-900/20 dark:to-indigo-900/20 rounded-xl ${feature.color} group-hover:scale-110 transition-transform duration-300`}
                   >
                     {feature.icon}
                   </div>
-                  <span className="text-sm font-semibold text-white">
+                  <span className="text-sm font-semibold text-gray-700 dark:text-gray-300 group-hover:text-gray-900 dark:group-hover:text-white">
                     {feature.text}
                   </span>
                 </div>
@@ -276,21 +278,21 @@ const HeroSection: React.FC = () => {
 
             {/* Quick Stats */}
             <div className="grid grid-cols-2 gap-6">
-              <div className="bg-blue-900 text-white rounded-2xl p-6 shadow-lg">
+              <div className="bg-gradient-to-r from-blue-600 to-yellow-600 text-white rounded-2xl p-6 shadow-lg">
                 <div className="flex items-center space-x-3 mb-2">
                   <Star className="w-6 h-6" />
-                  <span className="text-3xl font-black text-white">#9</span>
+                  <span className="text-3xl font-black">#9</span>
                 </div>
-                <p className="text-sm font-semibold text-white">
+                <p className="text-sm font-semibold opacity-90">
                   Global Education System Ranking
                 </p>
               </div>
-              <div className="bg-blue-900 text-white rounded-2xl p-6 shadow-lg">
+              <div className="bg-gradient-to-r from-emerald-600 to-teal-700 text-white rounded-2xl p-6 shadow-lg">
                 <div className="flex items-center space-x-3 mb-2">
                   <Award className="w-6 h-6" />
-                  <span className="text-3xl font-black text-white">Free</span>
+                  <span className="text-3xl font-black">Free</span>
                 </div>
-                <p className="text-sm font-semibold text-white">
+                <p className="text-sm font-semibold opacity-90">
                   Tuition for EU Students
                 </p>
               </div>
@@ -387,7 +389,7 @@ const HeroSection: React.FC = () => {
               {stats.map((stat, index) => (
                 <div
                   key={index}
-                  className={`group ${stat.bgColor} border border-gray-200 hover:border-gray-300 rounded-2xl p-6 transition-all duration-500 transform hover:scale-105 hover:shadow-xl cursor-pointer`}
+                  className={`group ${stat.bgColor} dark:bg-gray-800 border border-gray-200 dark:border-gray-700 hover:border-gray-300 dark:hover:border-gray-600 rounded-2xl p-6 transition-all duration-500 transform hover:scale-105 hover:shadow-xl cursor-pointer`}
                 >
                   <div className="flex items-center space-x-3 mb-4">
                     <div
@@ -397,9 +399,15 @@ const HeroSection: React.FC = () => {
                     </div>
                   </div>
                   <div className="space-y-1">
-                    <p className="text-sm font-bold text-gray-900 dark:text-white">{stat.label}</p>
-                    <p className="text-2xl lg:text-3xl font-black text-gray-900 dark:text-white">{stat.value}</p>
-                    <p className="text-xs text-gray-600 dark:text-gray-300 font-medium">{stat.detail}</p>
+                  <p className={`text-sm font-bold ${stat.textColor} dark:text-gray-300`}>
+                      {stat.label}
+                    </p>
+                    <p className="text-2xl lg:text-3xl font-black text-gray-900 dark:text-white">
+                      {stat.value}
+                    </p>
+                    <p className="text-xs text-gray-600 dark:text-gray-400 font-medium">
+                      {stat.detail}
+                    </p>
                   </div>
                 </div>
               ))}

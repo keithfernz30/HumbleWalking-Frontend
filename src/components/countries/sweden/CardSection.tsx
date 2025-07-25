@@ -18,8 +18,8 @@ const SwedenStudyGuide = () => {
       icon: <Globe className="w-5 h-5" />,
       content: (
         <div className="space-y-6">
-          <div className="bg-gray-50 p-4 rounded-lg">
-            <h4 className="font-semibold text-gray-800 mb-3">
+          <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg border border-white">
+            <h4 className="font-semibold text-gray-800 dark:text-white mb-3">
               IELTS Requirements
             </h4>
             <div className="space-y-2">
@@ -40,8 +40,8 @@ const SwedenStudyGuide = () => {
             </div>
           </div>
 
-          <div className="bg-gray-50 p-4 rounded-lg">
-            <h4 className="font-semibold text-gray-800 mb-3">
+            <div className="bg-gray-50 p-4 rounded-lg dark:bg-gray-800 border border-white">
+                <h4 className="font-semibold text-gray-800 mb-3 dark:text-white">
               TOEFL Requirements
             </h4>
             <div className="space-y-2">
@@ -89,8 +89,8 @@ const SwedenStudyGuide = () => {
       content: (
         <div className="space-y-6">
           <div className="grid md:grid-cols-2 gap-4">
-            <div className="bg-gray-50 p-4 rounded-lg">
-              <h4 className="font-semibold text-gray-800 mb-3">
+          <div className="bg-gray-50 p-4 rounded-lg dark:bg-gray-800 border border-white">
+            <h4 className="font-semibold text-gray-800 mb-3 dark:text-white">
                 Short-stay (Under 3 months)
               </h4>
               <ul className="space-y-2 text-sm">
@@ -111,8 +111,8 @@ const SwedenStudyGuide = () => {
               </ul>
             </div>
 
-            <div className="bg-gray-50 p-4 rounded-lg">
-              <h4 className="font-semibold text-gray-800 mb-3">
+            <div className="bg-gray-50 p-4 rounded-lg dark:bg-gray-800 border border-white">
+              <h4 className="font-semibold text-gray-800 mb-3 dark:text-white">
                 Long-stay Residence Permit
               </h4>
               <ul className="space-y-2 text-sm">
@@ -163,8 +163,8 @@ const SwedenStudyGuide = () => {
       content: (
         <div className="space-y-6">
           <div className="grid md:grid-cols-2 gap-4">
-            <div className="bg-gray-50 p-4 rounded-lg">
-              <h4 className="font-semibold text-gray-800 mb-3">
+          <div className="bg-gray-50 p-4 dark:bg-gray-800 rounded-lg border border-white">
+            <h4 className="font-semibold text-gray-800 dark:text-white mb-3">
                 Student Housing
               </h4>
               <ul className="space-y-2 text-sm">
@@ -187,8 +187,8 @@ const SwedenStudyGuide = () => {
               </ul>
             </div>
 
-            <div className="bg-gray-50 p-4 rounded-lg">
-              <h4 className="font-semibold text-gray-800 mb-3">
+            <div className="bg-gray-50 p-4 rounded-lg dark:bg-gray-800 border border-white">
+              <h4 className="font-semibold text-gray-800 mb-3 dark:text-white">
                 Private Housing
               </h4>
               <ul className="space-y-2 text-sm">
@@ -336,10 +336,10 @@ const SwedenStudyGuide = () => {
                 1
               </div>
               <div>
-                <h5 className="font-semibold text-gray-800">
+                <h5 className="font-semibold text-gray-800 dark:text-white">
                   University Career Services
                 </h5>
-                <p className="text-gray-600 text-sm">
+                <p className="text-gray-600 dark:text-gray-300 text-sm">
                   Contact your university's career center for internship
                   listings and application support
                 </p>
@@ -351,10 +351,10 @@ const SwedenStudyGuide = () => {
                 2
               </div>
               <div>
-                <h5 className="font-semibold text-gray-800">
+                <h5 className="font-semibold text-gray-800 dark:text-white">
                   Industry Partnerships
                 </h5>
-                <p className="text-gray-600 text-sm">
+                <p className="text-gray-600 dark:text-gray-300 text-sm">
                   Many Swedish companies partner with universities for student
                   placements and thesis projects
                 </p>
@@ -366,10 +366,10 @@ const SwedenStudyGuide = () => {
                 3
               </div>
               <div>
-                <h5 className="font-semibold text-gray-800">
+                <h5 className="font-semibold text-gray-800 dark:text-white">
                   Work Authorization
                 </h5>
-                <p className="text-gray-600 text-sm">
+                <p className="text-gray-600 dark:text-gray-300 text-sm">
                   Student residence permit allows internships without additional
                   permits
                 </p>
@@ -381,8 +381,10 @@ const SwedenStudyGuide = () => {
                 4
               </div>
               <div>
-                <h5 className="font-semibold text-gray-800">Popular Sectors</h5>
-                <p className="text-gray-600 text-sm">
+                <h5 className="font-semibold text-gray-800 dark:text-white">
+                  Popular Sectors
+                </h5>
+                <p className="text-gray-600 dark:text-gray-300 text-sm">
                   Tech, engineering, sustainability, healthcare, and design are
                   major internship areas
                 </p>
@@ -411,7 +413,7 @@ const SwedenStudyGuide = () => {
           <div className="overflow-x-auto">
             <table className="w-full border-collapse border border-gray-300">
               <thead>
-                <tr className="bg-gray-100">
+                <tr className="bg-gray-100 dark:bg-gray-800">
                   <th className="border border-gray-300 px-4 py-2 text-left">
                     Date
                   </th>
@@ -511,16 +513,16 @@ const SwedenStudyGuide = () => {
                     key={index}
                     className={index % 2 === 0 ? "bg-gray-50" : "bg-white"}
                   >
-                    <td className="border border-gray-300 px-4 py-2 text-sm">
+                    <td className="border border-gray-300 px-4 py-2 text-sm dark:bg-gray-800">
                       {holiday.date}
                     </td>
-                    <td className="border border-gray-300 px-4 py-2 text-sm font-medium">
+                    <td className="border border-gray-300 px-4 py-2 text-sm font-medium dark:bg-gray-800">
                       {holiday.english}
                     </td>
-                    <td className="border border-gray-300 px-4 py-2 text-sm font-italic">
+                    <td className="border border-gray-300 px-4 py-2 text-sm font-italic dark:bg-gray-800">
                       {holiday.local}
                     </td>
-                    <td className="border border-gray-300 px-4 py-2 text-sm text-gray-600">
+                    <td className="border border-gray-300 px-4 py-2 text-sm text-black-600 dark:bg-gray-800 dark:text-white-300">
                       {holiday.remarks}
                     </td>
                   </tr>
@@ -534,49 +536,55 @@ const SwedenStudyGuide = () => {
   ];
 
   return (
-    <div className="container mx-auto px-4 py-8 sm:py-12 bg-white dark:bg-gray-900">
-      <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-center text-gray-900 dark:text-white mb-8 sm:mb-12 leading-tight">
-        Your Comprehensive <span className="text-yellow-600">Sweden</span> Study Guide
-      </h1>
-      <p className="text-gray-600 text-center">
-        Everything you need to know about language requirements, visas,
-        accommodation, and more
-      </p>
+    <div className="max-w-6xl mx-auto p-6 bg-white dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300">
+      <div className="text-center mb-8">
+        <h1 className="text-3xl font-bold text-gray-800 dark:text-white mb-2">
+          Complete Guide to Studying & Working in Sweden
+        </h1>
+        <p className="text-gray-600 dark:text-gray-300">
+          Everything you need to know about language requirements, visas,
+          accommodation, and more
+        </p>
+      </div>
 
       <div className="grid lg:grid-cols-4 gap-6">
         {/* Navigation Sidebar */}
-        <div className="bg-gray-50 dark:bg-gray-900 rounded-lg p-4 sticky top-6">
-          <h3 className="font-semibold text-gray-800 dark:text-white mb-4">Quick Navigation</h3>
-          <nav className="space-y-2">
-            {sections.map((section) => (
-              <button
-                key={section.id}
-                onClick={() => setActiveSection(section.id)}
-                className={`w-full flex items-center space-x-3 px-3 py-2 rounded-lg text-left transition-colors ${
-                  activeSection === section.id
-                    ? "bg-blue-600 text-white dark:bg-blue-500"
-                    : "text-gray-800 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-800"
-                }`}
-              >
-                {section.icon}
-                <span className="text-sm font-medium">{section.title}</span>
-              </button>
-            ))}
-          </nav>
+        <div className="lg:col-span-1">
+          <div className="bg-gray-50 dark:bg-gray-800 rounded-lg p-4 sticky top-6">
+            <h3 className="font-semibold text-gray-800 dark:text-white mb-4">
+              Quick Navigation
+            </h3>
+            <nav className="space-y-2">
+              {sections.map((section) => (
+                <button
+                  key={section.id}
+                  onClick={() => setActiveSection(section.id)}
+                  className={`w-full flex items-center space-x-3 px-3 py-2 rounded-lg text-left transition-colors ${
+                    activeSection === section.id
+                      ? "bg-blue-500 text-white"
+                      : "text-gray-700 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-700"
+                  }`}
+                >
+                  {section.icon}
+                  <span className="text-sm font-medium">{section.title}</span>
+                </button>
+              ))}
+            </nav>
+          </div>
         </div>
 
         {/* Main Content */}
         <div className="lg:col-span-3">
-          <div className="bg-white border border-gray-200 rounded-lg shadow-sm">
+          <div className="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg shadow-sm">
             {sections.map((section) => (
               <div
                 key={section.id}
                 className={activeSection === section.id ? "block" : "hidden"}
               >
-                <div className="border-b border-gray-200 px-6 py-4">
+                <div className="border-b border-gray-200 dark:border-gray-700 px-6 py-4">
                   <div className="flex items-center space-x-3">
                     <div className="text-blue-500">{section.icon}</div>
-                    <h2 className="text-2xl font-bold text-gray-800">
+                    <h2 className="text-2xl font-bold text-gray-800 dark:text-white">
                       {section.title}
                     </h2>
                   </div>
@@ -589,9 +597,9 @@ const SwedenStudyGuide = () => {
       </div>
 
       <div className="mt-8 text-center">
-        <div className="bg-gray-50 rounded-lg p-6">
-          <h3 className="font-semibold text-gray-800 mb-2">Important Note</h3>
-          <p className="text-gray-600 text-sm">
+        <div className="bg-gray-50 rounded-lg p-6 dark:bg-gray-800">
+          <h3 className="font-semibold text-gray-800 dark:text-white mb-2">Important Note</h3>
+          <p className="text-gray-600 dark:text-gray-300 text-sm">
             Always verify requirements with official university websites and
             Swedish government sources, as policies and requirements can change.
             This guide provides general information based on current data.
