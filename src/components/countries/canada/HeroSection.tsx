@@ -2,6 +2,8 @@
 
 import type React from "react"
 import { useState, useEffect } from "react"
+import { Link } from "react-router-dom"
+
 import {
   ChevronLeft,
   ChevronRight,
@@ -211,12 +213,22 @@ const HeroSection: React.FC = () => {
         <div className="h-1 bg-red-600"></div>
       </div>
 
-      <div className="relative pt-24 pb-16 sm:pt-28 sm:pb-20">
+      <div className="relative pt-0 pb-16 sm:pt-28 sm:pb-20">
         <div className="container mx-auto px-4 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center">
             {/* Left Content */}
-            <div className="lg:pr-8 space-y-6 sm:space-y-8">
+            <div className="lg:pr-8 space-y-6 sm:space-y-8 -mt-24">
               <div className="space-y-4 sm:space-y-6">
+              <div className="flex items-center space-x-3 mt-2">
+                <div className="flex items-center space-x-2 bg-blue-50 px-4 py-2 rounded-full">
+                  <MapPin className="w-5 h-5 text-blue-600 animate-bounce" />
+                  <span className="text-sm font-bold text-blue-700 tracking-wide uppercase">
+                    Study Abroad
+                  </span>
+                </div>
+                <img src="https://flagcdn.com/w80/ca.png" alt="Canada Flag" className="w-10 h-6 mt-3 animate-bounce rounded-sm shadow" />
+              </div>
+
                 <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black text-gray-900 leading-tight">
                   Study in{" "}
                   <span className="bg-gradient-to-r from-red-600 to-pink-700 bg-clip-text text-transparent">
@@ -239,11 +251,13 @@ const HeroSection: React.FC = () => {
                 {/* Action Buttons */}
                 <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
                   <button className="group relative overflow-hidden bg-gradient-to-r from-red-600 to-pink-700 hover:from-red-700 hover:to-pink-800 text-white px-6 sm:px-8 py-3 sm:py-4 rounded-2xl font-bold text-base sm:text-lg transition-all duration-300 transform hover:scale-105 hover:shadow-xl shadow-lg">
+                    <Link to="/contact" className="c">
                     <span className="relative z-10 flex items-center justify-center space-x-2">
-                      <span>Explore Programs</span>
+                      <span>Start Your Journey</span>
                       <Sparkles className="w-4 h-4 sm:w-5 sm:h-5" />
                     </span>
                     <div className="absolute inset-0 bg-white/20 transform -skew-x-12 -translate-x-full group-hover:translate-x-full transition-transform duration-700"></div>
+                    </Link>
                   </button>
                   <button className="border-2 border-gray-300 hover:border-red-500 text-gray-800 hover:text-red-600 px-6 sm:px-8 py-3 sm:py-4 rounded-2xl font-bold text-base sm:text-lg transition-all duration-300 hover:bg-red-50 hover:shadow-lg transform hover:scale-105">
                     Get Free Consultation

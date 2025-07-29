@@ -2,6 +2,8 @@
 
 import type React from "react"
 import { useState, useEffect } from "react"
+import { Link } from "react-router-dom"
+
 import {
   ChevronLeft,
   ChevronRight,
@@ -222,7 +224,7 @@ const HeroSection: React.FC = () => {
                   <MapPin className="w-5 h-5 text-blue-600 animate-bounce" />
                   <span className="text-sm font-bold text-blue-700 tracking-wide uppercase">Study Abroad</span>
                 </div>
-                <div className="text-3xl animate-bounce">🇩🇪</div>
+                <img src="https://flagcdn.com/w80/de.png" alt="DE Flag"  className="w-10 h-6 mt-3 animate-bounce rounded-sm shadow"/>
               </div>
 
               <div className="space-y-4">
@@ -253,11 +255,13 @@ const HeroSection: React.FC = () => {
               {/* Action Buttons */}
               <div className="flex flex-col sm:flex-row gap-4">
                 <button className="group relative overflow-hidden bg-gradient-to-r from-blue-600 to-green-700 hover:from-blue-700 hover:to-green-800 text-white px-8 py-4 rounded-2xl font-bold text-lg transition-all duration-300 transform hover:scale-105 hover:shadow-xl shadow-lg">
+                  <Link to="/contact" className="e">
                   <span className="relative z-10 flex items-center justify-center space-x-2">
-                    <span>Explore Programs</span>
+                    <span>Start Your Journey</span>
                     <Sparkles className="w-5 h-5" />
                   </span>
                   <div className="absolute inset-0 bg-white/20 transform -skew-x-12 -translate-x-full group-hover:translate-x-full transition-transform duration-700"></div>
+                  </Link>
                 </button>
                 <button className="border-2 border-gray-300 hover:border-blue-500 text-gray-800 hover:text-blue-600 px-8 py-4 rounded-2xl font-bold text-lg transition-all duration-300 hover:bg-blue-50 hover:shadow-lg transform hover:scale-105 dark:text-white dark:hover:text-blue-400 dark:hover:bg-gray-800">
                   Get Free Consultation
