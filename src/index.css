@@ -1,4 +1,4 @@
-@import "./components/circulargallery.css";
+@import "./components/components/CircularGallery.css";
 
 @tailwind base;
 @tailwind components;
