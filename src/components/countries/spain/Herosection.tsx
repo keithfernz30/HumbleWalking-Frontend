@@ -101,36 +101,32 @@ const HeroSection: React.FC = () => {
       label: "Population",
       value: "47.8M",
       detail: "Vibrant & welcoming",
-      color: "from-orange-600 to-red-600",
-      bgColor: "bg-orange-50",
-      textColor: "text-orange-700",
+      color: "from-orange-800 to-red-800",
+      bgColor: "bg-white dark:bg-gray-800",
     },
     {
       icon: <GraduationCap className="w-6 h-6" />,
       label: "Universities",
       value: "76",
       detail: "50 public, 26 private",
-      color: "from-amber-600 to-orange-600",
-      bgColor: "bg-amber-50",
-      textColor: "text-amber-700",
+      color: "from-amber-800 to-orange-800",
+      bgColor: "bg-white dark:bg-gray-800",
     },
     {
       icon: <Euro className="w-6 h-6" />,
       label: "Study Cost",
       value: "€1,200",
       detail: "Annual tuition (Bachelor's)",
-      color: "from-yellow-600 to-amber-600",
-      bgColor: "bg-yellow-50",
-      textColor: "text-yellow-700",
+      color: "from-yellow-800 to-amber-800",
+      bgColor: "bg-white dark:bg-gray-800",
     },
     {
       icon: <Building2 className="w-6 h-6" />,
       label: "Visa Success",
       value: "84.5%",
       detail: "High approval rate",
-      color: "from-red-600 to-orange-600",
-      bgColor: "bg-red-50",
-      textColor: "text-red-700",
+      color: "from-red-800 to-orange-800",
+      bgColor: "bg-white dark:bg-gray-800",
     },
   ]
 
@@ -191,12 +187,12 @@ const HeroSection: React.FC = () => {
   }
 
   return (
-    <div className="relative  bg-white overflow-hidden">
+    <div className="relative bg-white dark:bg-gray-900 overflow-hidden">
       {/* Decorative Background Elements */}
       <div className="absolute inset-0">
-        <div className="absolute top-20 left-10 w-72 h-72 bg-orange-100/60 rounded-full blur-3xl animate-pulse"></div>
-        <div className="absolute bottom-32 right-16 w-96 h-96 bg-amber-100/40 rounded-full blur-3xl animate-pulse delay-1000"></div>
-        <div className="absolute top-1/2 left-1/3 w-64 h-64 bg-red-100/30 rounded-full blur-3xl animate-pulse delay-500"></div>
+        <div className="absolute top-20 left-10 w-72 h-72 bg-orange-100/60 dark:bg-orange-900/40 rounded-full blur-3xl animate-pulse"></div>
+        <div className="absolute bottom-32 right-16 w-96 h-96 bg-yellow-100/40 dark:bg-yellow-900/40 rounded-full blur-3xl animate-pulse delay-1000"></div>
+        <div className="absolute top-1/2 left-1/3 w-64 h-64 bg-red-100/30 dark:bg-red-900/30 rounded-full blur-3xl animate-pulse delay-500"></div>
       </div>
 
       {/* Spain Flag Accent */}
@@ -222,7 +218,7 @@ const HeroSection: React.FC = () => {
                     Spain
                   </span>
                 </h1>
-                <p className="text-2xl lg:text-3xl font-bold text-gray-800 leading-tight">
+                <p className="text-2xl lg:text-3xl font-bold text-white leading-tight">
                   Where Passion Meets
                   <span className="text-transparent bg-gradient-to-r from-orange-600 to-red-600 bg-clip-text">
                     {" "}
@@ -234,9 +230,9 @@ const HeroSection: React.FC = () => {
 
             {/* Description */}
             <div className="space-y-6">
-              <p className="text-lg text-gray-700 leading-relaxed font-medium">
+              <p className="text-lg text-white leading-relaxed font-medium">
                 Discover Spain's vibrant academic landscape with{" "}
-                <span className="font-bold text-orange-600">76 world-class universities</span> offering affordable,
+                <span className="font-bold text-orange-300">76 world-class universities</span> offering affordable,
                 high-quality education. Experience the perfect blend of academic excellence, rich cultural heritage, and
                 Mediterranean lifestyle in Europe's most passionate country.
               </p>
@@ -382,9 +378,9 @@ const HeroSection: React.FC = () => {
                     </div>
                   </div>
                   <div className="space-y-1">
-                    <p className={`text-sm font-bold ${stat.textColor}`}>{stat.label}</p>
-                    <p className="text-2xl lg:text-3xl font-black text-gray-900">{stat.value}</p>
-                    <p className="text-xs text-gray-600 font-medium">{stat.detail}</p>
+                    <p className="text-sm font-bold text-gray-900 dark:text-white">{stat.label}</p>
+                    <p className="text-2xl lg:text-3xl font-black text-gray-900 dark:text-white">{stat.value}</p>
+                    <p className="text-xs text-gray-600 dark:text-gray-300 font-medium">{stat.detail}</p>
                   </div>
                 </div>
               ))}

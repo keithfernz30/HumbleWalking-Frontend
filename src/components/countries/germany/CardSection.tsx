@@ -502,11 +502,11 @@ const GermanyStudyGuide = () => {
   ]
 
   return (
-    <div className="min-h-screen bg-gray-900 p-4 font-sans">
-      <div className="max-w-7xl mx-auto bg-gray-800 rounded-3xl shadow-xl overflow-hidden">
-        <header className="bg-gradient-to-r from-blue-600 to-purple-700 p-6 text-white text-center">
-          <h1 className="text-3xl font-extrabold mb-2">🇩🇪 Germany Study Guide</h1>
-          <p className="text-blue-100 text-lg">Your comprehensive resource for studying in Germany</p>
+    <div className="min-h-screen bg-gray-900 dark:bg-gray-950 p-4 font-sans">
+      <div className="max-w-7xl mx-auto bg-gray-800 dark:bg-gray-900 rounded-3xl shadow-xl overflow-hidden">
+        <header className="bg-gradient-to-r from-blue-600 to-purple-700 p-6 text-white dark:text-gray-200 text-center">
+          <h1 className="text-3xl font-extrabold mb-2 text-gray-900 dark:text-white">🇩🇪 Germany Study Guide</h1>
+          <p className="text-blue-100 dark:text-blue-200 text-lg">Your comprehensive resource for studying in Germany</p>
         </header>
 
         <div className="flex flex-col lg:flex-row">

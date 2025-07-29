@@ -11,7 +11,6 @@ import {
   Languages,
   Bus,
   GraduationCap,
-  MapPin,
   Users,
   Building2,
   CheckCircle,
@@ -765,33 +764,32 @@ const CanadaStudyGuide = () => {
   ]
 
   return (
-    <div className="container mx-auto px-4 py-8 sm:py-12">
-      <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-center text-gray-900 mb-8 sm:mb-12 leading-tight">
+    <div className="container mx-auto px-4 py-8 sm:py-12 bg-white dark:bg-gray-900">
+      <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-center text-gray-900 dark:text-white mb-8 sm:mb-12 leading-tight">
         Your Comprehensive <span className="text-red-600">Canada</span> Study Guide
       </h1>
 
       <div className="flex flex-col lg:flex-row gap-6 lg:gap-10">
         {/* Sidebar Navigation */}
-        <nav className="w-full lg:w-1/4 bg-white rounded-3xl shadow-xl p-4 sm:p-6 h-fit lg:sticky lg:top-6">
-          <ul className="space-y-2 sm:space-y-4">
+        <div className="bg-gray-50 dark:bg-gray-900 rounded-lg p-4 sticky top-6">
+          <h3 className="font-semibold text-gray-800 dark:text-white mb-4">Quick Navigation</h3>
+          <nav className="space-y-2">
             {sections.map((section) => (
-              <li key={section.id}>
-                <button
-                  onClick={() => setActiveSection(section.id)}
-                  className={`flex items-center space-x-2 sm:space-x-3 p-3 sm:p-4 rounded-xl w-full text-left transition-all duration-300
-                    ${
-                      activeSection === section.id
-                        ? "bg-red-100 text-red-700 font-bold shadow-md"
-                        : "text-gray-700 hover:bg-gray-50 hover:text-gray-900"
-                    }`}
-                >
-                  <div className="flex-shrink-0">{section.icon}</div>
-                  <span className="text-sm sm:text-base">{section.title}</span>
-                </button>
-              </li>
+              <button
+                key={section.id}
+                onClick={() => setActiveSection(section.id)}
+                className={`w-full flex items-center space-x-3 px-3 py-2 rounded-lg text-left transition-colors ${
+                  activeSection === section.id
+                    ? "bg-blue-600 text-white dark:bg-blue-500"
+                    : "text-gray-800 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-800"
+                }`}
+              >
+                {section.icon}
+                <span className="text-sm font-medium">{section.title}</span>
+              </button>
             ))}
-          </ul>
-        </nav>
+          </nav>
+        </div>
 
         {/* Main Content Area */}
         <main className="w-full lg:w-3/4 bg-white rounded-3xl shadow-xl p-4 sm:p-6 lg:p-8">

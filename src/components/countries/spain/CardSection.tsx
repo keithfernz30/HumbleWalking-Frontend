@@ -1140,39 +1140,37 @@ const SpainStudyGuide = () => {
   ]
 
   return (
-    <div className="max-w-7xl mx-auto p-6 bg-gray-50 min-h-screen">
+    <div className="max-w-7xl mx-auto p-6 bg-gray-50 dark:bg-gray-900 min-h-screen">
       <div className="text-center mb-12">
         <div className="flex items-center justify-center space-x-3 mb-4">
           <span className="text-4xl">🇪🇸</span>
-          <h1 className="text-4xl font-bold text-gray-800">Complete Guide to Studying in Spain</h1>
+          <h1 className="text-4xl font-bold text-gray-900 dark:text-white">Complete Guide to Studying in Spain</h1>
         </div>
-        <p className="text-gray-600 text-lg max-w-3xl mx-auto">
+        <p className="text-gray-600 dark:text-gray-300 text-lg max-w-3xl mx-auto">
           Everything you need to know about economics, education, visas, accommodation, and living in Spain
         </p>
       </div>
 
       <div className="grid lg:grid-cols-4 gap-8">
         {/* Navigation Sidebar */}
-        <div className="lg:col-span-1">
-          <div className="bg-white rounded-2xl p-6 shadow-lg sticky top-6">
-            <h3 className="font-bold text-gray-800 mb-6 text-lg">Quick Navigation</h3>
-            <nav className="space-y-3">
-              {sections.map((section) => (
-                <button
-                  key={section.id}
-                  onClick={() => setActiveSection(section.id)}
-                  className={`w-full flex items-center space-x-3 px-4 py-3 rounded-xl text-left transition-all duration-300 ${
-                    activeSection === section.id
-                      ? "bg-gradient-to-r from-orange-500 to-red-600 text-white shadow-lg transform scale-105"
-                      : "text-gray-700 hover:bg-orange-50 hover:text-orange-600"
-                  }`}
-                >
-                  <div className={activeSection === section.id ? "text-white" : "text-orange-500"}>{section.icon}</div>
-                  <span className="font-medium">{section.title}</span>
-                </button>
-              ))}
-            </nav>
-          </div>
+        <div className="bg-gray-50 dark:bg-gray-900 rounded-lg p-4 sticky top-6">
+          <h3 className="font-semibold text-gray-800 dark:text-white mb-4">Quick Navigation</h3>
+          <nav className="space-y-2">
+            {sections.map((section) => (
+              <button
+                key={section.id}
+                onClick={() => setActiveSection(section.id)}
+                className={`w-full flex items-center space-x-3 px-3 py-2 rounded-lg text-left transition-colors ${
+                  activeSection === section.id
+                    ? "bg-blue-600 text-white dark:bg-blue-500"
+                    : "text-gray-800 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-800"
+                }`}
+              >
+                {section.icon}
+                <span className="text-sm font-medium">{section.title}</span>
+              </button>
+            ))}
+          </nav>
         </div>
 
         {/* Main Content */}
@@ -1212,9 +1210,9 @@ const SpainStudyGuide = () => {
       </div>
 
       {/* Important Note */}
-      <div className="mt-8 bg-orange-50 rounded-2xl p-6 border-l-4 border-orange-400">
-        <h4 className="font-bold text-orange-800 mb-2">Important Note</h4>
-        <p className="text-orange-700">
+      <div className="mt-8 bg-gray-50 dark:bg-gray-800 rounded-2xl p-6">
+        <h4 className="font-bold text-gray-800 dark:text-white mb-2">Important Note</h4>
+        <p className="text-gray-600 dark:text-gray-300">
           Always verify requirements with official university websites and Spanish government sources, as policies and
           requirements can change. This guide provides general information based on current data.
         </p>

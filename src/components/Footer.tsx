@@ -191,7 +191,7 @@ const Footer = () => {
               </div>
               <div className="mt-4">
                 <Link
-                  to="/tools"
+                  to="/#study-destinations-globe"
                   className="text-blue-400 hover:text-blue-300 text-sm font-medium transition-colors duration-300"
                 >
                   View All Destinations →
