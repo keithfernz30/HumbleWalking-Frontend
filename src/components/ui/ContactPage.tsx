@@ -1,4 +1,4 @@
-import React from "react";
+import React from 'react';
 import "./ContactPage.css";
 import "@fortawesome/fontawesome-free/css/all.min.css";
 

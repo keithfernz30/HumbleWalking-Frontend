@@ -12,6 +12,7 @@ import Tools from "./pages/Tools";
 import Careers from "./pages/Careers";
 import SuccessStories from "./pages/SuccessStories";
 import NotFound from "./pages/NotFound";
+import ScrollToTop from "./components/ScrollToTop";
 // Country Pages
 import FrancePage from "./pages/FrancePage";
 import JapanPage from "./pages/JapanPage";
@@ -40,6 +41,7 @@ const App = () => (
     <TooltipProvider>
       <Sonner />
       <BrowserRouter>
+        <ScrollToTop />
         <Routes>
           {/* Core Pages */}
           <Route path="/" element={<Index />} />

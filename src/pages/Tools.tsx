@@ -9,6 +9,8 @@ import Quiz from "../components/Quiz";
 import { useState } from "react";
 import OwlScrollIndicator from "../components/OwlScrollIndicator";
 import { useRef} from "react";
+import { Link } from "react-router-dom";
+
 import {
   Calculator,
   HelpCircle,
@@ -432,10 +434,12 @@ const Tools = () => {
               variants={fadeInUp}
             >
               <button className="group relative overflow-hidden bg-white text-blue-600 px-8 py-4 rounded-full font-semibold shadow-lg transition-all duration-300 hover:shadow-xl hover:scale-105">
+                <Link to="/contact" className="z">
                 <span className="relative z-10 flex items-center justify-center">
                   Book Free Consultation
                   <ArrowRight className="ml-2 w-5 h-5 transition-transform group-hover:translate-x-1" />
                 </span>
+                </Link>
               </button>
               <button className="group border-2 border-white text-white px-8 py-4 rounded-full font-semibold transition-all duration-300 hover:bg-white hover:text-blue-600">
                 Explore Services

@@ -1,4 +1,6 @@
 import React, { useState, useEffect } from "react";
+import { Link } from "react-router-dom";
+
 import {
   ChevronLeft,
   ChevronRight,
@@ -204,7 +206,7 @@ const NewZealandHeroSection: React.FC = () => {
                     Study Abroad
                   </span>
                 </div>
-                <div className="text-3xl animate-bounce">🇳🇿</div>
+                <img src="https://flagcdn.com/w80/nz.png" alt="nz Flag"  className="w-10 h-6 mt-3 animate-bounce rounded-sm shadow"/>
               </div>
 
               <div className="space-y-4">
@@ -236,11 +238,13 @@ const NewZealandHeroSection: React.FC = () => {
 
               <div className="flex flex-col sm:flex-row gap-4">
                 <button className="group relative overflow-hidden bg-gradient-to-r from-teal-600 to-blue-700 hover:from-teal-700 hover:to-blue-800 text-white px-8 py-4 rounded-2xl font-bold text-lg transition-all duration-300 transform hover:scale-105 hover:shadow-xl shadow-lg">
+                  <Link to="/contact" className="k">
                   <span className="relative z-10 flex items-center justify-center space-x-2">
                     <span>Start Your Journey</span>
                     <Sparkles className="w-5 h-5" />
                   </span>
                   <div className="absolute inset-0 bg-white/20 transform -skew-x-12 -translate-x-full group-hover:translate-x-full transition-transform duration-700"></div>
+                  </Link>
                 </button>
                 <button className="border-2 border-gray-300 dark:border-gray-700 hover:border-teal-500 text-gray-800 dark:text-gray-200 hover:text-teal-600 dark:hover:text-teal-400 px-8 py-4 rounded-2xl font-bold text-lg transition-all duration-300 hover:bg-teal-50 dark:hover:bg-gray-800 hover:shadow-lg transform hover:scale-105">
                   Download Brochure
