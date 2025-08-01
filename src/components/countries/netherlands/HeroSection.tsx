@@ -409,7 +409,9 @@ const HeroSection: React.FC = () => {
                     country starts here.
                   </p>
                   <button className="bg-white text-orange-700 px-6 py-2 rounded-xl font-bold text-sm hover:bg-gray-100 transition-colors duration-300">
-                    Get Started Today
+                    <Link to="/contact">
+                      Get Started Today
+                    </Link>
                   </button>
                 </div>
               </div>

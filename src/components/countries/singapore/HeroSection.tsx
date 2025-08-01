@@ -82,6 +82,7 @@ const HeroSection: React.FC = () => {
       detail: "Multicultural & globally connected",
       color: "from-blue-600 to-blue-800",
       bgColor: "bg-white dark:bg-gray-800",
+      textColor: "text-gray-900 dark:text-white",
     },
     {
       icon: <GraduationCap className="w-6 h-6" />,
@@ -90,6 +91,7 @@ const HeroSection: React.FC = () => {
       detail: "World-class public & private institutions",
       color: "from-indigo-600 to-purple-600",
       bgColor: "bg-white dark:bg-gray-800",
+      textColor: "text-gray-900 dark:text-white",
     },
     {
       icon: <Heart className="w-6 h-6" />,
@@ -98,6 +100,7 @@ const HeroSection: React.FC = () => {
       detail: "Advanced & globally accredited",
       color: "from-red-500 to-pink-600",
       bgColor: "bg-white dark:bg-gray-800",
+      textColor: "text-gray-900 dark:text-white",
     },
     {
       icon: <Building2 className="w-6 h-6" />,
@@ -106,6 +109,7 @@ const HeroSection: React.FC = () => {
       detail: "Annual tuition (Bachelor's)",
       color: "from-emerald-600 to-teal-600",
       bgColor: "bg-white dark:bg-gray-800",
+      textColor: "text-gray-900 dark:text-white",
     },
   ];
 
@@ -195,7 +199,7 @@ const HeroSection: React.FC = () => {
 
               <div className="space-y-4">
                 <h1 className="text-5xl sm:text-6xl lg:text-7xl font-black leading-tight text-gray-900 dark:text-white">
-                  <span className="bg-gradient-to-r from-red-600 via-white to-blue-600 bg-clip-text text-transparent">Singapore</span>
+                  <span className="bg-gradient-to-r from-red-600 to-blue-600 bg-clip-text text-transparent">Singapore</span>
                 </h1>
                 <p className="text-2xl lg:text-3xl font-bold text-gray-800 dark:text-white leading-tight">
                   Where Opportunity Meets
@@ -221,7 +225,7 @@ const HeroSection: React.FC = () => {
                   <div className="absolute inset-0 bg-white/20 transform -skew-x-12 -translate-x-full group-hover:translate-x-full transition-transform duration-700"></div>
                   </Link>
                 </button>
-                <button className="border-2 border-gray-300 hover:border-blue-500 text-gray-800 hover:text-blue-600 px-8 py-4 rounded-2xl font-bold text-lg transition-all duration-300 hover:bg-blue-50 hover:shadow-lg transform hover:scale-105">
+                <button className="border-2 border-gray-300 hover:border-blue-500 text-white-800 hover:text-blue-600 px-8 py-4 rounded-2xl font-bold text-lg transition-all duration-300 hover:bg-blue-50 hover:shadow-lg transform hover:scale-105">
                   Download Brochure
                 </button>
               </div>
@@ -232,14 +236,14 @@ const HeroSection: React.FC = () => {
               {features.map((feature, index) => (
                 <div
                   key={index}
-                  className="group flex items-center space-x-4 bg-white border border-gray-200 hover:border-blue-300 rounded-2xl p-4 hover:shadow-lg transition-all duration-300 transform hover:scale-105"
+                  className="group flex items-center space-x-4 dark:bg-gray-800 bg-white border border-gray-200 hover:border-blue-300 rounded-2xl p-4 hover:shadow-lg transition-all duration-300 transform hover:scale-105"
                 >
                   <div
-                    className={`p-3 bg-gradient-to-br from-blue-50 to-indigo-50 rounded-xl ${feature.color} group-hover:scale-110 transition-transform duration-300`}
+                    className={`p-3 bg-gradient-to-br from-blue-50 to-indigo-50 dark:from-blue-900/20 to-indigo-50 dark:to-indigo-900/20 rounded-xl ${feature.color} group-hover:scale-110 transition-transform duration-300`}
                   >
                     {feature.icon}
                   </div>
-                  <span className="text-sm font-semibold text-gray-700 group-hover:text-gray-900">
+                  <span className="text-sm font-semibold text-gray-700 group-hover:text-gray-900 dark:text-gray-300 group-hover:dark:text-white">
                     {feature.text}
                   </span>
                 </div>
@@ -393,7 +397,9 @@ const HeroSection: React.FC = () => {
                     here.
                   </p>
                   <button className="bg-white text-blue-700 px-6 py-2 rounded-xl font-bold text-sm hover:bg-gray-100 transition-colors duration-300">
+                  <Link to="/contact" className="e">
                     Get Started Today
+                  </Link>
                   </button>
                 </div>
               </div>

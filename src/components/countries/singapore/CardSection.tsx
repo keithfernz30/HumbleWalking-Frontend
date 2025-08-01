@@ -23,8 +23,8 @@ const SingaporeStudyGuide = () => {
       icon: <Globe className="w-5 h-5" />,
       content: (
         <div className="space-y-6">
-          <div className="bg-gray-50 p-4 rounded-lg">
-            <h4 className="font-semibold text-gray-800 mb-3">
+          <div className="bg-gray-50 p-4 dark:bg-gray-800 rounded-lg border border-white">
+            <h4 className="font-semibold text-gray-800 mb-3 dark:text-white mb-3">
               IELTS Requirements
             </h4>
             <div className="space-y-2">
@@ -45,8 +45,8 @@ const SingaporeStudyGuide = () => {
             </div>
           </div>
 
-          <div className="bg-gray-50 p-4 rounded-lg">
-            <h4 className="font-semibold text-gray-800 mb-3">
+          <div className="bg-gray-50 p-4 dark:bg-gray-800 rounded-lg border border-white">
+            <h4 className="font-semibold text-gray-800 mb-3 dark:text-white">
               TOEFL Requirements
             </h4>
             <div className="space-y-2">
@@ -85,8 +85,8 @@ const SingaporeStudyGuide = () => {
       content: (
         <div className="space-y-6">
           <div className="grid md:grid-cols-2 gap-4">
-            <div className="bg-gray-50 p-4 rounded-lg">
-              <h4 className="font-semibold text-gray-800 mb-3">
+            <div className="bg-gray-50 p-4 rounded-lg border border-white dark:bg-gray-800">
+              <h4 className="font-semibold text-gray-800 mb-3 dark:text-white">
                 Student’s Pass (STP),
               </h4>
               <ul className="space-y-2 text-sm">
@@ -106,8 +106,8 @@ const SingaporeStudyGuide = () => {
               </ul>
             </div>
 
-            <div className="bg-gray-50 p-4 rounded-lg">
-              <h4 className="font-semibold text-gray-800 mb-3">
+            <div className="bg-gray-50 p-4 rounded-lg border border-white dark:bg-gray-800">
+              <h4 className="font-semibold text-gray-800 mb-3 dark:text-white">
                 Short-Term Visit Pass (STVP)
               </h4>
               <ul className="space-y-2 text-sm">
@@ -165,10 +165,10 @@ const SingaporeStudyGuide = () => {
                      1
                    </div>
                    <div>
-                     <h5 className="font-semibold text-gray-800">
+                     <h5 className="font-semibold text-gray-800 dark:text-white">
                        Part-time work (during studies)
                      </h5>
-                     <p className="text-gray-600 text-sm">
+                     <p className="text-gray-600 text-sm dark:text-gray-300">
                        Allowed for 16 hours/week (Student Pass holders).
                        Jobs in retail, F&B, or tutoring pay ₹550–₹1,650/hour (SGD 10–30).
                      </p>
@@ -180,10 +180,10 @@ const SingaporeStudyGuide = () => {
                      2
                    </div>
                    <div>
-                     <h5 className="font-semibold text-gray-800">
+                     <h5 className="font-semibold text-gray-800 dark:text-white">
                        Post-graduation jobs
                      </h5>
-                     <p className="text-gray-600 text-sm">
+                     <p className="text-gray-600 text-sm dark:text-gray-300">
                        Minimum salary for Employment Pass (EP): ₹2.75L/month(SGD 5,000). 
                        Top sectors: Finance, IT, Engineering, Healthcare (high demand).
                      </p>
@@ -199,13 +199,13 @@ const SingaporeStudyGuide = () => {
   icon: <GraduationCap className="w-5 h-5" />,
   content: (
     <div className="space-y-6">
-      <div className="bg-gray-50 p-4 rounded-lg">
-        <h4 className="font-semibold text-gray-800 mb-3">
+      <div className="bg-gray-50 p-4 rounded-lg dark:bg-gray-800 border border-white">
+        <h4 className="font-semibold text-gray-800 mb-3 dark:text-white">
           General Eligibility Criteria
         </h4>
 
         {/* Undergraduate Section */}
-        <div className="border-l-4 border-yellow-500 pl-4">
+        <div className="border-l-4 border-yellow-500 pl-4 bg-yellow-50 rounded-lg p-4">
           <h5 className="text-yellow-800 font-medium mb-1">Undergraduate (UG):</h5>
           <ul className="list-disc pl-5 text-sm text-yellow-700 space-y-1">
             <li>High school diploma with strong grades (e.g., 90%+ in CBSE/ISC)</li>
@@ -215,7 +215,7 @@ const SingaporeStudyGuide = () => {
         </div>
 
         {/* Graduate Section */}
-        <div className="border-l-4 border-green-500 pl-4 mt-4">
+        <div className="border-l-4 border-green-500 pl-4 mt-4 bg-green-50 rounded-lg p-4">
           <h5 className="text-green-800 font-medium mb-1">Graduate (PG):</h5>
           <ul className="list-disc pl-5 text-sm text-green-700 space-y-1">
             <li>Bachelor’s degree (7.5+ CGPA in India)</li>
@@ -292,8 +292,8 @@ const SingaporeStudyGuide = () => {
       <div className="grid lg:grid-cols-4 gap-6">
         {/* Navigation Sidebar */}
         <div className="lg:col-span-1">
-          <div className="bg-gray-50 rounded-lg p-4 sticky top-6">
-            <h3 className="font-semibold text-gray-800 mb-4">
+          <div className="bg-gray-50 dark:bg-gray-800 rounded-lg p-4 sticky top-6">
+            <h3 className="font-semibold text-gray-800 mb-4 dark:text-white">
               Quick Navigation
             </h3>
             <nav className="space-y-2">
@@ -304,7 +304,7 @@ const SingaporeStudyGuide = () => {
                   className={`w-full flex items-center space-x-3 px-3 py-2 rounded-lg text-left transition-colors ${
                     activeSection === section.id
                       ? "bg-blue-500 text-white"
-                      : "text-gray-700 hover:bg-gray-200"
+                      : "text-gray-700 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-700"
                   }`}
                 >
                   {section.icon}

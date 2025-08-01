@@ -229,7 +229,7 @@ const HeroSection: React.FC = () => {
 
               <div className="space-y-4">
                 <h1 className="text-5xl sm:text-6xl lg:text-7xl font-black leading-tight">
-                  <span className="bg-gradient-to-r from-black via-red-600 to-yellow-500 bg-clip-text text-transparent">
+                  <span className="bg-gradient-to-r from-red-700 via-yellow-600 to-red-600 bg-clip-text text-transparent">
                     Germany
                   </span>
                 </h1>
@@ -427,7 +427,9 @@ const HeroSection: React.FC = () => {
                     path to a successful career.
                   </p>
                   <button className="bg-white text-blue-700 px-6 py-2 rounded-xl font-bold text-sm hover:bg-gray-100 transition-colors duration-300">
+                    <Link to="/contact">
                     Apply Now
+                    </Link>
                   </button>
                 </div>
               </div>

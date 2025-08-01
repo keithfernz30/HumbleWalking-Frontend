@@ -191,7 +191,7 @@ const HeroSection: React.FC = () => {
 
               <div className="space-y-4">
                 <h1 className="text-5xl sm:text-6xl lg:text-7xl font-black leading-tight text-gray-900 dark:text-white">
-                  <span className="bg-gradient-to-r from-green-600 via-white to-red-600 bg-clip-text text-transparent">
+                  <span className="bg-gradient-to-r from-green-600 to-red-600 bg-clip-text text-transparent">
                     Italy
                   </span>
                 </h1>
@@ -221,7 +221,7 @@ const HeroSection: React.FC = () => {
                   <div className="absolute inset-0 bg-white/20 transform -skew-x-12 -translate-x-full group-hover:translate-x-full transition-transform duration-700"></div>
                   </Link>
                 </button>
-                <button className="border-2 border-gray-300 hover:border-green-500 text-gray-800 hover:text-green-600 px-8 py-4 rounded-2xl font-bold text-lg transition-all duration-300 hover:bg-green-50 hover:shadow-lg transform hover:scale-105">
+                <button className="border-2 border-gray-300 hover:border-green-500 text-white-800 hover:text-green-600 px-8 py-4 rounded-2xl font-bold text-lg transition-all duration-300 hover:bg-green-50 hover:shadow-lg transform hover:scale-105">
                   Download Brochure
                 </button>
               </div>
@@ -232,14 +232,14 @@ const HeroSection: React.FC = () => {
               {features.map((feature, index) => (
                 <div
                   key={index}
-                  className="group flex items-center space-x-4 bg-white border border-gray-200 hover:border-green-300 rounded-2xl p-4 hover:shadow-lg transition-all duration-300 transform hover:scale-105"
+                  className="group flex items-center space-x-4 dark:bg-gray-800 bg-white border border-gray-200 hover:border-green-300 rounded-2xl p-4 hover:shadow-lg transition-all duration-300 transform hover:scale-105"
                 >
                   <div
-                    className={`p-3 bg-gradient-to-br from-green-50 to-red-50 rounded-xl ${feature.color} group-hover:scale-110 transition-transform duration-300`}
+                    className={`p-3 bg-gradient-to-br from-green-50 to-red-50 dark:from-blue-900/20 rounded-xl ${feature.color} group-hover:scale-110 transition-transform duration-300`}
                   >
                     {feature.icon}
                   </div>
-                  <span className="text-sm font-semibold text-gray-700 group-hover:text-gray-900">
+                  <span className="text-sm font-semibold text-gray-700 group-hover:text-gray-900 dark:text-gray-300 group-hover:dark:text-white transition-colors duration-300">
                     {feature.text}
                   </span>
                 </div>
@@ -361,7 +361,7 @@ const HeroSection: React.FC = () => {
                   className={`group ${stat.bgColor} border border-gray-800 hover:border-gray-700 rounded-2xl p-6 transition-all duration-500 transform hover:scale-105 hover:shadow-xl cursor-pointer`}
                 >
                   <div className="flex items-center space-x-3 mb-2">
-                    <span className={`rounded-full p-2 text-white`}>
+                    <span className={`rounded-full p-2 text-black dark:text-white ${stat.color}`}>
                       {stat.icon}
                     </span>
                     <span className="text-2xl font-black text-gray-900 dark:text-white">{stat.value}</span>
