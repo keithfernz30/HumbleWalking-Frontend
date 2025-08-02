@@ -2,6 +2,7 @@ import { Toaster as Sonner } from "./components/ui/sonner";
 import { TooltipProvider } from "./components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
+import LoadingWrapper from "./components/LoadingWrapper";
 
 // Core Pages
 import Index from "./pages/Index";
@@ -40,44 +41,46 @@ const App = () => (
   <QueryClientProvider client={queryClient}>
     <TooltipProvider>
       <Sonner />
-      <BrowserRouter>
-        <ScrollToTop />
-        <Routes>
-          {/* Core Pages */}
-          <Route path="/" element={<Index />} />
-          <Route path="/about" element={<About />} />
-          <Route path="/services" element={<Services />} />
-          <Route path="/contact" element={<ContactPage />} />
-          <Route path="/tools" element={<Tools />} />
-          <Route path="/careers" element={<Careers />} />
-          <Route path="/success-stories" element={<SuccessStories />} />
+      <LoadingWrapper>
+        <BrowserRouter>
+          <ScrollToTop />
+          <Routes>
+            {/* Core Pages */}
+            <Route path="/" element={<Index />} />
+            <Route path="/about" element={<About />} />
+            <Route path="/services" element={<Services />} />
+            <Route path="/contact" element={<ContactPage />} />
+            <Route path="/tools" element={<Tools />} />
+            <Route path="/careers" element={<Careers />} />
+            <Route path="/success-stories" element={<SuccessStories />} />
 
-          {/* Country Study Guide Pages */}
-          <Route path="/canada" element={<CanadaPage />} />
-          <Route path="/france" element={<FrancePage />} />
-          <Route path="/germany" element={<GermanyPage />} />
-          <Route path="/ireland" element={<IrelandPage />} />
-          <Route path="/italy" element={<ItalyPage />} />
-          <Route path="/japan" element={<JapanPage />} />
-          <Route path="/netherlands" element={<NetherlandsPage />} />
-          <Route path="/newzealand" element={<NewZealandPage />} />
-          <Route path="/south-korea" element={<SouthKoreaPage />} />
-          <Route path="/spain" element={<SpainPage />} />
-          <Route path="/sweden" element={<SwedenPage />} />
-          <Route path="/uk" element={<UKPage />} />
-          <Route path="/singapore" element={<SingaporePage />} />
-          <Route path="/australia" element={<AustraliaPage />} />
-          <Route path="/usa" element={<USA />} />
+            {/* Country Study Guide Pages */}
+            <Route path="/canada" element={<CanadaPage />} />
+            <Route path="/france" element={<FrancePage />} />
+            <Route path="/germany" element={<GermanyPage />} />
+            <Route path="/ireland" element={<IrelandPage />} />
+            <Route path="/italy" element={<ItalyPage />} />
+            <Route path="/japan" element={<JapanPage />} />
+            <Route path="/netherlands" element={<NetherlandsPage />} />
+            <Route path="/newzealand" element={<NewZealandPage />} />
+            <Route path="/south-korea" element={<SouthKoreaPage />} />
+            <Route path="/spain" element={<SpainPage />} />
+            <Route path="/sweden" element={<SwedenPage />} />
+            <Route path="/uk" element={<UKPage />} />
+            <Route path="/singapore" element={<SingaporePage />} />
+            <Route path="/australia" element={<AustraliaPage />} />
+            <Route path="/usa" element={<USA />} />
 
-          {/* Quiz App Routes */} 
-          <Route path="/home" element={<Home />} />
-          <Route path="/quiz" element={<Quiz />} />
-          <Route path="/startquiz" element={<StartQuiz />} />
+            {/* Quiz App Routes */} 
+            <Route path="/home" element={<Home />} />
+            <Route path="/quiz" element={<Quiz />} />
+            <Route path="/startquiz" element={<StartQuiz />} />
 
-          {/* Fallback 404 */}
-          <Route path="*" element={<NotFound />} />
-        </Routes>
-      </BrowserRouter>
+            {/* Fallback 404 */}
+            <Route path="*" element={<NotFound />} />
+          </Routes>
+        </BrowserRouter>
+      </LoadingWrapper>
     </TooltipProvider>
   </QueryClientProvider>
 );
