@@ -76,7 +76,7 @@ const CanadaStudyGuide = () => {
             <h4 className="font-semibold text-indigo-800 mb-4 text-lg">Income Distribution</h4>
             <div className="space-y-4">
               <div className="flex items-center justify-between p-4 bg-white rounded-lg">
-                <span className="font-medium">Gini Index</span>
+                <span className="font-medium text-gray-700">Gini Index</span>
                 <span className="font-bold text-indigo-600">33.3 (Moderate inequality)</span>
               </div>
               <div className="grid grid-cols-3 gap-4">
@@ -229,7 +229,7 @@ const CanadaStudyGuide = () => {
             <div className="bg-blue-50 p-6 rounded-lg border border-blue-200">
               <div className="flex items-center space-x-3 mb-4">
                 <div className="p-3 bg-blue-100 rounded-xl">
-                  <span className="text-2xl">🇬🇧</span>
+                  <span className="text-2xl dark:text-black">🇬🇧</span>
                 </div>
                 <h4 className="font-semibold text-blue-800 text-lg">English Programs</h4>
               </div>
@@ -238,12 +238,12 @@ const CanadaStudyGuide = () => {
                   <h5 className="font-bold text-blue-800 mb-2">IELTS Requirements</h5>
                   <div className="space-y-2">
                     <div className="flex justify-between">
-                      <span>Overall Score:</span>
-                      <span className="font-bold">6.5-7.0</span>
+                      <span className="text-gray-700">Overall Score:</span>
+                      <span className="font-bold text-gray-700">6.5-7.0</span>
                     </div>
                     <div className="flex justify-between">
-                      <span>Each Section:</span>
-                      <span className="font-bold">6.0+</span>
+                      <span className="text-gray-700">Each Section:</span>
+                      <span className="font-bold text-gray-700">6.0+</span>
                     </div>
                   </div>
                 </div>
@@ -251,12 +251,12 @@ const CanadaStudyGuide = () => {
                   <h5 className="font-bold text-cyan-800 mb-2">TOEFL Requirements</h5>
                   <div className="space-y-2">
                     <div className="flex justify-between">
-                      <span>iBT Score:</span>
-                      <span className="font-bold">80-100</span>
+                      <span className="text-gray-700">iBT Score:</span>
+                      <span className="font-bold text-gray-700">80-100</span>
                     </div>
                     <div className="flex justify-between">
-                      <span>Each Section:</span>
-                      <span className="font-bold">20+</span>
+                      <span className="text-gray-700">Each Section:</span>
+                      <span className="font-bold text-gray-700">20+</span>
                     </div>
                   </div>
                 </div>
@@ -266,22 +266,22 @@ const CanadaStudyGuide = () => {
             <div className="bg-red-50 p-6 rounded-lg border border-red-200">
               <div className="flex items-center space-x-3 mb-4">
                 <div className="p-3 bg-red-100 rounded-xl">
-                  <span className="text-2xl">🇫🇷</span>
+                  <span className="text-2xl dark:text-black">🇫🇷</span>
                 </div>
                 <h4 className="font-semibold text-red-800 text-lg">French Programs (Quebec)</h4>
               </div>
               <div className="space-y-4">
                 <div className="p-4 bg-white rounded-lg">
-                  <h5 className="font-bold text-red-800 mb-2">DELF/DALF Required</h5>
+                  <h5 className="font-bold text-red-800 mb-20">DELF/DALF Required</h5>
                   <p className="text-red-700 text-sm mb-3">Recognized French language proficiency tests</p>
                   <div className="space-y-2">
                     <div className="flex justify-between">
-                      <span>DELF:</span>
-                      <span className="font-bold">B2 Level</span>
+                      <span className="text-gray-700">DELF:</span>
+                      <span className="font-bold text-gray-700">B2 Level</span>
                     </div>
                     <div className="flex justify-between">
-                      <span>DALF:</span>
-                      <span className="font-bold">C1/C2 Level</span>
+                      <span className="text-gray-700">DALF:</span>
+                      <span className="font-bold text-gray-700">C1/C2 Level</span>
                     </div>
                   </div>
                 </div>
@@ -347,7 +347,7 @@ const CanadaStudyGuide = () => {
                   title: "GIC (Guaranteed Investment Certificate)",
                   description: "Purchase a GIC to prove financial capability ($20,635 CAD as of Jan 2024)",
                   duration: "1-2 weeks",
-                  color: "indigo",
+                  color: "red",
                 },
                 {
                   step: "3",
@@ -368,14 +368,14 @@ const CanadaStudyGuide = () => {
                   title: "Processing Period",
                   description: "Immigration, Refugees and Citizenship Canada (IRCC) reviews your application",
                   duration: "2-16 weeks (can vary greatly)",
-                  color: "teal",
+                  color: "orange",
                 },
                 {
                   step: "6",
                   title: "Decision & Passport Request",
                   description: "Receive decision; if approved, get passport request for visa stamping",
                   duration: "1-2 weeks",
-                  color: "pink",
+                  color: "red",
                 },
               ].map((item, index) => (
                 <div key={index} className="flex items-start space-x-4">
@@ -496,7 +496,7 @@ const CanadaStudyGuide = () => {
                     <h5 className="font-semibold text-green-700 mb-2">Pros:</h5>
                     <ul className="space-y-1">
                       {option.pros.map((pro, i) => (
-                        <li key={i} className="flex items-center space-x-2 text-sm">
+                        <li key={i} className="flex items-center space-x-2 text-sm text-black">
                           <CheckCircle className="w-3 h-3 text-green-500" />
                           <span>{pro}</span>
                         </li>
@@ -508,7 +508,7 @@ const CanadaStudyGuide = () => {
                     <h5 className="font-semibold text-red-700 mb-2">Cons:</h5>
                     <ul className="space-y-1">
                       {option.cons.map((con, i) => (
-                        <li key={i} className="flex items-center space-x-2 text-sm">
+                        <li key={i} className="flex items-center space-x-2 text-sm text-black">
                           <span className="w-3 h-3 bg-red-500 rounded-full"></span>
                           <span>{con}</span>
                         </li>
@@ -565,19 +565,19 @@ const CanadaStudyGuide = () => {
               </h4>
               <div className="space-y-4">
                 <div className="flex justify-between items-center p-4 bg-blue-50 rounded-lg">
-                  <span className="font-medium">Undergraduate Programs</span>
+                  <span className="font-medium dark:text-black">Undergraduate Programs</span>
                   <span className="font-bold text-blue-600">$15,000-40,000 CAD/year</span>
                 </div>
                 <div className="flex justify-between items-center p-4 bg-blue-50 rounded-lg">
-                  <span className="font-medium">Graduate Programs</span>
+                  <span className="font-medium dark:text-black">Graduate Programs</span>
                   <span className="font-bold text-blue-600">$10,000-30,000 CAD/year</span>
                 </div>
                 <div className="flex justify-between items-center p-4 bg-blue-50 rounded-lg">
-                  <span className="font-medium">Doctoral Programs</span>
+                  <span className="font-medium dark:text-black">Doctoral Programs</span>
                   <span className="font-bold text-blue-600">$7,000-20,000 CAD/year</span>
                 </div>
                 <div className="flex justify-between items-center p-4 bg-blue-50 rounded-lg">
-                  <span className="font-medium">Ancillary Fees (e.g., student services, gym)</span>
+                  <span className="font-medium dark:text-black">Ancillary Fees (e.g., student services, gym)</span>
                   <span className="font-bold text-blue-600">$500-2,000 CAD/year</span>
                 </div>
               </div>
@@ -590,19 +590,19 @@ const CanadaStudyGuide = () => {
               </h4>
               <div className="space-y-4">
                 <div className="flex justify-between items-center p-4 bg-purple-100 rounded-lg">
-                  <span className="font-medium">Diploma/Certificate Programs</span>
+                  <span className="font-medium dark:text-black">Diploma/Certificate Programs</span>
                   <span className="font-bold text-purple-600">$10,000-25,000 CAD/year</span>
                 </div>
                 <div className="flex justify-between items-center p-4 bg-purple-100 rounded-lg">
-                  <span className="font-medium">Private University Programs</span>
+                  <span className="font-medium dark:text-black">Private University Programs</span>
                   <span className="font-bold text-purple-600">$20,000-50,000+ CAD/year</span>
                 </div>
                 <div className="flex justify-between items-center p-4 bg-purple-100 rounded-lg">
-                  <span className="font-medium">MBA Programs</span>
+                  <span className="font-medium dark:text-black">MBA Programs</span>
                   <span className="font-bold text-purple-600">$30,000-100,000+ CAD/year</span>
                 </div>
                 <div className="flex justify-between items-center p-4 bg-purple-100 rounded-lg">
-                  <span className="font-medium">Application Fee</span>
+                  <span className="font-medium dark:text-black">Application Fee</span>
                   <span className="font-bold text-purple-600">$50-200 CAD</span>
                 </div>
               </div>

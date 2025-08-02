@@ -59,7 +59,7 @@ const sections = [
           <h4 style={{ color: ITALY_RED }} className="font-semibold mb-4 text-lg">Income Distribution</h4>
           <div className="space-y-4">
             <div className="flex items-center justify-between p-4 bg-white rounded-lg">
-              <span className="font-medium">Gini Index</span>
+              <span className="font-medium dark:text-black">Gini Index</span>
               <span style={{ color: ITALY_RED }} className="font-bold">33.4 (Moderate inequality)</span>
             </div>
             <div className="grid grid-cols-3 gap-4">
@@ -244,12 +244,12 @@ const sections = [
                 </p>
                 <div className="space-y-2">
                   <div className="flex justify-between">
-                    <span>Undergraduate:</span>
-                    <span className="font-bold">B2 Level</span>
+                    <span className="dark:text-black">Undergraduate:</span>
+                    <span className="font-bold dark:text-black">B2 Level</span>
                   </div>
                   <div className="flex justify-between">
-                    <span>Graduate:</span>
-                    <span className="font-bold">C1 Level</span>
+                    <span className="dark:text-black">Graduate:</span>
+                    <span className="font-bold dark:text-black">C1 Level</span>
                   </div>
                 </div>
               </div>
@@ -281,12 +281,12 @@ const sections = [
                 </h5>
                 <div className="space-y-2">
                   <div className="flex justify-between">
-                    <span>Overall Score:</span>
-                    <span className="font-bold">6.0-6.5</span>
+                    <span className="dark:text-black">Overall Score:</span>
+                    <span className="font-bold dark:text-black">6.0-6.5</span>
                   </div>
                   <div className="flex justify-between">
-                    <span>Each Section:</span>
-                    <span className="font-bold">5.5-6.0</span>
+                    <span className="dark:text-black">Each Section:</span>
+                    <span className="font-bold dark:text-black">5.5-6.0</span>
                   </div>
                 </div>
               </div>
@@ -296,12 +296,12 @@ const sections = [
                 </h5>
                 <div className="space-y-2">
                   <div className="flex justify-between">
-                    <span>iBT Score:</span>
-                    <span className="font-bold">80-90</span>
+                    <span className="dark:text-black">iBT Score:</span>
+                    <span className="font-bold dark:text-black">80-90</span>
                   </div>
                   <div className="flex justify-between">
-                    <span>Each Section:</span>
-                    <span className="font-bold">20+</span>
+                    <span className="dark:text-black">Each Section:</span>
+                    <span className="font-bold dark:text-black">20+</span>
                   </div>
                 </div>
               </div>
@@ -309,7 +309,7 @@ const sections = [
           </div>
         </div>
 
-        <div style={{ background: `linear-gradient(90deg, ${ITALY_GREEN} 0%, ${ITALY_WHITE} 50%, ${ITALY_RED} 100%)` }} className="rounded-2xl p-8">
+        <div style={{ background: `linear-gradient(90deg, ${ITALY_GREEN} 0%,  ${ITALY_RED} 100%)` }} className="rounded-2xl p-8">
           <h4 className="text-2xl font-bold mb-6 text-center text-white drop-shadow">
             Why Learn Italian?
           </h4>
@@ -378,7 +378,7 @@ const ItalyStudyGuide = () => {
   return (
     <div style={{ background: ITALY_WHITE }} className="max-w-6xl mx-auto py-8 px-4 bg-white dark:bg-gray-900">
       <h1 className="text-3xl font-bold mb-8 text-center" style={{ color: ITALY_GREEN }}>
-        <span className="text-gray-900 dark:text-white">Study in Italy: 2024 Guide</span>
+        <span className="text-gray-900 dark:text-black">Study in Italy: 2024 Guide</span>
       </h1>
       <div className="flex gap-8">
         {/* Sidebar Navigation */}

@@ -140,12 +140,12 @@ const HeroSection: React.FC = () => {
     {
       icon: <Award className="w-5 h-5" />,
       text: "High-quality, recognized education",
-      color: "text-red-600",
+      color: "text-red-600 dark:text-red-400",
     },
     {
       icon: <Globe className="w-5 h-5" />,
       text: "Multicultural & inclusive society",
-      color: "text-indigo-600",
+      color: "text-indigo-600 dark:text-indigo-400",
     },
     {
       icon: <Star className="w-5 h-5" />,
@@ -253,7 +253,7 @@ const HeroSection: React.FC = () => {
                     <div className="absolute inset-0 bg-white/20 transform -skew-x-12 -translate-x-full group-hover:translate-x-full transition-transform duration-700"></div>
                     </Link>
                   </button>
-                  <button className="border-2 border-gray-300 hover:border-red-500 text-gray-800 hover:text-red-600 px-6 sm:px-8 py-3 sm:py-4 rounded-2xl font-bold text-base sm:text-lg transition-all duration-300 hover:bg-red-50 hover:shadow-lg transform hover:scale-105">
+                  <button className="border-2 border-gray-300 hover:border-red-500 text-white-800 hover:text-red-600 px-6 sm:px-8 py-3 sm:py-4 rounded-2xl font-bold text-base sm:text-lg transition-all duration-300 hover:bg-red-50 hover:shadow-lg transform hover:scale-105">
                     Get Free Consultation
                   </button>
                 </div>
@@ -264,14 +264,14 @@ const HeroSection: React.FC = () => {
                 {features.map((feature, index) => (
                   <div
                     key={index}
-                    className="group flex items-center space-x-3 sm:space-x-4 bg-white border border-gray-200 hover:border-red-300 rounded-2xl p-3 sm:p-4 hover:shadow-lg transition-all duration-300 transform hover:scale-105"
+                    className="group flex items-center space-x-4 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 hover:border-blue-300 dark:hover:border-blue-500 rounded-2xl p-4 hover:shadow-lg transition-all duration-300 transform hover:scale-105"
                   >
                     <div
-                      className={`p-2 sm:p-3 bg-gradient-to-br from-red-50 to-white-50 rounded-xl ${feature.color} group-hover:scale-110 transition-transform duration-300`}
+                      className={`p-2 sm:p-3 bg-gradient-to-br from-red-50 to-white-50 dark:from-blue-900/20 to-indigo-50 dark:to-indigo-900/20 rounded-xl ${feature.color} group-hover:scale-110 transition-transform duration-300`}
                     >
                       {feature.icon}
                     </div>
-                    <span className="text-xs sm:text-sm font-semibold text-gray-700 dark:text-white group-hover:text-gray-900">
+                    <span className="text-sm font-semibold text-gray-700 dark:text-gray-300 group-hover:text-gray-900 dark:group-hover:text-white">
                       {feature.text}
                     </span>
                   </div>
@@ -387,7 +387,9 @@ const HeroSection: React.FC = () => {
                       path to a thriving career.
                     </p>
                     <button className="bg-white text-red-700 px-4 sm:px-6 py-2 rounded-xl font-bold text-xs sm:text-sm hover:bg-gray-100 transition-colors duration-300">
+                      <Link to="/contact">
                       Apply Now
+                      </Link>
                     </button>
                   </div>
                 </div>

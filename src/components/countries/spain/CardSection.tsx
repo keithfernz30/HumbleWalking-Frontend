@@ -79,7 +79,7 @@ const SpainStudyGuide = () => {
             <h4 className="font-semibold text-amber-800 mb-4 text-lg">Income Distribution</h4>
             <div className="space-y-4">
               <div className="flex items-center justify-between p-4 bg-white rounded-lg">
-                <span className="font-medium">Gini Index</span>
+                <span className="font-medium dark:text-black">Gini Index</span>
                 <span className="font-bold text-amber-600">33.9 (Moderate inequality)</span>
               </div>
               <div className="grid grid-cols-3 gap-4">
@@ -238,7 +238,7 @@ const SpainStudyGuide = () => {
             <div className="bg-orange-50 p-6 rounded-lg border border-orange-200">
               <div className="flex items-center space-x-3 mb-4">
                 <div className="p-3 bg-orange-100 rounded-xl">
-                  <span className="text-2xl">🇪🇸</span>
+                  <span className="text-2xl dark:text-black">🇪🇸</span>
                 </div>
                 <h4 className="font-semibold text-orange-800 text-lg">Spanish Programs</h4>
               </div>
@@ -248,12 +248,12 @@ const SpainStudyGuide = () => {
                   <p className="text-orange-700 text-sm mb-3">Diploma de Español como Lengua Extranjera</p>
                   <div className="space-y-2">
                     <div className="flex justify-between">
-                      <span>Undergraduate:</span>
-                      <span className="font-bold">B2 Level</span>
+                      <span className="dark:text-black">Undergraduate:</span>
+                      <span className="font-bold dark:text-black">B2 Level</span>
                     </div>
                     <div className="flex justify-between">
-                      <span>Graduate:</span>
-                      <span className="font-bold">C1-C2 Level</span>
+                      <span className="dark:text-black">Graduate:</span>
+                      <span className="font-bold dark:text-black">C1-C2 Level</span>
                     </div>
                   </div>
                 </div>
@@ -271,7 +271,7 @@ const SpainStudyGuide = () => {
             <div className="bg-blue-50 p-6 rounded-lg border border-blue-200">
               <div className="flex items-center space-x-3 mb-4">
                 <div className="p-3 bg-blue-100 rounded-xl">
-                  <span className="text-2xl">🇬🇧</span>
+                  <span className="text-2xl dark:text-black">🇬🇧</span>
                 </div>
                 <h4 className="font-semibold text-blue-800 text-lg">English Programs</h4>
               </div>
@@ -280,12 +280,12 @@ const SpainStudyGuide = () => {
                   <h5 className="font-bold text-blue-800 mb-2">IELTS Requirements</h5>
                   <div className="space-y-2">
                     <div className="flex justify-between">
-                      <span>Overall Score:</span>
-                      <span className="font-bold">6.0-6.5</span>
+                      <span className="dark:text-black">Overall Score:</span>
+                      <span className="font-bold dark:text-black">6.0-6.5</span>
                     </div>
                     <div className="flex justify-between">
-                      <span>Each Section:</span>
-                      <span className="font-bold">5.5-6.0</span>
+                      <span className="dark:text-black">Each Section:</span>
+                      <span className="font-bold dark:text-black">5.5-6.0</span>
                     </div>
                   </div>
                 </div>
@@ -293,12 +293,12 @@ const SpainStudyGuide = () => {
                   <h5 className="font-bold text-green-800 mb-2">TOEFL Requirements</h5>
                   <div className="space-y-2">
                     <div className="flex justify-between">
-                      <span>iBT Score:</span>
-                      <span className="font-bold">80-90</span>
+                      <span className="dark:text-black">iBT Score:</span>
+                      <span className="font-bold dark:text-black">80-90</span>
                     </div>
                     <div className="flex justify-between">
-                      <span>Each Section:</span>
-                      <span className="font-bold">20+</span>
+                      <span className="dark:text-black">Each Section:</span>
+                      <span className="font-bold dark:text-black">20+</span>
                     </div>
                   </div>
                 </div>
@@ -356,14 +356,14 @@ const SpainStudyGuide = () => {
                   title: "Application Submission",
                   description: "Submit your application at the Spanish consulate",
                   duration: "1 day",
-                  color: "amber",
+                  color: "orange",
                 },
                 {
                   step: "3",
                   title: "Processing Period",
                   description: "Immigration office reviews your application (maximum 30 days by law)",
                   duration: "15-30 days",
-                  color: "yellow",
+                  color: "orange",
                 },
                 {
                   step: "4",
@@ -490,7 +490,7 @@ const SpainStudyGuide = () => {
                     <h5 className="font-semibold text-green-700 mb-2">Pros:</h5>
                     <ul className="space-y-1">
                       {option.pros.map((pro, i) => (
-                        <li key={i} className="flex items-center space-x-2 text-sm">
+                        <li key={i} className="flex items-center space-x-2 text-sm text-black">
                           <CheckCircle className="w-3 h-3 text-green-500" />
                           <span>{pro}</span>
                         </li>
@@ -502,7 +502,7 @@ const SpainStudyGuide = () => {
                     <h5 className="font-semibold text-red-700 mb-2">Cons:</h5>
                     <ul className="space-y-1">
                       {option.cons.map((con, i) => (
-                        <li key={i} className="flex items-center space-x-2 text-sm">
+                        <li key={i} className="flex items-center space-x-2 text-sm text-black">
                           <span className="w-3 h-3 bg-red-500 rounded-full"></span>
                           <span>{con}</span>
                         </li>
@@ -555,19 +555,19 @@ const SpainStudyGuide = () => {
               </h4>
               <div className="space-y-4">
                 <div className="flex justify-between items-center p-4 bg-yellow-50 rounded-lg">
-                  <span className="font-medium">Bachelor's Degree</span>
+                  <span className="font-medium text-black">Bachelor's Degree</span>
                   <span className="font-bold text-red-600">€1,200/year</span>
                 </div>
                 <div className="flex justify-between items-center p-4 bg-yellow-50 rounded-lg">
-                  <span className="font-medium">Master's Degree</span>
+                  <span className="font-medium text-black">Master's Degree</span>
                   <span className="font-bold text-red-600">€1,800/year</span>
                 </div>
                 <div className="flex justify-between items-center p-4 bg-yellow-50 rounded-lg">
-                  <span className="font-medium">Doctoral Degree</span>
+                  <span className="font-medium text-black">Doctoral Degree</span>
                   <span className="font-bold text-red-600">€3,300/year</span>
                 </div>
                 <div className="flex justify-between items-center p-4 bg-yellow-50 rounded-lg">
-                  <span className="font-medium">Application Fee</span>
+                  <span className="font-medium text-black">Application Fee</span>
                   <span className="font-bold text-red-600">€30-150</span>
                 </div>
               </div>
@@ -580,19 +580,19 @@ const SpainStudyGuide = () => {
               </h4>
               <div className="space-y-4">
                 <div className="flex justify-between items-center p-4 bg-amber-100 rounded-lg">
-                  <span className="font-medium">Bachelor's Degree</span>
+                  <span className="font-medium text-black">Bachelor's Degree</span>
                   <span className="font-bold text-red-600">€6,000-20,000/year</span>
                 </div>
                 <div className="flex justify-between items-center p-4 bg-amber-100 rounded-lg">
-                  <span className="font-medium">Master's Degree</span>
+                  <span className="font-medium text-black">Master's Degree</span>
                   <span className="font-bold text-red-600">€8,000-25,000/year</span>
                 </div>
                 <div className="flex justify-between items-center p-4 bg-amber-100 rounded-lg">
-                  <span className="font-medium">MBA Programs</span>
+                  <span className="font-medium text-black">MBA Programs</span>
                   <span className="font-bold text-red-600">€15,000-40,000/year</span>
                 </div>
                 <div className="flex justify-between items-center p-4 bg-amber-100 rounded-lg">
-                  <span className="font-medium">Application Fee</span>
+                  <span className="font-medium text-black">Application Fee</span>
                   <span className="font-bold text-red-600">€200+</span>
                 </div>
               </div>
