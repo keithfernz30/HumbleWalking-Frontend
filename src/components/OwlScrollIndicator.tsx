@@ -10,7 +10,7 @@ const OwlScrollIndicator: React.FC = () => {
         className="owl-emoji text-2xl transition-transform duration-100 ease-out cursor-grab active:cursor-grabbing hover:scale-110"
         style={{ 
           userSelect: 'none',
-          backgroundColor: 'rgba(136, 0, 255, 0.51)',
+          backgroundColor: 'rgba(136, 0, 255, 0)',
           padding: '10px',
           borderRadius: '50%',
           display: 'inline-block'
