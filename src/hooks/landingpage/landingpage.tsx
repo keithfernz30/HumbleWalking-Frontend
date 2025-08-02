@@ -1,12 +1,11 @@
 import { useState, useEffect } from 'react';
 
 const studyAbroadPhrases = [
-  "Loading wisdom...",
-  "Packing for adventure...",
-  "Exploring new cultures...",
-  "Booking your flight...",
   "Finding your university...",
-  "Learning a new language...",
+  "Packing for adventure...",
+  "Fasten your seatbelt...",
+  "Booking your flight...", 
+  "Learning a new language... ",
   "Applying for visas...",
   "Preparing for departure..."
 ];
