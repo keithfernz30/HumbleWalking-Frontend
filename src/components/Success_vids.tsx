@@ -248,13 +248,13 @@ return (
                 </div>
 
                 {/* Enhanced Content Overlay */}
-                <div className="absolute bottom-6 left-1/2 -translate-x-1/2 w-[calc(100%-3rem)] max-w-xl bg-white/10 backdrop-blur-xl rounded-2xl p-5 border border-white/20">
-                  <div className="flex items-start justify-between mb-3">
+<div className="absolute bottom-6 left-1/2 -translate-x-1/2 w-[calc(100%-3rem)] max-w-5xl bg-white/10 backdrop-blur-xl rounded-2xl py-3 px-5 border border-white/20 flex flex-col md:flex-row gap-3 items-center">
+                  
                     <div className="flex-1">
-                      <h2 className="text-2xl md:text-3xl font-black text-white mb-2 group-hover:text-blue-300 transition-colors">
+                      <h2 className="text-2xl md:text-3xl font-black text-white mb-1 group-hover:text-blue-300 transition-colors">
                         {currentVideo.title}
                       </h2>
-                      <p className="text-blue-200 text-base md:text-lg font-medium mb-3">
+                      <p className="text-blue-200 text-base md:text-lg font-medium mb-1">
                         {currentVideo.subtitle}
                       </p>
 
@@ -302,7 +302,7 @@ return (
                         </span>
                       </div>
                     </div>
-                  </div>
+                  
                 </div>
               </div>
             </div>
@@ -401,7 +401,7 @@ return (
       </div>
 
       {/* Call to Action */}
-      <div className="text-center">
+      <div className="text-center mb-12">
         <div className="inline-flex flex-col sm:flex-row gap-4">
           <button className="bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 text-white px-12 py-4 rounded-2xl hover:from-blue-600 hover:via-purple-600 hover:to-pink-600 transition-all duration-300 text-lg font-bold shadow-2xl hover:shadow-blue-500/25 transform hover:scale-105">
             🎬 Watch All Success Stories

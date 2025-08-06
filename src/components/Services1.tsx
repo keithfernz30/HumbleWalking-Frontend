@@ -589,27 +589,20 @@ const Services1 = () => {
             with our services.
           </p>
 
-          <div
-            className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-up"
-            style={{ animationDelay: "400ms" }}
-          >
-            <button className="group relative overflow-hidden bg-white text-blue-600 px-8 py-4 rounded-2xl font-bold transition-all duration-500 hover:shadow-2xl hover:scale-105 active:scale-95"></button>
+<Link
+  to="/contact"
+  className="group relative overflow-hidden bg-white text-blue-600 dark:text-gray-800 px-8 py-4 rounded-2xl font-bold transition-all duration-500 hover:shadow-2xl hover:scale-105 active:scale-95 inline-flex items-center justify-center cursor-pointer"
+>
+  <span className="relative z-10 flex items-center justify-center">
+    Schedule a Consultation
+    <ArrowRight className="ml-2 h-5 w-5 transition-transform duration-300 group-hover:translate-x-2" />
+  </span>
+  <div
+    className="absolute inset-0 bg-gradient-to-r from-black to-blue-800 opacity-0 group-hover:opacity-10 transition-opacity duration-300"
+    style={{ pointerEvents: "none" }}
+  ></div>
+</Link>
 
-            <Link
-              to="/Contact" 
-              className="group relative overflow-hidden bg-white text-blue-600 dark:text-gray-800 px-8 py-4 rounded-2xl font-bold transition-all duration-500 hover:shadow-2xl hover:scale-105 active:scale-95 inline-flex items-center justify-center" // <-- Added inline-flex, items-center, justify-center for proper styling
-            >
-              <span className="relative z-10 flex items-center justify-center">
-                Schedule a Consultation
-                <ArrowRight className="ml-2 h-5 w-5 transition-transform duration-300 group-hover:translate-x-2" />
-              </span>
-              <div className="absolute inset-0 bg-gradient-to-r from-black to-blue-800 opacity-0 group-hover:opacity-10 transition-opacity duration-300"></div>
-            </Link>
-          </div>
-
-          <div className="mt-8 text-blue-100">
-            <div className="absolute inset-0 bg-gradient-to-r from-black to-blue-800 dark:from-gray-700 dark:to-gray-600 opacity-0 group-hover:opacity-10 transition-opacity duration-300"></div>
-          </div>
 
           <div className="mt-8 text-blue-100 dark:text-gray-200">
             <p className="animate-fade-up" style={{ animationDelay: "600ms" }}>
