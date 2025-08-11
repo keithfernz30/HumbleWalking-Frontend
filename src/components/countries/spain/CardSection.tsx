@@ -2,6 +2,7 @@
 
 import type React from "react"
 import { useState } from "react"
+import { Link } from "react-router-dom"
 import {
   Calendar,
   Home,
@@ -1200,10 +1201,9 @@ const SpainStudyGuide = () => {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <button className="bg-white text-red-600 px-8 py-4 rounded-2xl font-bold text-lg hover:bg-gray-100 transition-colors duration-300 shadow-lg">
-              Start Your Application
-            </button>
-            <button className="border-2 border-white text-white px-8 py-4 rounded-2xl font-bold text-lg hover:bg-white hover:text-red-600 transition-colors duration-300">
-              Download Complete Guide
+              <Link to='/contact'>
+              Apply Now
+              </Link>
             </button>
           </div>
         </div>
